@@ -1,0 +1,2385 @@
+{
+  "disciplina": "Português",
+  "ciclo": "1.º Ciclo",
+  "versao_documental": "AE Português 1.º Ciclo (1.º-4.º Ano, Rev. DGE/EduQA Março 2026) + PIRLS 2021 + ModA/IAVE",
+  "versao_metodologica": "SRSD + QAR",
+  "metodologias_chave": [
+    "QAR (Question-Answer Relationships)",
+    "SRSD (Self-Regulated Strategy Development)"
+  ],
+  "data_atualizacao": "2026-12-25",
+  "meta_dados": {
+    "fontes": [
+      "PIRLS",
+      "Relatórios de Aferição",
+      "Investigação SRSD"
+    ],
+    "foco_recuperacao": [
+      "Inferência",
+      "Planeamento da Escrita",
+      "Consciência Fonológica"
+    ]
+  },
+  "modulos": [
+    {
+      "id": "pt_escrita_srsd",
+      "titulo": "Oficina de Escrita SRSD (Árvore)",
+      "anos": [
+        3,
+        4
+      ],
+      "dominio": "Escrita",
+      "dificuldade_iave": {
+        "taxa_erro": "Elevada",
+        "descricao": "Textos pouco estruturados, sem parágrafos e com fraca coesão. O aluno escreve 'como fala' (knowledge-telling).",
+        "fonte": "Relatórios IAVE (Provas de Aferição)"
+      },
+      "metodologia_ativa": {
+        "nome": "SRSD (Self-Regulated Strategy Development)",
+        "mnemonica": "A.R.V.O.R.E.",
+        "passos_mnemonica": {
+          "A": "Assunto (Escolher)",
+          "R1": "Razões (listar 3 ou mais argumentos)",
+          "V": "Verbos de opinião",
+          "O": "Organizar parágrafos",
+          "R2": "Rever o texto, a coesão e a pontuação",
+          "E": "Entusiasmo"
+        }
+      },
+      "prompt_instruction": "Age como um especialista em SRSD. Gera um organizador gráfico para o aluno preencher ANTES de escrever. Não escrevas o texto pelo aluno. Gera também 'Cartões de Autoinstrução' (ex: 'Já verifiquei se tenho 3 razões?').",
+      "diferenciacao_dua": {
+        "nivel_1": "Organizador com frases iniciadas ('Eu acho que... porque...').",
+        "nivel_3": "Incluir contra-argumentos obrigatórios."
+      }
+    },
+    {
+      "id": "pt_leitura_inferencial_qar",
+      "titulo": "Leitura de detetive (Inferências)",
+      "anos": [
+        1,
+        2,
+        3
+      ],
+      "dominio": "Leitura",
+      "dificuldade_iave": {
+        "taxa_erro": "25% (Nível Baixo PIRLS 2021)",
+        "descricao": "Incapacidade de deduzir sentimentos não explícitos ou causas de eventos.",
+        "armadilha_cognitiva": "O aluno procura a resposta literal (copy-paste) e, se não a encontra, desiste ou inventa."
+      },
+      "metodologia_ativa": {
+        "nome": "QAR (Question-Answer Relationships)",
+        "tipos_pergunta": {
+          "Aí Mesmo": "Literal (no texto)",
+          "Pensa e Procura": "Vários sítios do texto",
+          "Autor e Tu": "Texto + Conhecimento Prévio",
+          "Na Minha Cabeça": "Só conhecimento prévio"
+        }
+      },
+      "prompt_instruction": "Gera um texto narrativo curto. Cria 3 perguntas seguindo a taxonomia QAR. Para a pergunta 'Autor e Tu', fornece uma 'Pista de Detetive' que ajude o aluno a ligar o texto ao seu conhecimento de mundo.",
+      "exemplo_pratico": "Texto: 'A Maria bateu com a porta.' Pergunta: 'Como se sentia a Maria?' Pista: 'Quando bates com uma porta, costumas estar feliz ou zangado?'"
+    },
+    {
+      "id": "pt_consciencia_fonologica",
+      "titulo": "Ginásio dos Sons (Dislexia/Leitura)",
+      "anos": [
+        3,
+        4
+      ],
+      "dominio": "Oralidade/Leitura Inicial",
+      "dificuldade_iave": {
+        "descricao": "Erros de base fonológica (trocas t/d, f/v) e segmentação indevida.",
+        "fonte": "IAVE / Diagnóstico Precoce"
+      },
+      "metodologia_ativa": {
+        "nome": "Ensino Multissensorial",
+        "tecnica": "Pares Mínimos"
+      },
+      "prompt_instruction": "Gera uma lista de pares mínimos (ex: faca/vaca, dia/tia) para ditado. Cria um guião onde o aluno tem de bater palmas quando ouve o som sonoro (V, D) e estalar os dedos no som surdo (F, T)."
+    },
+    {
+      "id": "pt_casa_metalinguagem_pares",
+      "titulo": "Pares Surdos/Sonoros & Ponte Casa-Escola sem Jargão",
+      "anos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Ortografia, Fluência e Relação Escola-Família",
+      "dificuldade_iave": {
+        "taxa_erro": "Frequente (substituição de grafemas e bloqueio familiar)",
+        "descricao": "Trocas surdos/sonoros (p/b, t/d, f/v, c/g), recusa em planear/rever escrita e bloqueio dos Encarregados de Educação perante metalinguagem técnica.",
+        "fonte": "Relatórios IAVE / Comunidades Docentes 1.º CEB"
+      },
+      "prompt_instruction": "Inclui pares mínimos visuais (pato/bato, faca/vaca), grelha Planear -> Escrever -> Rever e um Guia Rápido para a Família em linguagem corrente (leitura em eco 10 min sem jargão gramatical)."
+    },
+    {
+      "id": "pt_ensino_reciproco_csr",
+      "titulo": "Ensino Recíproco (4 Papéis) & Cartões Clunk (CSR)",
+      "anos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Leitura e Metacognição",
+      "dificuldade_iave": {
+        "taxa_erro": "PIRLS 2021: 25% (digital) e 21% (papel) abaixo do nível Intermédio; ModA 2025 Compreender textos = 53,7 pts",
+        "descricao": "Leitura mecânica passiva sem monitorização da compreensão; quando encontram uma palavra difícil (clunk), os alunos saltam-na ou desistem.",
+        "fonte": "Palincsar & Brown (1984) · Hattie (d = 0,74 a 0,88) · Klingner & Vaughn (CSR) · Relatório ModA 2025"
+      },
+      "metodologia_ativa": {
+        "nome": "Reciprocal Teaching + Collaborative Strategic Reading (CSR)",
+        "papeis": {
+          "Preditor": "Com base no que lemos até ao 🛑, eu prevejo que... porque o texto diz...",
+          "Clarificador": "Palavra difícil (clunk): aplica 4 pistas (reler sem a palavra; reler frase anterior/seguinte; afixos; raiz).",
+          "Questionador": "Porque é que a personagem tomou esta decisão? / Como sabemos o que sente?",
+          "Resumidor": "A ideia principal desta parte numa única frase é que..."
+        }
+      },
+      "prompt_instruction": "Insere marcadores de paragem (🛑) a cada 1-2 parágrafos. No 1.º e 2.º anos aplica em Compreensão Oral com Talking Frames ilustrados; no 3.º e 4.º anos organiza grupos de 4 com rotação de cartões e regra 'Três Antes de Mim'."
+    },
+    {
+      "id": "pt_inferencia_gap_filling_conectores",
+      "titulo": "Equação da Inferência (Gap-Filling) & «Muda o Conector, Muda o Sentido»",
+      "anos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Leitura Inferencial e Escrita Coesa",
+      "dificuldade_iave": {
+        "taxa_erro": "ModA 2025 Produzir textos = 47,4 pts (vs. 53,7 pts Compreender textos); PIRLS 2021: 25% digital / 21% papel abaixo do nível Intermédio",
+        "descricao": "Textos com frases soltas sem conectores lógicos e incapacidade de cruzar pistas textuais com o conhecimento prévio.",
+        "fonte": "Elbro & Buch-Iversen (2013, d = 0,92) · Relatório ModA 2025 (IAVE) & PIRLS 2021"
+      },
+      "metodologia_ativa": {
+        "nome": "Gap-Filling Graphic Organizer + Manipulação Sintática de Conectores",
+        "formula": "[1. O que o texto diz literalmente] + [2. O que a minha experiência diz] = [3. A minha Inferência]"
+      },
+      "prompt_instruction": "Inclui a tabela Gap-Filling de 3 colunas para inferência e o exercício 'Muda o Conector, Muda o Sentido' (substituir 'embora' por 'porque' ou 'portanto' e explicar como muda a relação causal)."
+    }
+  ],
+  "itens": [
+    {
+      "id": "pt-Xa-lit-fluencia-leitora",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Leitura e Educação Literária",
+      "subdominio": "Fluência Leitora",
+      "conteudo_dge": "Desenvolvimento da fluência leitora: precisão, velocidade e prosódia.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Fluência Leitora (PLCM)",
+        "mapeamento_score": {
+          "0-50": "Crítico",
+          "51-70": "Em Risco",
+          "71-90": "OK",
+          "91-125": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 125,
+          "tipo": "score_0_125",
+          "aviso_se_acima": 115
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Aluno lê mais de 51 PLCM?",
+          "escala": [
+            "Não",
+            "Sim"
+          ],
+          "peso": 0.5,
+          "icon": "zap",
+          "cor": "#FF6B6B"
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "fluencia_critica",
+          "threshold": "< 51",
+          "recomendacao": "Leitura Repetida Sistemática",
+          "urgencia": "critica",
+          "recursos": [
+            "textos_nivel_1",
+            "template_grafico_plcm"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "textos_nivel_1": {
+          "id": "textos_nivel_1",
+          "titulo": "Textos Nível 1",
+          "tipo": "texto",
+          "download_url": "s3://pt/fluencia/nivel1.zip"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Leitura em uníssono (todos juntos).",
+        "representacao": "Gravar leitura e ouvir (feedback áudio).",
+        "abstrato": "Leitura silenciosa com compreensão."
+      },
+      "tags_pesquisa": [
+        "dfl 2025",
+        "plcm",
+        "pnl 2027",
+        "edulog",
+        "caixas de elkonin",
+        "digrafos",
+        "prosodia",
+        "fluencia leitora",
+        "decodificacao automatica",
+        "leitura repetida",
+        "dislexia vs pdc vs phda",
+        "dissociacao instrucional"
+      ],
+      "alertas_iave": "DFL 2025 (92 813 alunos do 2.º ano): 25% <= 51 PLCM (1.º quartil), média 75 PLCM (79 sem medidas; 37 com medidas), referencial 70–130 PLCM no fim do 2.º ano; no 4.º ano as AE não fixam meta numérica fixa de PLCM (usar ~125 PLCM apenas como referência pedagógica orientadora ajustável). Medir precisão, velocidade e prosódia separadamente e usar Caixas de Elkonin com dígrafos (ch, lh, nh).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "DFL 2025 (2.º ano): 25% <= 51 PLCM · Média global 75 PLCM (79 sem medidas; 37 com medidas)",
+        "descricao": "Diagnóstico Nacional DFL 2025 (92 813 alunos do 2.º ano): referencial de 70–130 PLCM para o fim do 2.º ano; no 4.º ano as AE de Português não fixam valor numérico de PLCM (velocidade e expressividade adequadas). Alunos que sobem com descodificação hesitante sobrecarregam a compreensão.",
+        "fonte": "IAVE DFL 2025 (2.º Ano) & AE Português 4.º Ano"
+      },
+      "estrategia_intervencao": [
+        "Despiste universal no 1.º ano com manipulação de fonemas e Caixas de Elkonin (dígrafos ch, lh, nh)",
+        "Registo rápido de precisão, velocidade e prosódia em separado com leitura repetida, em coro e aos pares"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Leitura coral ou em eco com frases curtas segmentadas por pausas visuais (/) e marcação prévia da pontuação em fonte legível (DL 54/2018).",
+        "nivel_2_padrao": "Leitura em voz alta a pares com lista curta de verificação (precisão, ritmo equilibrado e respeito pelos sinais de pontuação).",
+        "nivel_3_desafio": "Leitura expressiva autónoma de texto contínuo com alternância de vozes e autoavaliação da prosódia sem marcações prévias."
+      }
+    },
+    {
+      "id": "pt-Xa-lit-compreensao-implicita",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Leitura e Educação Literária",
+      "subdominio": "Compreensão de Textos",
+      "conteudo_dge": "Compreensão de textos: identificar sentido global, causa-efeito, inferir intenções.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Compreensão Implícita (%)",
+        "mapeamento_score": {
+          "0-25": "Não atingiu",
+          "25-50": "Parcial",
+          "50-75": "Atingiu",
+          "75-100": "Excelência"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Identifica ideia principal?",
+          "escala": [
+            "Não",
+            "Sim"
+          ],
+          "peso": 0.25,
+          "icon": "target"
+        },
+        {
+          "criterio": "Estabelece causa-efeito?",
+          "escala": [
+            "Não",
+            "Sim"
+          ],
+          "peso": 0.25,
+          "icon": "link"
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_turma_baixa": {
+          "nome": "compreensao_baixa",
+          "threshold": "< 50%",
+          "recomendacao": "Círculos de Leitura + Mapas Causa-Efeito",
+          "urgencia": "critica",
+          "recursos": [
+            "livros_recomendados",
+            "template_mapa"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "livros_recomendados": {
+          "id": "livros_rec",
+          "titulo": "15 Livros Recomendados",
+          "tipo": "texto",
+          "download_url": "s3://pt/compreensao/livros.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Dramatizar a história.",
+        "representacao": "Desenhar a sequência da história (início, meio, fim).",
+        "abstrato": "Responder a perguntas de interpretação por escrito."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-Xa-lit-fluencia-leitora",
+          "competencia": "Descodificação automática e fluência leitora mínima (sem travar sílaba a sílaba)",
+          "sinal_falha": "Gasta toda a memória de trabalho a decifrar palavras isoladas e chega ao fim da frase sem reter o sentido global.",
+          "atividade_recuperacao": "Leitura repetida em voz alta de parágrafos curtos em pares (tutoria) com sublinhado prévio de palavras difíceis antes das perguntas."
+        }
+      ],
+      "tags_pesquisa": [
+        "compreensão leitora",
+        "inferência",
+        "sentido global",
+        "causa e efeito",
+        "interpretação",
+        "pistas no texto",
+        "sentido implicito"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Excerto curto com pistas textuais destacadas e escolha múltipla orientada para ligar ação da personagem à sua intenção.",
+        "nivel_2_padrao": "Texto integral do ano com perguntas abertas curtas apoiadas na dupla pista (o que o texto diz + o que concluo).",
+        "nivel_3_desafio": "Interpretação autónoma de texto sem pistas destacadas, justificando intenções implícitas com citações diretas do texto."
+      }
+    },
+    {
+      "id": "pt-Xa-lit-inferencia-causa-efeito",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Leitura e Educação Literária",
+      "subdominio": "Inferência e Análise",
+      "conteudo_dge": "Identificar relações de causa-efeito em textos narrativos e informativos.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Causa-Efeito (%)",
+        "mapeamento_score": {
+          "0-25": "Não",
+          "25-50": "Parcial",
+          "50-75": "Sim",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Causa-efeito claro?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_baixo": {
+          "nome": "causa_efeito_baixo",
+          "threshold": "< 50%",
+          "recomendacao": "Mapas Mentais Causa-Efeito",
+          "urgencia": "alta",
+          "recursos": [
+            "template_mapa"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "template_mapa": {
+          "id": "mapa_ce",
+          "titulo": "Mapa Causa-Efeito",
+          "tipo": "template",
+          "download_url": "s3://pt/analise/mapa.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Cartões 'Porque...' e 'Então...'. Unir fisicamente.",
+        "representacao": "Seta de Causa -> Efeito desenhada.",
+        "abstrato": "Escrever frases usando conectores causais (porque, pois, visto que)."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-Xa-lit-compreensao-implicita",
+          "competencia": "Localização de informação explícita e ligação direta entre duas frases contíguas",
+          "sinal_falha": "Dá respostas baseadas apenas em conhecimento pessoal sem procurar pistas textuais.",
+          "atividade_recuperacao": "Treino \"Detetive de Pistas\": para cada pergunta de porquê, sublinhar primeiro no texto a frase-pista que prova a resposta."
+        }
+      ],
+      "tags_pesquisa": [
+        "causa e efeito",
+        "inferência",
+        "texto narrativo",
+        "texto informativo",
+        "relações lógicas"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões de acontecimentos para emparelhar Causa e Consequência com conectores destacados («porque», «por isso»).",
+        "nivel_2_padrao": "Tabela de dupla entrada (Causa → Consequência) preenchida a partir de um texto informativo ou narrativo curto.",
+        "nivel_3_desafio": "Cadeia autónoma de causas e efeitos em texto extenso, explicando como a alteração de uma causa mudaria o desfecho."
+      }
+    },
+    {
+      "id": "pt-Xa-oralidade-compreensao",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Oralidade",
+      "subdominio": "Compreensão do Oral",
+      "conteudo_dge": "Compreender discursos orais: identificar informação essencial, sequência, intenção comunicativa.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Compreensão Oral (%)",
+        "mapeamento_score": {
+          "0-25": "Crítico",
+          "25-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Compreende discurso oral?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "oral_critico",
+          "threshold": "< 50%",
+          "recomendacao": "Escuta Ativa Estruturada",
+          "urgencia": "alta",
+          "recursos": [
+            "audio_exemplo"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "audio_exemplo": {
+          "id": "audio_ex",
+          "titulo": "Áudio Exemplo",
+          "tipo": "audio",
+          "download_url": "s3://pt/oral/exemplo.mp3"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Ouvir instruções e executar ações físicas (Simon Says).",
+        "representacao": "Desenhar o que foi ouvido.",
+        "abstrato": "Resumir oralmente ou por escrito o que ouviu."
+      },
+      "tags_pesquisa": [
+        "oralidade",
+        "compreensão do oral",
+        "informação essencial",
+        "escuta ativa"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Escuta segmentada em blocos breves com imagens sequenciais e grelha de verificação visual (Quem? Onde? O quê?).",
+        "nivel_2_padrao": "Escuta contínua de um relato curto com registo das ideias essenciais por ordem cronológica.",
+        "nivel_3_desafio": "Síntese oral autónoma da informação principal e identificação da intenção comunicativa do emissor sem apoio visual."
+      }
+    },
+    {
+      "id": "pt-Xa-oralidade-expressao",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Oralidade",
+      "subdominio": "Expressão Oral",
+      "conteudo_dge": "Produzir discursos orais com coerência: apresentar ideias, argumentar, descrever.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Expressão Oral (%)",
+        "mapeamento_score": {
+          "0-25": "Não",
+          "25-50": "Parcial",
+          "50-75": "Sim",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Expressa-se oralmente?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_risco": {
+          "nome": "expr_oral_risco",
+          "threshold": "25-50%",
+          "recomendacao": "Apresentações Estruturadas",
+          "urgencia": "media",
+          "recursos": [
+            "template_apresentacao"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "template_apresentacao": {
+          "id": "apres_t",
+          "titulo": "Template Apresentação",
+          "tipo": "template",
+          "download_url": "s3://pt/oral/apresentacao.docx"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Show and Tell: trazer objeto e falar sobre ele.",
+        "representacao": "Usar imagens de suporte para contar história.",
+        "abstrato": "Debate ou apresentação sem suporte visual."
+      },
+      "tags_pesquisa": [
+        "oralidade",
+        "expressão oral",
+        "argumentação",
+        "apresentação",
+        "descrição"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões-guia com 3 tópicos visuais (Início, Ideia central, Fecho) e tempo protegido de preparação antes de falar (DL 54/2018).",
+        "nivel_2_padrao": "Apresentação oral estruturada (1 a 2 minutos) sobre tema conhecido, usando vocabulário adequado e dicção clara.",
+        "nivel_3_desafio": "Exposição e defesa autónoma de um ponto de vista em debate de turma, respondendo a perguntas dos colegas com argumentos pertinentes."
+      }
+    },
+    {
+      "id": "pt-Xa-escrita-estrutura",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Escrita",
+      "subdominio": "Estrutura Textual",
+      "conteudo_dge": "Planificar, textualizar e rever textos narrativos, descritivos e informativos.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Estrutura Textual (%)",
+        "mapeamento_score": {
+          "0-25": "Sem",
+          "25-50": "Parcial",
+          "50-75": "Claro",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Tem estrutura clara?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "estrutura_critica",
+          "threshold": "< 50%",
+          "recomendacao": "Organizador Gráfico Obrigatório",
+          "urgencia": "critica",
+          "recursos": [
+            "template_org_grafico"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "template_org_grafico": {
+          "id": "org_gr",
+          "titulo": "Organizador 3-Caixas",
+          "tipo": "template",
+          "download_url": "s3://pt/escrita/organizador.docx"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Ordenar cartões com partes da história (Início, Meio, Fim).",
+        "representacao": "Preencher 'comboio da história' (desenhos em vagões).",
+        "abstrato": "Escrever texto com parágrafos estruturados."
+      },
+      "tags_pesquisa": [
+        "escrita",
+        "planificação",
+        "textualização",
+        "revisão",
+        "estrutura textual"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Organizador gráfico em 3 caixas (Introdução, Desenvolvimento, Conclusão) com banco de palavras-chave e revisão guiada.",
+        "nivel_2_padrao": "Planificação por tópicos, redação em parágrafos distintos e revisão com lista de verificação de estrutura textual.",
+        "nivel_3_desafio": "Planificação, textualização e revisão autónomas de texto completo com mudança de género ou perspetiva, sem organizador prévio."
+      }
+    },
+    {
+      "id": "pt-Xa-escrita-coesao",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Escrita",
+      "subdominio": "Coesão e Coerência",
+      "conteudo_dge": "Usar conectores adequados e evitar repetições. Manter coerência temática.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Coesão (%)",
+        "mapeamento_score": {
+          "0-25": "Nenhuma",
+          "25-50": "Fraca",
+          "50-75": "Boa",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Usa conectores variados?",
+          "escala": [
+            "Não",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_risco": {
+          "nome": "coesao_risco",
+          "threshold": "< 50%",
+          "recomendacao": "Banco de Conectores + Revisão",
+          "urgencia": "media",
+          "recursos": [
+            "banco_conectores"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "banco_conectores": {
+          "id": "banco_c",
+          "titulo": "Banco de Conectores",
+          "tipo": "guia",
+          "download_url": "s3://pt/escrita/conectores.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Corrente de papel: elos de cores diferentes para ligar frases.",
+        "representacao": "Sublinhar conectores no texto com cores.",
+        "abstrato": "Reescrever texto substituindo conectores repetidos."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-Xa-escrita-estrutura",
+          "competencia": "Organização básica do texto em início, meio e fim com frases completas",
+          "sinal_falha": "Escreve ideias soltas ligadas sempre por \"e depois... e depois...\".",
+          "atividade_recuperacao": "Planificação em 3 cartões (Início / Problema / Solução) antes de passar ao caderno."
+        },
+        {
+          "id": "pt-3a-gram-sintaxe",
+          "competencia": "Segmentação correta de frases (sujeito + predicado) e pontuação final",
+          "sinal_falha": "Produz blocos corridos sem ponto final nem maiúsculas entre orações.",
+          "atividade_recuperacao": "Jogo da \"Tesoura de Frases\": dividir um parágrafo sem pontos usando barras vermelhas onde termina cada ideia completa."
+        }
+      ],
+      "tags_pesquisa": [
+        "anafora pronominal",
+        "conectores",
+        "concordancia a distancia",
+        "pirls",
+        "por isso",
+        "embora",
+        "mas",
+        "coesao textual",
+        "concordancia verbal"
+      ],
+      "alertas_iave": "PIRLS/ModA: treinar anáfora pronominal (-lhe, Elas) em textos reais, conectores causais/opositivos/consecutivos/concessivos (mas, por isso, Embora) e concordância verbal à distância («O grupo de alunos das duas turmas… organizou»).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "ModA 2025 Produzir textos: 47,4 pts (vs. 53,7 Compreender textos); PT global 51,4 pts",
+        "descricao": "Ponto de maior risco em Português no 4.º ano (ModA 2025): escrita sem planeamento nem parágrafos claros, quebra referencial em anáforas pronominais, troca de conectores e erro de concordância verbal à distância entre sujeito singular e verbo.",
+        "fonte": "IAVE Relatório Nacional ModA 2025 & PIRLS 2021"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Concordância por proximidade com substantivo plural intercalado.",
+          "distrator_gerado": "Escrever \"O grupo de alunos das duas turmas organizaram\" em vez de \"organizou\"."
+        },
+        {
+          "erro_comum": "Falhar a identificação do referente de pronome anafórico (-lhe / Elas).",
+          "distrator_gerado": "Ligar «-lhe» ao sujeito em vez do complemento indireto referido anteriormente."
+        }
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Frases com lacunas e banco reduzido de conectores («porque», «mas», «depois», «então») para ligar ideias sem repetir o mesmo nome.",
+        "nivel_2_padrao": "Reescrita de um parágrafo curto substituindo repetições por pronomes/sinónimos e inserindo conectores adequados.",
+        "nivel_3_desafio": "Produção e revisão autónoma de texto coeso de vários parágrafos, avaliando como a troca de um conector altera o sentido."
+      }
+    },
+    {
+      "id": "pt-1a-gram-nomes",
+      "ano": [
+        1
+      ],
+      "dominio": "Gramática",
+      "subdominio": "Classes de Palavras",
+      "conteudo_dge": "Distinção entre nomes próprios e nomes comuns.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Nomes Próprios/Comuns (%)",
+        "mapeamento_score": {
+          "0-50": "Não",
+          "50-75": "Parcial",
+          "75-100": "Sim"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Distingue próprios/comuns?",
+          "escala": [
+            "Não",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_baixo": {
+          "nome": "nomes_baixo",
+          "threshold": "< 50%",
+          "recomendacao": "Regra Visual da Maiúscula",
+          "urgencia": "media",
+          "recursos": [
+            "cartoes_nomes"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "cartoes_nomes": {
+          "id": "cart_n",
+          "titulo": "Cartões Nomes",
+          "tipo": "template",
+          "download_url": "s3://pt/gram/cartoes.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Etiquetas: Colar etiquetas em objetos (mesa) e pessoas (João).",
+        "representacao": "Círculo azul para comuns, vermelho para próprios.",
+        "abstrato": "Lista de palavras: classificar em tabela."
+      },
+      "tags_pesquisa": [
+        "gramática",
+        "nomes próprios",
+        "nomes comuns",
+        "classes de palavras"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões ilustrados para separar nomes de pessoas/cidades (com maiúscula inicial) de objetos/animais comuns em duas colunas.",
+        "nivel_2_padrao": "Classificação de nomes próprios e nomes comuns em frases curtas e aplicação da letra maiúscula inicial.",
+        "nivel_3_desafio": "Redação autónoma de frases curtas integrando pares de nomes próprios e comuns (ex.: cidade e rio de Portugal) com justificação da regra."
+      }
+    },
+    {
+      "id": "pt-2a-gram-determinantes",
+      "ano": [
+        2
+      ],
+      "dominio": "Gramática",
+      "subdominio": "Classes de Palavras",
+      "conteudo_dge": "Identificação de determinantes artigos definidos e indefinidos.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Determinantes (%)",
+        "mapeamento_score": {
+          "0-50": "Não",
+          "50-75": "Parcial",
+          "75-100": "Sim"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Identifica determinantes?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_risco": {
+          "nome": "determ_risco",
+          "threshold": "< 50%",
+          "recomendacao": "Jogo Completa a Frase",
+          "urgencia": "media",
+          "recursos": [
+            "jogo_determ"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "jogo_determ": {
+          "id": "jogo_d",
+          "titulo": "Jogo Determinantes",
+          "tipo": "template",
+          "download_url": "s3://pt/gram/jogo.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Caixa com objetos: 'O' lápis (específico), 'Um' lápis (qualquer).",
+        "representacao": "Desenhar setas do determinante para o nome.",
+        "abstrato": "Completar lacunas em frases com o/a/um/uma."
+      },
+      "tags_pesquisa": [
+        "gramática",
+        "determinantes",
+        "artigos definidos",
+        "artigos indefinidos"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Pares ilustrados com etiquetas móveis («o, a, os, as» vs. «um, uma, uns, umas») para associar ao nome conforme o género e número.",
+        "nivel_2_padrao": "Preenchimento de frases com determinantes artigos definidos e indefinidos adequados ao contexto.",
+        "nivel_3_desafio": "Reescrita autónoma de um pequeno parágrafo alternando artigos definidos e indefinidos e explicando a diferença de sentido."
+      }
+    },
+    {
+      "id": "pt-3a-gram-verbos-tempos",
+      "ano": [
+        3
+      ],
+      "dominio": "Gramática",
+      "subdominio": "Morfologia Verbal",
+      "conteudo_dge": "Conjugar verbos no Presente, Pretérito Perfeito e Futuro do Indicativo.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Tempos Verbais (%)",
+        "mapeamento_score": {
+          "0-25": "Crítico",
+          "25-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Distingue -AM/-ÃO?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "verbos_critico",
+          "threshold": "< 50%",
+          "recomendacao": "Regra Temporal AM/ÃO",
+          "urgencia": "critica",
+          "recursos": [
+            "tabela_verbos"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "tabela_verbos": {
+          "id": "tab_v",
+          "titulo": "Tabela Tempos Verbais",
+          "tipo": "template",
+          "download_url": "s3://pt/gram/verbos.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Linha do tempo no chão: Ontem (passado), Hoje (presente), Amanhã (futuro). Saltar.",
+        "representacao": "Linha do tempo desenhada no caderno.",
+        "abstrato": "Conjugação em tabela."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-1a-gram-nomes",
+          "competencia": "Distinção entre palavras que nomeiam (nomes) e palavras que indicam ações/estados (verbos)",
+          "sinal_falha": "Classifica substantivos de ação (\"corrida\", \"brincadeira\") como verbos.",
+          "atividade_recuperacao": "Teste temporal rápido (\"Ontem / Hoje / Amanhã\"): se der para conjugar com ontem/hoje/amanhã, é verbo!"
+        }
+      ],
+      "tags_pesquisa": [
+        "gramática",
+        "verbos",
+        "presente",
+        "pretérito perfeito",
+        "futuro",
+        "conjugação"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Linha do tempo visual (Ontem / Hoje / Amanhã) com verbos regulares destacados para associar ao Pretérito Perfeito, Presente e Futuro.",
+        "nivel_2_padrao": "Conjugação contextualizada de verbos regulares e frequentes no Presente, Pretérito Perfeito e Futuro do Indicativo.",
+        "nivel_3_desafio": "Transformação autónoma de um relato do passado para o futuro, mantendo toda a concordância verbal sem tabelas de consulta."
+      }
+    },
+    {
+      "id": "pt-3a-gram-acentuacao",
+      "ano": [
+        3
+      ],
+      "dominio": "Gramática",
+      "subdominio": "Fonologia",
+      "conteudo_dge": "Classificação de palavras quanto à sílaba tónica (agudas, graves, esdrúxulas).",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Acentuação (%)",
+        "mapeamento_score": {
+          "0-50": "Não",
+          "50-75": "Parcial",
+          "75-100": "Sim"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Classifica palavras?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_risco": {
+          "nome": "acent_risco",
+          "threshold": "< 50%",
+          "recomendacao": "Bater Palmas (Sílaba Tónica)",
+          "urgencia": "media",
+          "recursos": [
+            "guia_palmas"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "guia_palmas": {
+          "id": "guia_p",
+          "titulo": "Guia Batida de Palmas",
+          "tipo": "guia",
+          "download_url": "s3://pt/gram/palmas.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Bater palmas forte na sílaba tónica. Usar tambor.",
+        "representacao": "Bolas de tamanhos diferentes (grande = tónica).",
+        "abstrato": "Classificação: aguda (última), grave (penúltima)."
+      },
+      "tags_pesquisa": [
+        "gramática",
+        "sílaba tónica",
+        "agudas",
+        "graves",
+        "esdrúxulas",
+        "acentuação"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Divisão silábica em cartões com destaque visual da sílaba tónica para classificar palavras em agudas, graves e esdrúxulas.",
+        "nivel_2_padrao": "Identificação da sílaba tónica e aplicação das regras essenciais de acentuação gráfica em contexto frásico.",
+        "nivel_3_desafio": "Revisão ortográfica autónoma de um texto sem acentos gráficos, classificando e justificando cada acento recolocado."
+      }
+    },
+    {
+      "id": "pt-3a-gram-sintaxe",
+      "ano": [
+        3
+      ],
+      "dominio": "Gramática",
+      "subdominio": "Sintaxe",
+      "conteudo_dge": "Identificação do Sujeito e Predicado. Reconhecimento do Grupo Nominal e Grupo Verbal.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Sintaxe (%)",
+        "mapeamento_score": {
+          "0-25": "Crítico",
+          "25-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Identifica sujeito corretamente?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "sintaxe_critica",
+          "threshold": "< 50%",
+          "recomendacao": "Pergunta Chave: QUEM/O QUE?",
+          "urgencia": "critica",
+          "recursos": [
+            "cores_sintaxe"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "cores_sintaxe": {
+          "id": "cores_s",
+          "titulo": "Frases com Cores",
+          "tipo": "template",
+          "download_url": "s3://pt/gram/cores.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Fantoches: Quem faz a ação? (O cão) O que fez? (ladrou).",
+        "representacao": "Blocos de cores para sujeito (azul) e predicado (vermelho).",
+        "abstrato": "Análise sintática em frases escritas."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-1a-gram-nomes",
+          "competencia": "Reconhecimento de nomes (quem pratica ou recebe a ação)",
+          "sinal_falha": "Não distingue o sujeito da ação verbal na frase.",
+          "atividade_recuperacao": "Fazer sempre a pergunta \"Quem + verbo?\" com cartões de cor diferente para Quem (nome/grupo nominal) e O que faz (verbo)."
+        },
+        {
+          "id": "pt-2a-gram-determinantes",
+          "competencia": "Concordância básica entre determinante e nome em género e número",
+          "sinal_falha": "Erra na ligação determinante + nome ao identificar o grupo nominal.",
+          "atividade_recuperacao": "Correspondência de cartões em pares (\"o / os / uma / umas\" + nome) em frases curtas."
+        }
+      ],
+      "tags_pesquisa": [
+        "gramática",
+        "sintaxe",
+        "sujeito",
+        "predicado",
+        "grupo nominal",
+        "grupo verbal"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Frases curtas com código gráfico (sublinhado simples para quem faz a ação / caixa para o que se diz) para isolar Grupo Nominal e Grupo Verbal.",
+        "nivel_2_padrao": "Identificação do sujeito (Grupo Nominal) e do predicado (Grupo Verbal) em frases simples do quotidiano.",
+        "nivel_3_desafio": "Expansão e substituição autónoma de sujeitos e predicados garantindo concordância entre número e pessoa sem guião."
+      }
+    },
+    {
+      "id": "pt-3a-gram-graus",
+      "ano": [
+        3
+      ],
+      "dominio": "Gramática",
+      "subdominio": "Morfologia",
+      "conteudo_dge": "Flexão de adjetivos em grau: Normal, Comparativo, Superlativo Absoluto Analítico.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Graus dos Adjetivos (%)",
+        "mapeamento_score": {
+          "0-50": "Não",
+          "50-75": "Parcial",
+          "75-100": "Sim"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Identifica graus?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_risco": {
+          "nome": "graus_risco",
+          "threshold": "< 50%",
+          "recomendacao": "Comparação Visual",
+          "urgencia": "media",
+          "recursos": [
+            "imagens_tamanhos"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "imagens_tamanhos": {
+          "id": "img_t",
+          "titulo": "Imagens Comparativas",
+          "tipo": "imagem",
+          "download_url": "s3://pt/gram/tamanhos.zip"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Comparar altura de alunos (mais alto que, o mais alto).",
+        "representacao": "Desenhar escada de intensidade.",
+        "abstrato": "Exercícios de preenchimento de graus."
+      },
+      "tags_pesquisa": [
+        "gramática",
+        "adjetivos",
+        "grau normal",
+        "comparativo",
+        "superlativo"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Escala visual em 3 degraus (Normal, Comparativo, Superlativo) com exemplos ilustrados e seleção do adjetivo adequado.",
+        "nivel_2_padrao": "Flexão de adjetivos em frases nos graus normal, comparativo (superioridade, igualdade, inferioridade) e superlativo absoluto analítico.",
+        "nivel_3_desafio": "Produção autónoma de uma descrição comparativa entre dois locais ou personagens utilizando os vários graus do adjetivo sem banco de apoio."
+      }
+    },
+    {
+      "id": "pt-4a-gram-pronomes",
+      "ano": [
+        4
+      ],
+      "dominio": "Gramática",
+      "subdominio": "Classes de Palavras",
+      "conteudo_dge": "Pronominalização: uso de pronomes pessoais átonos (o, a, lhe, nos) para evitar repetições.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Pronomes (%)",
+        "mapeamento_score": {
+          "0-25": "Crítico",
+          "25-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Usa pronomes corretamente?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "pron_critico",
+          "threshold": "< 50%",
+          "recomendacao": "Regra LHE vs O/A",
+          "urgencia": "alta",
+          "recursos": [
+            "tabela_pronomes"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "tabela_pronomes": {
+          "id": "tab_p",
+          "titulo": "Tabela Pronomes",
+          "tipo": "template",
+          "download_url": "s3://pt/gram/pronomes.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Entregar objeto: 'Eu dou-lhe o livro'.",
+        "representacao": "Setas ligando pronome à pessoa a quem se refere.",
+        "abstrato": "Reescrita de frases substituindo nomes por pronomes."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-1a-gram-nomes",
+          "competencia": "Identificação do nome que o pronome está a substituir",
+          "sinal_falha": "Não reconhece que \"o/a/lhe/eles\" retomam um nome dito antes.",
+          "atividade_recuperacao": "Reescrever 4 frases repetitivas substituindo o nome repetido por um pronome colorido."
+        }
+      ],
+      "tags_pesquisa": [
+        "anafora",
+        "pronominalizacao direta",
+        "-o",
+        "-a",
+        "-lhe",
+        "elas"
+      ],
+      "alertas_iave": "IAVE/ModA: distinguir pronominalização direta («colou o mapa» → «colou-o») de indireta («devolveu-lhe»), evitando substituições incorretas por «-lhe» ou confusão referencial em textos extensos.",
+      "distratores_iave": [
+        {
+          "erro_comum": "Usar «-lhe» em complemento direto ou errar o género/número do clítico.",
+          "distrator_gerado": "Substituir «o mapa» por «colou-lhe» ou «colou-a» em vez de «colou-o»."
+        }
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Frases modelo com o nome repetido sublinhado e cartão de apoio para substituir pelo pronome pessoal átono adequado (o, a, os, as, lhe).",
+        "nivel_2_padrao": "Reescrita de frases e pequenos parágrafos aplicando pronominalização correta para eliminar repetições desnecessárias.",
+        "nivel_3_desafio": "Revisão autónoma de texto narrativo com múltiplas referências pronominais, esclarecendo ambiguidades sem tabela de suporte."
+      }
+    },
+    {
+      "id": "pt-4a-gram-verbos-imperfeito",
+      "ano": [
+        4
+      ],
+      "dominio": "Gramática",
+      "subdominio": "Morfologia Verbal",
+      "conteudo_dge": "Conjugação do Pretérito Imperfeito e Modo Imperativo.",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Imperfeito/Imperativo (%)",
+        "mapeamento_score": {
+          "0-25": "Crítico",
+          "25-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Conjuga imperfeito?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "imperf_critico",
+          "threshold": "< 50%",
+          "recomendacao": "Contexto Temporal: Antigamente",
+          "urgencia": "alta",
+          "recursos": [
+            "tabela_imperfeito"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "tabela_imperfeito": {
+          "id": "tab_i",
+          "titulo": "Tabela Imperfeito",
+          "tipo": "template",
+          "download_url": "s3://pt/gram/imperfeito.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Ver fotos antigas: 'Antigamente, eu BRINCAVA...'",
+        "representacao": "Desenhar hábito antigo vs hábito atual.",
+        "abstrato": "Preenchimento de textos sobre o passado."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-3a-gram-verbos-tempos",
+          "competencia": "Noção base de presente, pretérito perfeito e futuro",
+          "sinal_falha": "Confunde pretérito perfeito (-ou/-eu/-iu, ação terminada) com pretérito imperfeito (-ava/-ia, ação habitual/contínua) e mistura grafias (-ão vs -am).",
+          "atividade_recuperacao": "Linha do tempo da sala com duas caixas: \"Aconteceu 1 vez e acabou (ontem)\" vs \"Costumava acontecer (antigamente)\" e regra de ouro do -am (passado) vs -ão (futuro)."
+        }
+      ],
+      "tags_pesquisa": [
+        "gramática",
+        "verbos",
+        "pretérito imperfeito",
+        "modo imperativo",
+        "conjugação"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Frases contrastivas com pistas temporais («Antigamente...» para Imperfeito; instruções diretas para Imperativo) e banco de formas verbais.",
+        "nivel_2_padrao": "Emprego contextualizado do Pretérito Imperfeito em descrições e do Modo Imperativo em regras ou receitas.",
+        "nivel_3_desafio": "Redação autónoma de um guia de instruções (Imperativo) seguido de um relato de memórias (Imperfeito) sem modelos de conjugação."
+      }
+    },
+    {
+      "id": "pt-Xa-escrita-ortografia",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Escrita",
+      "subdominio": "Ortografia e Pontuação",
+      "conteudo_dge": "Aplicação correta das regras de ortografia e pontuação (maiúsculas, acentos, hífen, pontuação).",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Ortografia (%)",
+        "mapeamento_score": {
+          "0-25": "Crítico",
+          "25-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Ortografia correta?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 1
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "ortografia_critica",
+          "threshold": "< 50%",
+          "recomendacao": "Checklist Ortográfica Sistemática",
+          "urgencia": "critica",
+          "recursos": [
+            "checklist_ortografia"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "checklist_ortografia": {
+          "id": "check_o",
+          "titulo": "Checklist Ortografia",
+          "tipo": "checklist",
+          "download_url": "s3://pt/escrita/checklist.pdf"
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Caixa de palavras difíceis.",
+        "representacao": "Pintar palavras erradas de vermelho, certas de verde.",
+        "abstrato": "Ditados e autocorreção."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-Xa-lit-fluencia-leitora",
+          "competencia": "Consciência fonológica e segmentação silábica correta das palavras",
+          "sinal_falha": "Omite sílabas, junta palavras (hiposegmentação) ou troca consoantes surdas/sonoras (p/b, t/d, f/v).",
+          "atividade_recuperacao": "Ditado interativo de pares mínimos (ex.: faca/vaca, pata/bata) batendo palmas às sílabas antes de escrever."
+        },
+        {
+          "id": "pt-3a-gram-acentuacao",
+          "competencia": "Identificação da sílaba tónica e regras base de acentuação",
+          "sinal_falha": "Coloca acentos ao acaso ou troca acento agudo/circunflexo.",
+          "atividade_recuperacao": "Chamar a palavra \"à janela\" (ex.: ca-FÉ, LÁ-pis) para ouvir primeiro a sílaba forte."
+        }
+      ],
+      "tags_pesquisa": [
+        "virgula no vocativo",
+        "coerencia verbal",
+        "observavam e pousou",
+        "-am vs -ao",
+        "escrita manual",
+        "sibilantes",
+        "c vs ss vs ç",
+        "ch vs x",
+        "disortografia",
+        "pontuacao",
+        "disgrafia",
+        "teclado compensatorio",
+        "co-op",
+        "legibilidade primeiro",
+        "8-10 anos"
+      ],
+      "alertas_iave": "ModA: contrastar passado contínuo vs. pontual («observavam … pousou»), passado «-am» vs. futuro «-ão», e aplicação funcional da vírgula no vocativo («Tiago, podes ler…»). Privilegiar execução manuscrita em papel (superioridade d = 0,63–0,76).",
+      "distratores_iave": [
+        {
+          "erro_comum": "Omitir a vírgula do vocativo ou colocá-la a separar verbo e complemento.",
+          "distrator_gerado": "Escrever \"Tiago podes, ler o primeiro parágrafo?\" em vez de \"Tiago, podes ler...?\"."
+        }
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Ditado ou cópia curta de palavras-alvo por família ortográfica com pistas fonológicas PT-PT e revisão passo a passo.",
+        "nivel_2_padrao": "Aplicação das regras de ortografia, acentuação, hífen e pontuação na revisão de um texto breve com grelha de controlo.",
+        "nivel_3_desafio": "Edição e correção autónoma de um texto com erros variados de ortografia e pontuação, justificando cada correção aplicada."
+      }
+    },
+    {
+      "id": "pt-4a-leit-inf-deducao",
+      "ano": [
+        4
+      ],
+      "dominio": "Leitura e Educação Literária",
+      "subdominio": "Inferência e Dedução",
+      "conteudo_dge": "Realizar inferências a partir da leitura de textos integrais.",
+      "tags_pesquisa": [
+        "inferência",
+        "dedução",
+        "leitura profunda",
+        "implícito"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "N/A",
+        "descricao": "Falha na identificação de sentimentos não explícitos e motivações de personagens.",
+        "percentagem_erro": 81,
+        "fonte": "IAVE Relatório PA 2016/2024; PIRLS 2021 (Processos de Nível Superior)",
+        "erro_tipico": "Aluno responde apenas com informação literal (Right There) ou baseada na sua opinião pessoal sem suporte no texto."
+      },
+      "agente_ia_responsavel": "Detetive de Inferências",
+      "metodologia_ativa": [
+        "QAR (Question-Answer Relationships)"
+      ],
+      "prompt_instructions": {
+        "gerar_texto": "Texto narrativo com lacunas de informação intencionais (show, don't tell).",
+        "gerar_questoes": ""
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Suporte: Texto com frases curtas. As pistas para a inferência estão sublinhadas a amarelo (scaffolding visual). Tipo pergunta: Escolha múltipla com distratores implausíveis.",
+        "nivel_2_padrao": "Suporte: Texto normal. Perguntas abertas com guião de início de frase ('Eu penso que a personagem sentiu... porque no texto diz...').",
+        "nivel_3_desafio": "Suporte: Texto complexo. Pedido para criar uma pergunta 'Autor e Eu' para um colega responder (Ensino Recíproco)."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-4a-leit-inferencia",
+          "competencia": "Dedução a partir de pistas locais do texto (sentimentos, intenções, consequências)",
+          "sinal_falha": "Confunde factos literais com interpretações globais do texto.",
+          "atividade_recuperacao": "Tabela de 2 colunas: \"O que o texto diz mesmo\" vs. \"O que eu concluo por causa disso\"."
+        }
+      ]
+    },
+    {
+      "id": "pt-3a-esc-plan-srsd",
+      "ano": [
+        3
+      ],
+      "dominio": "Escrita",
+      "subdominio": "Planeamento e Textualização",
+      "conteudo_dge": "Planificar a escrita de textos.",
+      "tags_pesquisa": [
+        "planeamento",
+        "escrita",
+        "SRSD",
+        "P.O.E.",
+        "escrita manual papel vs teclado",
+        "pirls digital -11 pts",
+        "planificar escrever rever",
+        "planeamento escrita",
+        "rascunho guiado",
+        "organizador grafico"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "ModA 2025 Produzir textos: 47,4 pts (vs. 53,7 Compreender textos); PIRLS 2021: 531 papel vs. 520 digital (nota: 26,8% impresso na p. 67 tem soma 100,3% no relatório IAVE — confirmar antes de citar)",
+        "descricao": "Escrita por associação de ideias (knowledge-telling) sem planificação nem revisão; desfasamento de −11 pontos no digital em PIRLS 2021 e diferença de 67 pts associada ao estatuto socioeconómico.",
+        "fonte": "IAVE ModA 2025 & Brochura PIRLS 2021"
+      },
+      "agente_ia_responsavel": "Arquiteto da Escrita",
+      "metodologia_ativa": [
+        "SRSD (Self-Regulated Strategy Development)"
+      ],
+      "mnemonica_ativa": "P.O.E. (Planear, Organizar, Escrever)",
+      "recursos_gerados": {
+        "guiao_planeamento": {
+          "tipo": "Organizador Gráfico",
+          "estrutura": [
+            "Tópico",
+            "3 Ideias",
+            "Conclusão"
+          ]
+        },
+        "texto_modelo": {
+          "instrucao": "Gerar dois textos sobre o mesmo tema: um excelente (que seguiu o plano) e um fraco (sem plano).",
+          "atividade": "Identificar as diferenças."
+        },
+        "cartoes_autoinstrucao": [
+          "Já reli o meu plano?",
+          "As minhas ideias fazem sentido?",
+          "Usei palavras de ligação?"
+        ]
+      },
+      "alertas_iave": "Prioridade P1 ModA 2025 (Produzir textos 47,4 pts) & PIRLS 2021 (531 papel vs. 520 digital, −11 pts): combinar andaimes SRSD em papel (Planificar → Redigir/Textualizar → Rever com pares e critérios visíveis) e escrita manual regular.",
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartão visual SRSD passo a passo (Escolher tema, Listar 3 ideias, Ordenar, Rever) com frases iniciadoras de apoio.",
+        "nivel_2_padrao": "Planificação autónoma por esquema de ideias, redação do rascunho e revisão orientada por critérios claros.",
+        "nivel_3_desafio": "Execução integral do ciclo de escrita (planificar, textualizar, rever e melhorar vocabulário) de forma autónoma sem cartão-guia."
+      }
+    },
+    {
+      "id": "pt-4a-leit-inferencia",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Leitura e Educação Literária",
+      "subdominio": "Compreensão da Leitura (Inferencial)",
+      "conteudo_dge": "Realizar inferências a partir da leitura de textos integrais, justificando deduções com pistas do texto e conhecimentos prévios.",
+      "tags_pesquisa": [
+        "inferência",
+        "dedução",
+        "implícito",
+        "leitura profunda",
+        "detetive",
+        "organizador inferencial",
+        "prioridade_4ano",
+        "inferencia explicita vs implicita",
+        "leitura critica"
+      ],
+      "prioridade_iave_4ano": true,
+      "urgencia_iave": "muito_elevada",
+      "formula_inferencial": "[O que o texto diz] + [O que eu já sei] = [A minha inferência]",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Compreensão Inferencial (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Distingue informação explícita (literal) de informação implícita (inferencial)?",
+          "peso": 0.5,
+          "tipo_avaliacao": "automatica",
+          "icon": "search",
+          "cor": "#4ECDC4"
+        },
+        {
+          "criterio": "Justifica a inferência cruzando pistas do texto com o conhecimento do mundo?",
+          "peso": 0.5,
+          "tipo_avaliacao": "automatica",
+          "icon": "brain",
+          "cor": "#FF6B6B"
+        }
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "25% (digital) / 21% (papel) abaixo do nível Intermédio (PIRLS 2021)",
+        "percentagem_erro": 70,
+        "percentagem_erro_nacional": "PIRLS 2021: 25% (digital) e 21% (papel) não atingem o nível Intermédio; ModA 2025 Compreender textos = 53,7 pts",
+        "descricao": "Leitura mecânica 'palavra a palavra' que sobrecarrega a memória de trabalho. Dificuldade em justificar respostas quando a informação não está literal (Erro típico: inventar opinião pessoal desligada das pistas do texto).",
+        "fonte": "IAVE Provas ModA 4.º ano (2025); PIRLS 2021"
+      },
+      "agente_ia_responsavel": "Detetive de Inferências",
+      "metodologia_ativa": [
+        "QAR (Relação Pergunta-Resposta) + Organizador Cognitivo"
+      ],
+      "prompt_instructions": {
+        "gerar_texto": "Texto narrativo curto com lacunas de informação intencionais (técnica 'Show, Don't Tell').",
+        "organizador_cognitivo": "Obrigatório incluir organizador em 3 colunas: [O que o texto diz] + [O que eu já sei] = [A minha inferência].",
+        "gerar_questoes": "Gerar 1 pergunta 'Aí Mesmo' (Literal), 2 'Pensa e Procura' (Inferência Local) e 1 'Autor e Eu' (Inferência Global)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Nível 1 (Apoio Visual): Palavras-chave destacadas a cores no texto e cartões de emoções/pistas para seleção guiada.",
+        "nivel_2_padrao": "Nível 2 (Padrão com Guião): Preenchimento do organizador: [O que o texto diz] + [O que eu já sei] = [A minha inferência].",
+        "nivel_3_desafio": "Nível 3 (Desafio de Reescrita): 'Altera 3 palavras no texto para mudar o sentimento/motivação da personagem'."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "inferencia_critica",
+          "threshold": "< 35%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Treino sistemático com técnica Show, Don't Tell e organizadores visuais antes de leitura autónoma",
+          "urgencia": "alta",
+          "duracao_estimada": "3 semanas"
+        },
+        "trigger_risco": {
+          "nome": "inferencia_risco",
+          "threshold": "35-55%",
+          "recomendacao": "Prática de leitura orientada com modelação do pensamento em voz alta (Think Aloud)",
+          "urgencia": "media",
+          "duracao_estimada": "2 semanas"
+        }
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-Xa-lit-fluencia-leitora",
+          "competencia": "Leitura expressiva com respeito pela pontuação e prosódia frásica",
+          "sinal_falha": "Ignora pontos finais/vírgulas e junta ideias de personagens diferentes, perdendo inferências.",
+          "atividade_recuperacao": "Leitura modelada pelo professor (Think-Aloud) assinalando pausas nas vírgulas e pontos com lápis de cor."
+        },
+        {
+          "id": "pt-Xa-lit-compreensao-implicita",
+          "competencia": "Identificação de referentes (pronomes \"ele/ela/lhes\") e causas implícitas no texto",
+          "sinal_falha": "Não percebe a quem se refere o pronome ou o sentido de expressões inferenciais.",
+          "atividade_recuperacao": "Exercício de ligar com setas no texto cada pronome (\"ele\", \"a sua\") ao nome da personagem respetiva."
+        }
+      ]
+    },
+    {
+      "id": "pt-4a-escrita-estruturada-conectores",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Escrita",
+      "subdominio": "Produção Textual Estruturada e Conectores",
+      "conteudo_dge": "Planificar, redigir e rever textos com estrutura tripartida clara (introdução, desenvolvimento, conclusão), mobilizando conectores lógicos de causa e consequência.",
+      "tags_pesquisa": [
+        "escrita",
+        "conectores",
+        "planeamento",
+        "coesão",
+        "produção de texto",
+        "estrutura textual",
+        "esqueleto",
+        "prioridade_4ano"
+      ],
+      "prioridade_iave_4ano": true,
+      "urgencia_iave": "elevada",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Estrutura Textual e Conectores (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Preenche esqueleto prévio (introdução, desenvolvimento, conclusão) antes de redigir?",
+          "peso": 0.5,
+          "tipo_avaliacao": "automatica",
+          "icon": "layout",
+          "cor": "#4ECDC4"
+        },
+        {
+          "criterio": "Utiliza conectores lógicos de causa e consequência (por isso, portanto, além disso)?",
+          "peso": 0.5,
+          "tipo_avaliacao": "automatica",
+          "icon": "link-2",
+          "cor": "#FF6B6B"
+        }
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "ModA 2025 Produzir textos: 47,4 pts (vs. 53,7 Compreender textos); Inicial global 7,7%",
+        "percentagem_erro": 57,
+        "percentagem_erro_nacional": "ModA 2025 (4.º ano): Produzir textos registou média de 47,4 pts (vs. 53,7 em Compreender textos; Português global = 51,4 pts)",
+        "descricao": "Ausência de planeamento prévio, frases soltas desarticuladas sem conectores lógicos de causa e consequência, e progressão temática frágil.",
+        "fonte": "IAVE Provas ModA 4.º Ano (2025)"
+      },
+      "agente_ia_responsavel": "Arquiteto da Escrita Estruturada",
+      "metodologia_ativa": [
+        "SRSD (Modelo POE) + Caixa de Conectores"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Nível 1 (Apoio): Frases lacunadas com conectores fornecidos ('Devemos poupar água porque...').",
+        "nivel_2_padrao": "Nível 2 (Padrão com Guião): Esqueleto prévio obrigatório e utilização de pelo menos 2 conectores de causa/consequência (portanto, por isso, além disso).",
+        "nivel_3_desafio": "Nível 3 (Desafio Autónomo): Redação de artigo de opinião completo com contra-argumento e proposta de ação prática."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "escrita_critica",
+          "threshold": "< 40%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Impor obrigatoriamente a Caixa de Conectores e o Esqueleto de Texto antes da redação",
+          "urgencia": "alta",
+          "duracao_estimada": "3 semanas"
+        },
+        "trigger_risco": {
+          "nome": "escrita_risco",
+          "threshold": "40-55%",
+          "recomendacao": "Treino focado em parágrafos de causa-consequência",
+          "urgencia": "media",
+          "duracao_estimada": "2 semanas"
+        }
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-Xa-escrita-coesao",
+          "competencia": "Uso funcional de conectores temporais e causais (\"porque\", \"por isso\", \"contudo\")",
+          "sinal_falha": "Repete o mesmo conector ou usa conectores de oposição (\"mas\") em relações de causa.",
+          "atividade_recuperacao": "Banco de conectores visível na mesa dividido por função (Tempo / Causa / Oposição / Conclusão) para encaixar em textos com lacunas."
+        },
+        {
+          "id": "pt-3a-esc-plan-srsd",
+          "competencia": "Planificação e revisão passo-a-passo (antes, durante e depois de escrever)",
+          "sinal_falha": "Começa a escrever imediatamente sem selecionar ideias nem rever o texto produzido.",
+          "atividade_recuperacao": "Checklist visual de revisão em 3 pontos: Tem início-meio-fim? Tem conectores variados? Tem pontuação?"
+        }
+      ]
+    },
+    {
+      "id": "pt-3a-escrita-texto-opiniao",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Escrita",
+      "subdominio": "Texto de Opinião",
+      "conteudo_dge": "Escrever textos de opinião, respeitando a estrutura própria.",
+      "dificuldade_iave": {
+        "percentagem_alunos": "N/A",
+        "percentagem_erro_nacional": "Elevada em Coerência/Coesão",
+        "descricao": "Textos 'lista de compras' sem conectores lógicos ou parágrafos distintos para cada argumento.",
+        "fonte": "Provas Aferição 2023/2024"
+      },
+      "agente_ia_responsavel": "Arquiteto da Escrita",
+      "metodologia_ativa": [
+        "SRSD (Modelo P.O.E. - Planear, Organizar, Escrever)"
+      ],
+      "mnemonica": "OREO (Opinião, Razão, Exemplo, Opinião reforçada)",
+      "recursos_gerados": {
+        "organizador_grafico": "Estrutura visual OREO.",
+        "checklist_autoverificacao": [
+          "Usei 'porque'?",
+          "Tenho 3 parágrafos?",
+          "A minha opinião está clara?"
+        ]
+      },
+      "tags_pesquisa": [
+        "escrita",
+        "texto de opinião",
+        "argumento",
+        "justificação",
+        "conectores"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Estrutura guiada em 3 blocos (A minha opinião / Uma razão / Conclusão) com banco de conectores argumentativos simples.",
+        "nivel_2_padrao": "Redação de texto de opinião curto com posição clara, dois argumentos pertinentes e conclusão coerente.",
+        "nivel_3_desafio": "Escrita autónoma de texto de opinião respondendo a um ponto de vista diferente com contra-argumento respeitoso e sem andaimes."
+      }
+    },
+    {
+      "id": "pt-1a-leit-decodificacao-heartwords",
+      "ano": [
+        1,
+        2
+      ],
+      "dominio": "Leitura e Escrita",
+      "subdominio": "Iniciação Grafo-Fonológica e Palavras-Coração",
+      "competencia_especifica": "Descodificar e codificar fonemas, grafemas e dígrafos e automatizar palavras frequentes irregulares.",
+      "conteudo_dge": "Correspondência fonema-grafema e grafema-fonema (incluindo dígrafos nh, lh, ch, qu, gu e valores posicionais de c/g/r/s), segmentação silábica/fonémica e leitura de pseudopalavras e palavras-coração.",
+      "fonte_dge": "AE Português 1.º e 2.º Anos - Leitura e Escrita",
+      "paseo": [
+        "Linguagens e textos",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "tags_pesquisa": [
+        "descodificação",
+        "fonema",
+        "grafema",
+        "dígrafos",
+        "consciência fonológica",
+        "pseudopalavras",
+        "palavras-coração",
+        "1 ano",
+        "pauta ceu-relva-terra",
+        "traco fino",
+        "motricidade fina",
+        "grafomotricidade",
+        "disgrafia",
+        "dispraxia",
+        "pdc",
+        "dissociacao instrucional",
+        "co-op",
+        "familias de tracos",
+        "c magico",
+        "inversoes b d p q",
+        "espelho",
+        "aprendizagem sem erros",
+        "errorless",
+        "mnemonicas pictoricas",
+        "eak",
+        "pista unilateral",
+        "pega funcional",
+        "20 sessoes",
+        "descodificacao",
+        "digrafos",
+        "palavras-coracao",
+        "dislexia"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "Fragilidade persistente em descodificação inicial no 1.º Ciclo",
+        "descricao": "Omissão ou troca de dígrafos e dificuldade em regras contextuais (ce/ci vs. que/qui; r/rr; s/ss).",
+        "fonte": "Estudos de Literacia Inicial PT"
+      },
+      "distratores_iave": [
+        "Ler por adivinhação da sílaba inicial em vez de descodificar toda a palavra.",
+        "Confundir fonemas surdos e sonoros (p/b, t/d, f/v)."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões fónicos com gestos articulatórios, pares mínimos e caixas de Elkonin.",
+        "nivel_2_padrao": "Jogos de leitura cronometrada de palavras regulares, dígrafos e pseudopalavras.",
+        "nivel_3_desafio": "Construção de pequenas frases e trava-línguas com os padrões ortográficos trabalhados."
+      },
+      "pre_requisitos": [],
+      "palavras_gatilho": [
+        "descodificacao",
+        "fonema",
+        "grafema",
+        "digrafos",
+        "pseudopalavras",
+        "palavras-coracao",
+        "dislexia"
+      ]
+    },
+    {
+      "id": "pt-4a-leit-textos-informativos",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Leitura",
+      "subdominio": "Artigo de Enciclopédia, Dicionário e Aviso",
+      "competencia_especifica": "Ler, selecionar informação essencial e distinguir géneros informativos e funcionais.",
+      "conteudo_dge": "Distinguir estrutura e finalidade de artigo de enciclopédia, entrada de dicionário, aviso, notícia, carta e convite; localizar informação explícita e selecionar ideias-chave.",
+      "fonte_dge": "AE Português 3.º e 4.º Anos - Leitura",
+      "paseo": [
+        "Linguagens e textos",
+        "Informação e comunicação"
+      ],
+      "tags_pesquisa": [
+        "enciclopédia",
+        "dicionário",
+        "aviso",
+        "texto informativo",
+        "géneros textuais",
+        "seleção de informação",
+        "enciclopedia",
+        "dicionario"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "42% (PIRLS / ModA)",
+        "descricao": "Dificuldade em navegar por entradas de dicionário (ordem alfabética pela 3.ª letra e abreviaturas) e selecionar apenas a informação pedida num texto enciclopédico.",
+        "fonte": "PIRLS 2021 / IAVE"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Texto informativo segmentado com subtítulos destacados a cor e glossário visual.",
+        "nivel_2_padrao": "Pesquisa guiada em artigo de enciclopédia e entrada de dicionário para responder a ficha técnica.",
+        "nivel_3_desafio": "Redigir um verbete enciclopédico ou aviso formal aplicando todas as marcas do género."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-Xa-lit-compreensao-implicita",
+          "competencia": "Compreensão literal e inferencial de textos curtos",
+          "sinal_falha": "Não localiza informação explícita nem distingue ideia principal de acessória",
+          "atividade_recuperacao": "Sublinhar palavras-chave por parágrafo com código de cores QAR."
+        }
+      ],
+      "palavras_gatilho": [
+        "enciclopedia",
+        "dicionario",
+        "aviso",
+        "texto informativo"
+      ]
+    },
+    {
+      "id": "pt-3a4a-edlit-recursos-expressivos",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Educação Literária",
+      "subdominio": "Obras Integrais e Recursos Expressivos",
+      "competencia_especifica": "Interpretar textos literários integrais e reconhecer recursos expressivos elementares.",
+      "conteudo_dge": "Leitura integral de obras do PNL (narrativa, poesia, teatro); identificação e fruição de onomatopeias, comparações, trocadilhos, interjeições, rima e estrofe/verso.",
+      "fonte_dge": "AE Português 3.º e 4.º Anos - Educação Literária",
+      "paseo": [
+        "Sensibilidade estética e artística",
+        "Linguagens e textos",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "educação literária",
+        "onomatopeia",
+        "comparação",
+        "trocadilho",
+        "interjeição",
+        "poesia",
+        "pnl",
+        "obra integral",
+        "comparacao",
+        "educacao literaria",
+        "recursos expressivos",
+        "poema"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "48% (IAVE / PIRLS)",
+        "descricao": "Interpretação literal de comparações e expressões figuradas; confusão entre onomatopeia e interjeição.",
+        "fonte": "Provas de Aferição / PIRLS"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Banda desenhada e poemas curtos com ilustrações para associar sons a onomatopeias e emoções a interjeições.",
+        "nivel_2_padrao": "Sublinhar comparações e trocadilhos num poema/conto integral e explicar o sentido figurado.",
+        "nivel_3_desafio": "Criar estrofes originais ou cena dramática curta integrando comparação e onomatopeia."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-Xa-lit-compreensao-implicita",
+          "competencia": "Compreensão de sentidos implícitos em leitura literária",
+          "sinal_falha": "Interpreta apenas ao nível literal sem captar humor ou sentido figurado",
+          "atividade_recuperacao": "Explorar expressões idiomáticas ilustradas (sentido literal vs. figurado)."
+        }
+      ],
+      "palavras_gatilho": [
+        "onomatopeia",
+        "comparacao",
+        "trocadilho",
+        "educacao literaria",
+        "recursos expressivos",
+        "poema"
+      ]
+    },
+    {
+      "id": "pt-4a-escrita-discurso-direto-indireto",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Escrita",
+      "subdominio": "Discurso Direto e Discurso Indireto",
+      "competencia_especifica": "Pontuar diálogos corretamente e transformar enunciados entre discurso direto e indireto.",
+      "conteudo_dge": "Uso de dois pontos, travessão, aspas e verbos introdutores de relato; transformação de discurso direto em indireto (ajustando pessoa gramatical, tempo verbal e advérbios de lugar/tempo).",
+      "fonte_dge": "AE Português 4.º Ano - Escrita e Gramática",
+      "paseo": [
+        "Linguagens e textos",
+        "Comunicação"
+      ],
+      "tags_pesquisa": [
+        "discurso direto",
+        "discurso indireto",
+        "travessão",
+        "diálogo",
+        "pontuação",
+        "verbos declarativos",
+        "travessao",
+        "dialogo"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "56% (IAVE 4.º Ano)",
+        "descricao": "Alunos esquecem de mudar o tempo verbal e os pronomes na passagem para discurso indireto (ex.: \"Eu vou amanhã\" -> \"Ele disse que eu vou amanhã\").",
+        "fonte": "Relatórios IAVE 1.º Ciclo"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Balões de fala em banda desenhada convertidos em falas com travessão usando modelo guiado.",
+        "nivel_2_padrao": "Transformar um diálogo curto (4 falas) de discurso direto para indireto com tabela de apoio de verbos e pronomes.",
+        "nivel_3_desafio": "Redigir narrativa com alternância fluida entre narração, discurso direto e discurso indireto."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-Xa-escrita-coesao",
+          "competencia": "Coesão textual, pontuação básica e pronominalização",
+          "sinal_falha": "Não usa pontuação de diálogo nem ajusta pronomes referenciais",
+          "atividade_recuperacao": "Reconstruir diálogos recortados separando a voz do narrador da voz das personagens."
+        }
+      ],
+      "palavras_gatilho": [
+        "discurso direto",
+        "discurso indireto",
+        "travessao",
+        "dialogo"
+      ]
+    },
+    {
+      "id": "pt-4a-gram-derivacao-preposicao",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Gramática",
+      "subdominio": "Formação de Palavras (Derivação) e Classes de Palavras",
+      "competencia_especifica": "Analisar a formação de palavras por derivação e identificar preposições e determinantes interrogativos.",
+      "conteudo_dge": "Distinção entre palavra simples e complexa; base, radical e afixos (prefixos e sufixos); famílias de palavras; reconhecimento de preposição e determinante interrogativo em contexto frásico.",
+      "fonte_dge": "AE Português 3.º e 4.º Anos - Gramática",
+      "paseo": [
+        "Linguagens e textos",
+        "Sistematizador/organizador"
+      ],
+      "tags_pesquisa": [
+        "formação de palavras",
+        "derivação",
+        "prefixo",
+        "sufixo",
+        "radical",
+        "família de palavras",
+        "preposição",
+        "determinante interrogativo",
+        "derivacao",
+        "preposicao",
+        "formacao de palavras"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "51% (ModA / IAVE)",
+        "descricao": "Confusão entre prefixo e sufixo e dificuldade em distinguir palavras da mesma família de palavras apenas parecidas graficamente.",
+        "fonte": "Provas de Aferição / IAVE"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões encaixáveis de cor diferente para prefixo + radical + sufixo (ex.: des- + fazer; flor + -ista).",
+        "nivel_2_padrao": "Agrupar famílias de palavras eliminando intrusos e classificar preposições em frases simples.",
+        "nivel_3_desafio": "Deduzir significados de palavras desconhecidas usando análise morfológica de prefixos e sufixos."
+      },
+      "pre_requisitos": [
+        {
+          "id": "pt-2a-gram-determinantes",
+          "competencia": "Identificação de classes básicas (nome, adjetivo, determinante artigo)",
+          "sinal_falha": "Não distingue a classe base antes de analisar a derivação",
+          "atividade_recuperacao": "Classificar cartões de nomes, verbos e adjetivos em frases curtas."
+        }
+      ],
+      "palavras_gatilho": [
+        "derivacao",
+        "prefixo",
+        "sufixo",
+        "radical",
+        "preposicao",
+        "determinante interrogativo",
+        "formacao de palavras"
+      ]
+    },
+    {
+      "id": "pt-3a4a-lit-lendas-autores-algarve",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Educação Literária e Lexicologia",
+      "subdominio": "Lendas do Algarve (Amendoeiras em Flor, Moura Floripes), Palavras Árabes (al-) e Autores Regionais",
+      "competencia_especifica": "Interpretar, recontar e dramatizar lendas e textos de autores ligados ao Algarve e reconhecer a herança lexical árabe no Português.",
+      "conteudo_dge": "Leitura, reconto e dramatização de lendas algarvias (Lenda das Amendoeiras em Flor com Ibne-Almundim e Gilda; Lenda da Moura Floripes em Olhão); textos de Sophia de Mello Breyner Andresen (Lagos/Histórias da Terra e do Mar), Manuel Teixeira Gomes (Portimão) e António Aleixo; vocabulário de origem árabe iniciado por al- (alfarroba, albufeira, alcatruz, almude, Algarve).",
+      "fonte_dge": "AE Português 2.º, 3.º e 4.º Anos · Plano Nacional de Leitura & Territorialização",
+      "paseo": [
+        "Linguagens e textos",
+        "Sensibilidade estética e artística",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "lenda das amendoeiras em flor",
+        "moura floripes",
+        "sophia de mello breyner",
+        "manuel teixeira gomes",
+        "antonio aleixo",
+        "palavras al-",
+        "algarve",
+        "amendoeiras em flor",
+        "palavras com al-",
+        "sophia lagos"
+      ],
+      "estrutura_cra": {
+        "concreto": "Cartões ilustrados de palavras iniciadas por «al-» (alfarroba, albufeira, alcatruz, almude) e leitura dramatizada a duas vozes.",
+        "representacao": "Mapa literário do Algarve (Lagos — Sophia, Portimão — Teixeira Gomes, Silves — Amendoeiras em Flor, Olhão — Moura Floripes).",
+        "abstrato": "Produção escrita ou reconto estruturado com conectores temporais e campo lexical do património."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Leitura por papéis com banco de palavras árabes (al-) e ordenação de 3 cenas da Lenda das Amendoeiras em Flor.",
+        "nivel_2_padrao": "Compreensão inferencial a partir de poema de Sophia ou quadra de António Aleixo com explicação de 3 vocábulos iniciados por al-.",
+        "nivel_3_desafio": "Criação de cena teatral ou texto opinativo ligando a poesia marítima de Sophia ao litoral algarvio."
+      },
+      "palavras_gatilho": [
+        "amendoeiras em flor",
+        "moura floripes",
+        "palavras com al-",
+        "sophia lagos",
+        "manuel teixeira gomes"
+      ],
+      "ambito": "regional_algarve"
+    },
+    {
+      "id": "pt-1a4a-lei-ensino-reciproco-csr",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Leitura",
+      "subdominio": "Ensino Recíproco (4 Papéis), Cartões Clunk (CSR) e Equação da Inferência (Gap-Filling)",
+      "competencia_especifica": "Monitorizar ativamente a compreensão leitora através dos 4 papéis do Ensino Recíproco (Prever, Clarificar, Questionar, Resumir), reparar ruturas lexicais com Cartões Clunk e realizar inferências implícitas por Gap-Filling.",
+      "conteudo_dge": "Estratégias metacognitivas de compreensão leitora (Ensino Recíproco de Palincsar & Brown, d = 0,74–0,88): Prever, Clarificar (Cartões Clunk CSR com 4 estratégias Fix-Up), Questionar e Resumir em paragens estruturadas (🛑); Equação da Inferência por tabela Gap-Filling de 3 colunas (Elbro & Buch-Iversen, d = 0,92) e laboratório de coesão «Muda o Conector, Muda o Sentido» (porque, portanto, embora, contudo).",
+      "fonte_dge": "AE Português 1.º ao 4.º Ano · Relatório ModA 2025 · Evidência Científica NotebookLM",
+      "paseo": [
+        "Linguagens e textos",
+        "Pensamento crítico e pensamento criativo",
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "alertas_iave": "ModA 2025: Produzir textos = 47,4 pts (vs. 53,7 pts em Compreender textos) e PIRLS 2021 (25% digital / 21% papel abaixo do nível Intermédio): combinar andaimes de inferência e escrita processual com conectores.",
+      "articulacao_cidadania": {
+        "dimensao_2025": "Direitos Humanos & Media (Despacho n.º 10637-A/2025)",
+        "projeto": "Mesa redonda recíproca sobre notícias escolares e contos de inclusão com rotação dos 4 papéis."
+      },
+      "tags_pesquisa": [
+        "ensino reciproco",
+        "reciprocal teaching",
+        "preditor",
+        "clarificador",
+        "questionador",
+        "resumidor",
+        "cartoes clunk",
+        "csr",
+        "equacao da inferencia",
+        "gap-filling",
+        "muda o conector",
+        "estrategias metacognitivas leitura",
+        "preditor clarificador"
+      ],
+      "estrutura_cra": {
+        "concreto": "Cartões físicos recortáveis dos 4 papéis (🔮 Preditor, 🔍 Clarificador/Clunk, ❓ Questionador, 📝 Resumidor) e leitura com paragens 🛑 (Compreensão Oral com Talking Frames no 1.º/2.º ano).",
+        "representacao": "Tabela Gap-Filling de 3 colunas ([Pistas do Texto] + [O que já sei] = [Inferência]) e organizador dos 4 quadrantes.",
+        "abstrato": "Reescrita autónoma alterando conectores lógicos ('Muda o Conector, Muda o Sentido') e mudança de perspetiva narrativa sem andaime procedimental (Fading Nível 3)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões visuais com frases-guia pré-iniciadas ('Eu prevejo que... porque...'), pistas sublinhadas no texto e glossário ilustrado.",
+        "nivel_2_padrao": "Folha de registo em 4 quadrantes nas paragens 🛑, preenchimento da Tabela Gap-Filling de Inferência e substituição de 2 conectores.",
+        "nivel_3_desafio": "Fading completo de andaimes (Expertise Reversal Effect): formular perguntas de inferência implícita e reescrever o excerto mudando a intenção da personagem sem adjetivos diretos."
+      },
+      "palavras_gatilho": [
+        "ensino reciproco",
+        "cartoes clunk",
+        "equacao da inferencia",
+        "gap-filling",
+        "muda o conector",
+        "preditor clarificador"
+      ]
+    },
+    {
+      "id": "pt-1a-fon-consciencia-silabas",
+      "ano": [
+        1
+      ],
+      "dominio": "Leitura e Educação Literária",
+      "subdominio": "Consciência Fonológica, Sílabas e Pares Surdas/Sonoras",
+      "competencia_especifica": "Segmentar palavras em sílabas e fonemas (Caixas de Elkonin), discriminar pares consonânticos surdos/sonoros (p/b, t/d, f/v, c/g) e associar grafemas a fonemas em palavras decodificáveis do Método das 28 Palavras.",
+      "conteudo_dge": "Segmentação silábica (contagem com palmas) e fonémica (Caixas de Elkonin PT-PT com dígrafos rr, ss, ch, lh, nh como 1 som); discriminação auditiva e articulatória de pares p/b, t/d, f/v, c/g; leitura inicial de sílabas CV e frases curtas decodificáveis.",
+      "fonte_dge": "AE Português 1.º Ano (DGE / Março 2026) · Ciência da Leitura PT-PT",
+      "paseo": [
+        "Linguagens e textos",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "alertas_iave": "Sinalizar precocemente trocas persistentes entre surdas/sonoras e espelhamento b/d/p/q; manter texto decodificável com redução vocálica PT-PT.",
+      "tags_pesquisa": [
+        "consciencia fonologica",
+        "1 ano",
+        "silabas",
+        "elkonin",
+        "28 palavras",
+        "surdas sonoras",
+        "descoberta letra",
+        "1 ano leitura",
+        "consciencia fonologica 1 ano",
+        "pares p b t d"
+      ],
+      "estrutura_cra": {
+        "concreto": "Bater palmas por sílaba e deslizar fichas coloridas dentro de caixas de som físicas enquanto se pronuncia a palavra devagar.",
+        "representacao": "Caixas de Elkonin, cartões de sílabas para juntar e pares de palavras para ligar com pinos à respetiva imagem/letra.",
+        "abstrato": "Completar a sílaba ou letra em falta na palavra (p/b, t/d, f/v) e ler frases curtas de 4 a 6 palavras com sentido."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Palavras dissílabas regulares (pato, bola, fada) com Caixas de Elkonin desenhadas e banco de duas opções para rodear.",
+        "nivel_2_padrao": "Segmentar sílabas e fonemas de palavras com dígrafos (carro, folha), distinguir p/b ou t/d e ligar palavra a frase curta.",
+        "nivel_3_desafio": "Construir novas palavras trocando a sílaba inicial ou final e escrever uma frase simples ligando duas palavras decodificadas."
+      },
+      "palavras_gatilho": [
+        "1 ano leitura",
+        "consciencia fonologica 1 ano",
+        "28 palavras",
+        "elkonin",
+        "pares p b t d"
+      ]
+    },
+    {
+      "id": "pt-1a-esc-caligrafia-frases",
+      "ano": [
+        1
+      ],
+      "dominio": "Escrita",
+      "subdominio": "Grafomotricidade, Pauta Céu-Relva-Terra e Frases Simples",
+      "competencia_especifica": "Executar o traçado legível de letras e palavras em pauta caligráfica Céu-Relva-Terra com pega correta, respeitar os espaços entre palavras e escrever frases simples a partir de imagens ou palavras dadas.",
+      "conteudo_dge": "Aquecimento de motricidade fina e orientação espacial na folha; traçado direcional das letras minúsculas e maiúsculas na pauta Céu-Relva-Terra; segmentação de palavras coladas; construção de frases simples (Quem? Faz o quê?) com maiúscula inicial e ponto final.",
+      "fonte_dge": "AE Português 1.º Ano (DGE / Março 2026)",
+      "paseo": [
+        "Linguagens e textos",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "alertas_iave": "Reduzir a sobrecarga motora com frases curtas e oralidade prévia em voz alta antes de passar ao lápis.",
+      "tags_pesquisa": [
+        "caligrafia",
+        "ceu relva terra",
+        "motricidade fina",
+        "frases simples",
+        "1 ano escrita",
+        "separar palavras",
+        "caligrafia 1 ano",
+        "pauta ceu relva terra",
+        "casinha da letra",
+        "escrever frases 1 ano"
+      ],
+      "estrutura_cra": {
+        "concreto": "Traçar letras no ar, na areia ou com dedo sobre cartões táteis antes do lápis, verbalizando onde começa cada traço.",
+        "representacao": "Pauta Céu-Relva-Terra (Casinha da Letra) com ponto de partida e seta, e cartões de palavras ordenáveis para formar uma frase.",
+        "abstrato": "Separar palavras numa frase colada (ex.: Ogatomia.) e escrever autonomamente 1 a 2 frases curtas sobre uma ilustração."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Traçado guiado na pauta Céu-Relva-Terra com modelo pontilhado e ordenação de 3 cartões de palavras já ilustrados.",
+        "nivel_2_padrao": "Copiar e completar palavras na pauta de 4 linhas, separar 2 frases com palavras juntas e escrever uma frase com maiúscula e ponto final.",
+        "nivel_3_desafio": "Expandir uma frase simples respondendo a «Onde?» ou «Quando?» e rever autonomamente a maiúscula inicial, os espaços e o ponto final."
+      },
+      "palavras_gatilho": [
+        "caligrafia 1 ano",
+        "pauta ceu relva terra",
+        "casinha da letra",
+        "escrever frases 1 ano"
+      ]
+    }
+  ],
+  "metadata": {
+    "total_items": 30,
+    "dominios": [
+      "Leitura e Educação Literária",
+      "Oralidade",
+      "Escrita",
+      "Gramática",
+      "Leitura e Escrita",
+      "Leitura",
+      "Educação Literária",
+      "Educação Literária e Lexicologia"
+    ],
+    "anos": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "triggers_disponiveis": 22,
+    "recursos_totais": 26,
+    "nota": "Foco nas Prioridades IAVE 4.º Ano: Inferência com organizador cognitivo e Escrita Estruturada com Caixa de Conectores."
+  },
+  "versao_curricular": "AE DGE 1.º Ciclo (em vigor 2026/27 · atualizável para revisão 2027/28)",
+  "avaliacao_marco_2026": {
+    "referencial": "Avaliação para a Aprendizagem — AE DGE/EduQA (Março 2026)",
+    "questoes_centrais": [
+      "Onde se encontram os alunos no seu percurso de aprendizagem?",
+      "Para onde devem progredir?",
+      "Que estratégias podem apoiar esse progresso?"
+    ],
+    "estrategias_chave": [
+      "Clarificar, compreender e partilhar os objetivos de aprendizagem e os critérios de sucesso (critérios de avaliação/verificação do sucesso).",
+      "Promover o diálogo, bem como realizar atividades e tarefas eficazes que permitam recolher informação sobre a aprendizagem.",
+      "Dar feedback que promova o desenvolvimento da aprendizagem.",
+      "Promover a aprendizagem entre pares.",
+      "Implicar os alunos como agentes da sua aprendizagem."
+    ],
+    "enfoque_portugues": "Regulação contínua da compreensão na leitura e no oral, fluência leitora, consciência fonológica/linguística e planificação/revisão autónoma da escrita."
+  }
+}

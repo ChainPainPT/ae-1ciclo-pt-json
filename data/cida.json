@@ -1,0 +1,1377 @@
+{
+  "disciplina": "Cidadania e Desenvolvimento",
+  "ciclo": "1.º Ciclo",
+  "versao_documental": "AE Cidadania e Desenvolvimento (ENEC 2025 · DGE/EduQA Março 2026) + PASEO + ODS + DL n.º 208/2026",
+  "versao_metodologica": "P4C (Filosofia para Crianças) + Debate Regrado + Aprendizagem em Serviço",
+  "metodologias_chave": [
+    "P4C (Filosofia para Crianças)",
+    "Debate Regrado",
+    "Aprendizagem em Serviço"
+  ],
+  "data_atualizacao": "2026-12-25",
+  "quadro_normativo": "Aprendizagens Essenciais de Cidadania e Desenvolvimento (1 set 2025) + ENEC 2025",
+  "dimensoes_obrigatorias_setembro_2025": [
+    {
+      "grupo": 1,
+      "numero": 1,
+      "nome": "Direitos Humanos",
+      "foco": "Dignidade humana, direitos da criança, justiça e liberdade (obrigatório todos os anos)"
+    },
+    {
+      "grupo": 1,
+      "numero": 2,
+      "nome": "Democracia e Instituições Políticas",
+      "foco": "Participação democrática, eleições, assembleia de turma, poder local e nacional (obrigatório todos os anos)"
+    },
+    {
+      "grupo": 1,
+      "numero": 3,
+      "nome": "Desenvolvimento Sustentável",
+      "foco": "Preservação ambiental, oceano/Escola Azul, consumo responsável e alterações climáticas (obrigatório todos os anos)"
+    },
+    {
+      "grupo": 1,
+      "numero": 4,
+      "nome": "Literacia Financeira e Empreendedorismo",
+      "foco": "Necessidades vs. desejos, poupança, orçamento simples e iniciativa (obrigatório todos os anos)"
+    },
+    {
+      "grupo": 2,
+      "numero": 5,
+      "nome": "Pluralismo e Diversidade Cultural",
+      "foco": "Diálogo intercultural, respeito pela diferença e combate a estereótipos (obrigatório 1.º Ciclo)"
+    },
+    {
+      "grupo": 2,
+      "numero": 6,
+      "nome": "Media",
+      "foco": "Leitura crítica da informação, segurança digital e verificação de fontes (obrigatório 1.º Ciclo)"
+    },
+    {
+      "grupo": 2,
+      "numero": 7,
+      "nome": "Saúde",
+      "foco": "Alimentação saudável, sono, higiene, atividade física e bem-estar socioemocional (obrigatório 1.º Ciclo)"
+    },
+    {
+      "grupo": 2,
+      "numero": 8,
+      "nome": "Risco e Segurança Rodoviária",
+      "foco": "Mobilidade segura (peão/bicicleta/passageiro), sinalização e proteção civil (obrigatório 1.º Ciclo)"
+    }
+  ],
+  "meta_dados": {
+    "fontes": [
+      "Despacho n.º 10637-A/2025, de 9 de setembro",
+      "Estratégia Nacional de Educação para a Cidadania (ENEC)",
+      "Referencial de Educação Financeira (DGE) & Plano Nacional de Formação Financeira — Todos Contam (Caderno 1.º Ciclo)",
+      "PASEO",
+      "Objetivos de Desenvolvimento Sustentável (ODS)"
+    ],
+    "foco_recuperacao": [
+      "Avaliação Objetiva",
+      "Pensamento Crítico",
+      "Ação Cívica Integrada"
+    ]
+  },
+  "modulos": [
+    {
+      "id": "cida_rubricas_transversal",
+      "titulo": "Gerador de Avaliação de Cidadania (Rubricas)",
+      "anos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Transversal",
+      "dificuldade_iave": {
+        "descricao": "Avaliação subjetiva e baseada apenas no comportamento/assiduidade.",
+        "fonte": "Relatórios DGE / CNE"
+      },
+      "metodologia_ativa": {
+        "nome": "Avaliação Autêntica",
+        "ferramenta": "Rubricas Descritivas"
+      },
+      "prompt_instruction": "Gera uma grelha de avaliação para a competência 'Trabalho de Grupo'. Define 4 níveis: Nível 1 (Passivo/Disruptivo), Nível 2 (Participa quando solicitado), Nível 3 (Participa e cumpre tarefas), Nível 4 (Lidera, inclui os outros e resolve conflitos).",
+      "diferenciacao_dua": "Incluir versão simplificada com 'smilies' para autoavaliação do aluno."
+    },
+    {
+      "id": "cida_pensamento_critico_p4c",
+      "titulo": "Comunidade de Investigação Filosófica",
+      "anos": [
+        3,
+        4
+      ],
+      "dominio": "Direitos Humanos / Ética",
+      "dificuldade_iave": {
+        "descricao": "Dificuldade em argumentar e aceitar pontos de vista diferentes.",
+        "fonte": "PASEO"
+      },
+      "metodologia_ativa": {
+        "nome": "P4C (Filosofia para Crianças)",
+        "tecnica": "Estímulo -> Pergunta -> Diálogo"
+      },
+      "prompt_instruction": "Cria um dilema ético adequado a crianças de 9 anos (ex: 'Encontrar uma carteira'). Gera 5 perguntas socráticas para o professor usar que não tenham resposta 'Sim/Não' (ex: 'O que significa ser honesto se ninguém estiver a ver?')."
+    },
+    {
+      "id": "cida_literacia_financeira_1ciclo",
+      "titulo": "Educação Financeira Infantil (Todos Contam / DGE)",
+      "anos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Literacia Financeira e Empreendedorismo",
+      "dificuldade_iave": {
+        "descricao": "Confusão entre desejo imediato e necessidade básica; dificuldade em comparar preços, calcular trocos e prever imprevistos num orçamento simples.",
+        "fonte": "Referencial de Educação Financeira (DGE) / Todos Contam"
+      },
+      "metodologia_ativa": {
+        "nome": "Simulação 'E se...' + Método dos 3 Potes",
+        "ferramenta": "Gastar · Poupar · Doar/Ajudar (Euros €)"
+      },
+      "prompt_instruction": "Constrói uma ficha progressiva de Literacia Financeira (Todos Contam / Caderno 1.º Ciclo DGE): no 1.º/2.º ano trabalha moedas e notas (€), origem do dinheiro (trabalho/esforço), Necessidades vs. Desejos e o mealheiro em 3 potes (Gastar, Poupar, Ajudar); no 3.º/4.º ano inclui comparação de preços nas compras do dia a dia, cálculo de trocos, mini-orçamento com imprevistos, cenários 'e se...' antes de gastar e segurança digital básica com adultos.",
+      "diferenciacao_dua": "Nível 1 com cartões visuais Preciso vs. Quero e 3 potes ilustrados; Nível 2 com lista de compras e troco em €; Nível 3 com orçamento mensal, imprevisto e decisão justificada."
+    }
+  ],
+  "itens": [
+    {
+      "id": "cida-emocional-literacia",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Desenvolvimento Socioemocional",
+      "subdominio": "Literacia Emocional",
+      "conteudo_dge": "Identificar e nomear emoções próprias e dos outros. Regulação emocional básica.",
+      "tags_pesquisa": [
+        "emoções",
+        "sentimentos",
+        "raiva",
+        "tristeza",
+        "alegria",
+        "medo",
+        "literacia emocional"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "30-40% (estimativa)",
+        "descricao": "Dificuldade em identificar e nomear emoções. Confusão entre emoções semelhantes. Pouca regulação.",
+        "fonte": "Estudos de desenvolvimento socioemocional"
+      },
+      "alertas_iave": "Alunos que não sabem nomear emoções tendem a agir impulsivamente ou a retrair-se.",
+      "estrategia_intervencao": [
+        "Vocabulário Emocional: Ensinar nomes de emoções com imagens de rostos",
+        "Sinais Corporais: 'Quando sinto raiva, o meu coração bate rápido. E o teu?'",
+        "Termómetro de Emoções: Escala visual de 1 (calmo) a 5 (a explodir)",
+        "Roda de Emoções: Diariamente, cada aluno partilha como se sente"
+      ],
+      "exercicio_pratico": [
+        "Roda de Emoções: 'Hoje sinto-me... porque...'",
+        "Jogo de Rostos: Adivinhar emoção pela expressão facial",
+        "Diário de Emoções: Colorir carinha correspondente ao dia"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Vocabulário simples (feliz, triste, raiva); imagens; partilha curta",
+        "nivel_2_padrao": "Vocabulário expandido; explicar porquê; estratégias de calma",
+        "nivel_3_desafio": "Reconhecer emoções nos outros; ajudar colegas; liderar roda"
+      },
+      "metodologia_ativa": [
+        "Roda de Partilha",
+        "Jogos de Expressão",
+        "Diário Emocional"
+      ],
+      "criterios_evidencia": [
+        "O aluno nomeia as suas emoções?",
+        "O aluno reconhece emoções nos outros?",
+        "O aluno usa estratégias de regulação?"
+      ],
+      "enec_2025_grupo": 2,
+      "enec_2025_dimensao": "Saúde",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "cida-conflitos-resolucao",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Desenvolvimento Socioemocional",
+      "subdominio": "Resolução de Conflitos",
+      "conteudo_dge": "Comunicação não-violenta. Resolução colaborativa de conflitos. Assertividade.",
+      "tags_pesquisa": [
+        "conflitos",
+        "zangas",
+        "resolver problemas",
+        "comunicação",
+        "assertividade",
+        "mediação"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "35% (estimativa)",
+        "descricao": "Recurso a violência (física/verbal) por falta de estratégias. Ou retração e não expressar necessidades.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Dois extremos: agressividade ou passividade. Ensinar assertividade como terceira via.",
+      "estrategia_intervencao": [
+        "Comunicação Não-Violenta: 'Quando tu..., eu sinto..., porque..., preciso de...'",
+        "Role-Play de Conflitos: Dramatizar e resolver juntos",
+        "Mediação por Pares: Alunos treinados ajudam a resolver conflitos de colegas",
+        "Escuta Ativa: Repetir o que o outro disse antes de responder"
+      ],
+      "exercicio_pratico": [
+        "Role-Play: 'Ambos querem o mesmo brinquedo' - como resolver?",
+        "Frases-EU: Treinar 'Eu sinto X quando Y' em vez de 'Tu és mau'",
+        "Árvore das Soluções: Brainstorm de soluções possíveis para um conflito"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Conflitos simples; professor guia solução; frases dadas",
+        "nivel_2_padrao": "Conflitos moderados; alunos propõem soluções; negociação",
+        "nivel_3_desafio": "Conflitos complexos; mediação de conflitos de colegas; liderança"
+      },
+      "metodologia_ativa": [
+        "Role-Play",
+        "Mediação de Pares",
+        "Comunicação Não-Violenta"
+      ],
+      "criterios_evidencia": [
+        "O aluno comunica necessidades sem violência?",
+        "O aluno ouve o outro antes de reagir?",
+        "O aluno propõe soluções win-win?"
+      ],
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Direitos Humanos",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "cida-bullying-prevencao",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Desenvolvimento Socioemocional",
+      "subdominio": "Prevenção do Bullying",
+      "conteudo_dge": "Reconhecer situações de bullying. Papel de vítima, agressor e espectador. Suporte a vítimas.",
+      "tags_pesquisa": [
+        "bullying",
+        "violência",
+        "insultos",
+        "excluir",
+        "ajudar",
+        "denunciar",
+        "amizade"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "15-20% envolvidos (estimativa)",
+        "descricao": "Dificuldade em reconhecer bullying vs conflito pontual. Medo de denunciar. Espectadores passivos.",
+        "fonte": "Estudos sobre violência escolar"
+      },
+      "alertas_iave": "Espectadores são chave: se intervêm, bullying para. Ensinar a ser 'upstander' (defensor) não 'bystander' (passivo).",
+      "estrategia_intervencao": [
+        "Definição Clara: Bullying = repetido, intencional, desequilíbrio de poder (vs conflito pontual)",
+        "Papel do Espectador: 'O que podes fazer quando vês?' - não rir, apoiar vítima, chamar adulto",
+        "Caixa de Denúncia: Forma anónima de reportar situações",
+        "Grupos de Apoio: Alunos treinados para acolher colegas isolados"
+      ],
+      "exercicio_pratico": [
+        "Cenários: 'Isto é bullying ou conflito?' - analisar casos",
+        "Role-Play do Espectador: Praticar intervenções seguras",
+        "Cartas de Apoio: Escrever mensagens positivas para colegas"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Distinguir brincadeira de bullying; regra simples: 'Se te magoa, para'",
+        "nivel_2_padrao": "Analisar cenários; propor intervenções; apoiar colegas",
+        "nivel_3_desafio": "Liderar grupos de apoio; criar campanhas; mediação"
+      },
+      "cidadania_integrada": {
+        "dominio": "Direitos Humanos",
+        "tema": "Dignidade e Respeito",
+        "sugestao_contexto": "Todos têm direito a ser tratados com respeito. Defender os outros é defender direitos humanos."
+      },
+      "metodologia_ativa": [
+        "Análise de Cenários",
+        "Grupos de Apoio",
+        "Campanhas"
+      ],
+      "criterios_evidencia": [
+        "O aluno distingue bullying de conflito?",
+        "O aluno intervém ou pede ajuda quando presencia?",
+        "O aluno trata todos com respeito?"
+      ],
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Direitos Humanos",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "cida-empatia-perspetiva",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Desenvolvimento Socioemocional",
+      "subdominio": "Empatia e Tomada de Perspetiva",
+      "conteudo_dge": "Compreender perspetivas diferentes. Colocar-se no lugar do outro. Empatia cognitiva e afetiva.",
+      "tags_pesquisa": [
+        "empatia",
+        "compreender outros",
+        "perspetiva",
+        "ponto de vista",
+        "sentir com"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "25% (estimativa)",
+        "descricao": "Dificuldade em ver situações do ponto de vista do outro. Egocentrismo normativo na idade.",
+        "fonte": "Desenvolvimento cognitivo"
+      },
+      "estrategia_intervencao": [
+        "Histórias com Perspetivas: Ler história; recontar do ponto de vista de personagem diferente",
+        "Troca de Papéis: Drama onde alunos representam personagens opostas às suas",
+        "Perguntas de Perspetiva: 'Como achas que ele se sentiu? Porquê?'",
+        "Projetos de Ajuda: Ações concretas para ajudar outros (mais tangível que 'imaginar')"
+      ],
+      "exercicio_pratico": [
+        "Recontar História: Contar 'Os Três Porquinhos' do ponto de vista do Lobo",
+        "Role-Play de Perspetivas: Representar mesmo conflito de dois lados",
+        "Projeto Solidário: Ajudar causa concreta (recolha alimentos, visita lar)"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Emoções óbvias; perguntas guiadas; personagens familiares",
+        "nivel_2_padrao": "Perspetivas menos óbvias; análise de motivações",
+        "nivel_3_desafio": "Perspetivas complexas/controversas; debates respeitosos"
+      },
+      "metodologia_ativa": [
+        "Recontar de Perspetivas",
+        "Role-Play",
+        "Projetos Solidários"
+      ],
+      "criterios_evidencia": [
+        "O aluno considera perspetivas diferentes da sua?",
+        "O aluno demonstra empatia em situações reais?",
+        "O aluno ajuda ativamente os outros?"
+      ],
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Direitos Humanos",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "cida-regras-convivencia",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Direitos Humanos / Convivência",
+      "subdominio": "Regras e Participação Democrática",
+      "conteudo_dge": "Regras de sala de aula. Eleições de delegados. Assembleia de turma. Participação democrática.",
+      "tags_pesquisa": [
+        "comportamento",
+        "regras da sala",
+        "delegado de turma",
+        "assembleia",
+        "democracia",
+        "votar"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "20% (estimativa)",
+        "descricao": "Dificuldade em cumprir regras acordadas. Confusão entre democracia e 'fazer o que quer'.",
+        "fonte": "Observação pedagógica"
+      },
+      "estrategia_intervencao": [
+        "Regras Co-criadas: Alunos participam na criação de regras (mais adesão)",
+        "Assembleia Semanal: Espaço regular para discutir problemas da turma",
+        "Delegados com Formação: Não apenas popular, mas preparado para o papel",
+        "Consequências Lógicas: Se não cumpre regra, consequência relacionada (não castigo aleatório)"
+      ],
+      "exercicio_pratico": [
+        "Criação de Regras: Brainstorm de regras; votar; cartaz assinado por todos",
+        "Assembleia: Ordem do dia, moderador, registo de decisões",
+        "Eleição de Delegado: Campanha, programa, votação secreta"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Regras simples ilustradas; lembretes visuais; acompanhamento individual",
+        "nivel_2_padrao": "Participação nas assembleias; propor temas; cumprir acordos",
+        "nivel_3_desafio": "Moderar assembleia; ser delegado; propor melhorias"
+      },
+      "cidadania_integrada": {
+        "dominio": "Democracia",
+        "tema": "Participação Cidadã",
+        "sugestao_contexto": "A sala de aula é uma mini-sociedade. Aprendemos democracia praticando."
+      },
+      "metodologia_ativa": [
+        "Assembleia de Turma",
+        "Regras Co-criadas",
+        "Eleições"
+      ],
+      "criterios_evidencia": [
+        "O aluno cumpre regras acordadas?",
+        "O aluno participa nas assembleias?",
+        "O aluno respeita decisões democráticas?"
+      ],
+      "sugestao_atividade": "Assembleia de Turma semanal.",
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Democracia e Instituições Políticas",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "cida-sustentabilidade-ambiente",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Desenvolvimento Sustentável",
+      "subdominio": "Ambiente e Recursos Naturais",
+      "conteudo_dge": "Política dos 3R. Poupança de água e energia. Proteção da natureza.",
+      "tags_pesquisa": [
+        "reciclagem",
+        "ambiente",
+        "dia da terra",
+        "lixo",
+        "água",
+        "poupar energia",
+        "ecopontos",
+        "literacia ambiental",
+        "pegada ecologica",
+        "consumo energetico",
+        "protecao ecossistemas"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "N/A",
+        "descricao": "Conhecimento teórico mas pouca ação prática. Distância entre 'saber' e 'fazer'.",
+        "fonte": "Estudos de educação ambiental"
+      },
+      "estrategia_intervencao": [
+        "Ação Concreta: Não apenas aprender, mas FAZER (ecopontos na sala, campanha)",
+        "Impacto Visível: Medir consumo de água/energia; ver diferença após campanha",
+        "Conexão Pessoal: 'O que podes fazer em casa? Na escola?'",
+        "Projetos de Longo Prazo: Horta, compostagem, eco-escola"
+      ],
+      "exercicio_pratico": [
+        "Construir ecopontos para a sala de aula",
+        "Auditoria ambiental: Onde desperdiçamos água/energia na escola?",
+        "Campanha: Criar cartazes para reduzir desperdício"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Separar lixo com apoio visual; ações simples em casa",
+        "nivel_2_padrao": "Compreender 3R; propor ações; participar em projetos",
+        "nivel_3_desafio": "Liderar campanha; eco-delegado; investigar problemas"
+      },
+      "cidadania_integrada": {
+        "dominio": "Sustentabilidade",
+        "tema": "Responsabilidade Ambiental",
+        "sugestao_contexto": "As nossas ações hoje afetam o planeta amanhã. Pequenas ações somam."
+      },
+      "metodologia_ativa": [
+        "Aprendizagem Baseada em Projetos",
+        "Ação Comunitária"
+      ],
+      "criterios_evidencia": [
+        "O aluno pratica ações sustentáveis?",
+        "O aluno compreende impacto das suas ações?",
+        "O aluno influencia outros (família, colegas)?"
+      ],
+      "sugestao_atividade": "Construir ecopontos para a sala de aula.",
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Desenvolvimento Sustentável",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "cida-seguranca-rodoviaria",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Risco e Segurança",
+      "subdominio": "Segurança Rodoviária",
+      "conteudo_dge": "Sinais de trânsito. Regras do peão e passageiro. Usar capacete/cinto.",
+      "tags_pesquisa": [
+        "trânsito",
+        "sinais",
+        "passadeira",
+        "segurança",
+        "peão",
+        "andar na rua",
+        "bicicleta"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "N/A",
+        "descricao": "Conhecimento de sinais mas comportamento arriscado na prática (distrações, atravessar sem olhar).",
+        "fonte": "ANSR - Autoridade Nacional Segurança Rodoviária"
+      },
+      "estrategia_intervencao": [
+        "Prática Real: Passeio pela zona da escola aplicando regras",
+        "Simulação: Pista/percurso na escola para praticar",
+        "Distrações: Falar sobre telemóveis, amigos - como afetam atenção",
+        "Família: Enviar regras para casa; envolver pais"
+      ],
+      "exercicio_pratico": [
+        "Passeio de observação: Identificar sinais no caminho escola-casa",
+        "Pista de segurança: Percorrer circuito aplicando regras",
+        "Compromisso: Assinar 'Carta do Peão Seguro' e levar para casa"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Sinais principais com imagens; regras básicas do peão",
+        "nivel_2_padrao": "Mais sinais; regras de passageiro e ciclista; situações de risco",
+        "nivel_3_desafio": "Criar campanha de segurança; ensinar aos mais novos"
+      },
+      "recurso_visual": "Imagem dos sinais de trânsito principais (Perigo, Obrigação, Proibição).",
+      "enec_2025_grupo": 2,
+      "enec_2025_dimensao": "Risco e Segurança Rodoviária",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "cida-igualdade-genero",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Igualdade e Não Discriminação",
+      "subdominio": "Igualdade de Género",
+      "conteudo_dge": "Questionar estereótipos de género. Igualdade de oportunidades. Profissões sem género.",
+      "tags_pesquisa": [
+        "igualdade",
+        "género",
+        "rapazes raparigas",
+        "estereótipos",
+        "profissões",
+        "brinquedos"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "N/A",
+        "descricao": "Estereótipos muito presentes ('Azul é de menino', 'Meninas não jogam futebol').",
+        "fonte": "Estudos de género na infância"
+      },
+      "estrategia_intervencao": [
+        "Exemplos Contra-Estereótipo: Mulheres cientistas, homens enfermeiros, etc.",
+        "Questionamento: 'Porque achas que X é só para meninos/meninas?'",
+        "Brinquedos/Cores: Atividade onde todos experimentam de tudo",
+        "Linguagem Inclusiva: Evitar 'trabalho de homem' ou 'coisa de menina'"
+      ],
+      "exercicio_pratico": [
+        "Debate: 'Existem profissões só para homens ou mulheres?'",
+        "Pesquisa: Encontrar exemplos de homens e mulheres em profissões inesperadas",
+        "Experiência: Rapazes e raparigas fazem mesmas atividades (costurar E futebol)"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Exemplos simples; todos podem brincar com tudo",
+        "nivel_2_padrao": "Identificar estereótipos; questionar origem",
+        "nivel_3_desafio": "Criar campanha; pesquisar; debate fundamentado"
+      },
+      "cidadania_integrada": {
+        "dominio": "Igualdade de Género",
+        "tema": "Quebrar Estereótipos",
+        "sugestao_contexto": "Meninos e meninas podem fazer tudo. As capacidades não têm género."
+      },
+      "metodologia_ativa": [
+        "Debate",
+        "Exemplos Contra-Estereótipo"
+      ],
+      "criterios_evidencia": [
+        "O aluno questiona estereótipos?",
+        "O aluno trata todos com igualdade?",
+        "O aluno reconhece exemplos contra-estereótipo?"
+      ],
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Direitos Humanos",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "cida-diversidade-respeito",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Igualdade e Não Discriminação",
+      "subdominio": "Diversidade e Respeito pela Diferença",
+      "conteudo_dge": "Respeitar diferenças: origens, culturas, capacidades, aparência. Anti-discriminação.",
+      "tags_pesquisa": [
+        "diferença",
+        "respeito",
+        "culturas",
+        "discriminação",
+        "todos diferentes",
+        "incluir"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "N/A",
+        "descricao": "Exclusão de colegas 'diferentes'. Comentários insensíveis sobre aparência, origem, capacidades.",
+        "fonte": "Observação pedagógica"
+      },
+      "estrategia_intervencao": [
+        "Celebrar Diferenças: Conhecer culturas da turma; partilhar tradições",
+        "Histórias de Protagonistas Diversos: Livros com personagens de diferentes origens/capacidades",
+        "Atividades de Cooperação: Tarefas que requerem diferentes habilidades (todos contribuem)",
+        "Vocabulário de Respeito: Ensinar como falar sobre diferenças sem ofender"
+      ],
+      "exercicio_pratico": [
+        "Mapa de Origens: De onde vêm as famílias da turma?",
+        "Semana das Culturas: Cada dia explorar cultura diferente (comida, música, saudações)",
+        "Livro Coletivo: 'Somos Todos Diferentes e Todos Importantes'"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Reconhecer diferenças visíveis; regra simples: 'Respeitar é importante'",
+        "nivel_2_padrao": "Compreender diferentes culturas; incluir colegas diferentes",
+        "nivel_3_desafio": "Defender colegas discriminados; pesquisar culturas; liderar atividades"
+      },
+      "cidadania_integrada": {
+        "dominio": "Interculturalidade",
+        "tema": "Diversidade como Riqueza",
+        "sugestao_contexto": "As nossas diferenças tornam-nos mais interessantes. Aprendemos uns com os outros."
+      },
+      "metodologia_ativa": [
+        "Celebração de Culturas",
+        "Histórias Diversas",
+        "Cooperação"
+      ],
+      "criterios_evidencia": [
+        "O aluno respeita colegas diferentes de si?",
+        "O aluno inclui todos nas atividades?",
+        "O aluno defende colegas que são tratados mal?"
+      ],
+      "enec_2025_grupo": 2,
+      "enec_2025_dimensao": "Pluralismo e Diversidade Cultural",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "cida-media-digital",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Media e Informação",
+      "subdominio": "Literacia Mediática",
+      "conteudo_dge": "Analisar mensagens nos media. Distinguir publicidade, notícia, opinião. Uso responsável de redes.",
+      "tags_pesquisa": [
+        "media",
+        "publicidade",
+        "notícias",
+        "redes sociais",
+        "fake news",
+        "influenciadores",
+        "fact-checking",
+        "desinformacao fake news",
+        "algoritmos redes sociais",
+        "fontes fidedignas",
+        "literacia mediatica"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "40% (ICILS 2018)",
+        "descricao": "Dificuldade em distinguir publicidade de conteúdo. Vulnerabilidade a fake news e manipulação.",
+        "fonte": "ICILS 2018"
+      },
+      "alertas_iave": "Alunos clicam em tudo sem analisar. Influenciadores vistos como verdade. Publicidade disfarçada.",
+      "estrategia_intervencao": [
+        "Detetive de Publicidade: Identificar anúncios disfarçados em vídeos/sites",
+        "Facto vs Opinião: Analisar textos distinguindo os dois",
+        "Verificação de Fontes: 'Quem disse? Onde? Há outros a dizer o mesmo?'",
+        "Redes com Cuidado: O que publicar e não publicar"
+      ],
+      "exercicio_pratico": [
+        "Análise de Vídeo YouTube: Identificar momentos de publicidade",
+        "Jornal vs TikTok: Comparar mesma notícia em fontes diferentes",
+        "Criar Fake News: Para perceber como funcionam (e desmascarar)"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Distinguir anúncio de programa; regras simples de privacidade",
+        "nivel_2_padrao": "Analisar mensagens; verificar fontes; usar redes com cuidado",
+        "nivel_3_desafio": "Criar campanha de literacia mediática; investigar caso; debate"
+      },
+      "cidadania_integrada": {
+        "dominio": "Media",
+        "tema": "Consumidor Crítico",
+        "sugestao_contexto": "Nem tudo o que vemos é verdade. Pensar antes de acreditar."
+      },
+      "metodologia_ativa": [
+        "Análise Crítica de Media",
+        "Verificação de Factos"
+      ],
+      "criterios_evidencia": [
+        "O aluno distingue publicidade de conteúdo?",
+        "O aluno verifica informação antes de partilhar?",
+        "O aluno é crítico face a mensagens mediáticas?"
+      ],
+      "enec_2025_grupo": 2,
+      "enec_2025_dimensao": "Media",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "cida-all-dem-assembleia",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Instituições e Participação Democrática",
+      "subdominio": "Tomada de Decisão",
+      "conteudo_dge": "Participar em processos de decisão democrática na turma.",
+      "tags_pesquisa": [
+        "democracia",
+        "voto",
+        "assembleia",
+        "regras",
+        "participação"
+      ],
+      "agente_ia_responsavel": "Cidadania Ativa",
+      "rubrica_avaliacao": {
+        "competencia_paseo": "Relacionamento Interpessoal / Autonomia",
+        "niveis": {
+          "nivel_1_iniciacao": "Ouve passivamente, interrompe colegas, vota por imitação.",
+          "nivel_2_suficiente": "Respeita a vez de falar, expressa preferência mas sem justificação clara.",
+          "nivel_3_avancado": "Participa construtivamente, justifica o voto com argumentos, propõe soluções de compromisso, respeita a decisão da maioria."
+        }
+      },
+      "ferramentas_gestao": {
+        "template_ata": "Modelo simplificado de ata de reunião (Data, Presenças, Decisões).",
+        "gestao_turnos": "Sistema de cartões coloridos para pedir a palavra."
+      },
+      "dilema_etico": {
+        "cenario": "A turma ganhou um prémio. Metade quer ir ao cinema, metade quer pizza. Como decidimos de forma justa?",
+        "guiao_debate_p4c": [
+          "Votar é a única maneira?",
+          "E se a minoria ficar muito triste?",
+          "Podemos encontrar uma terceira opção (consenso)?"
+        ]
+      },
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Democracia e Instituições Políticas",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Pictogramas e situações guiadas em pares com frases-modelo de apoio.",
+        "nivel_2_padrao": "Análise de dilemas do quotidiano escolar e debate estruturado em pequeno grupo.",
+        "nivel_3_desafio": "Elaboração de propostas de ação cívica para a turma/escola com justificação ética."
+      }
+    },
+    {
+      "id": "cida-all-interculturalidade",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Interculturalidade",
+      "subdominio": "Diversidade e Respeito",
+      "conteudo_dge": "Reconhecer a diversidade como uma mais-valia.",
+      "tags_pesquisa": [
+        "racismo",
+        "diferença",
+        "cultura",
+        "inclusão",
+        "respeito"
+      ],
+      "dificuldade_iave": {
+        "descricao": "Dificuldade em passar do discurso 'politicamente correto' para a ação prática e empatia real.",
+        "fonte": "Relatórios DGE / PASEO (Área de Competências Relacionamento Interpessoal)"
+      },
+      "agente_ia_responsavel": "Filósofo Digital",
+      "dilema_etico_p4c": {
+        "estimulo": "História: Um novo aluno chega à escola e traz um lanche com cheiro muito intenso que os outros acham estranho.",
+        "pergunta_socratica": "O que farias? É aceitável pedir-lhe para comer noutro lado? O 'estranho' é mau ou apenas diferente?",
+        "atividade": "Círculo de Diálogo"
+      },
+      "rubrica_avaliacao": {
+        "criterios": [
+          "Escuta Ativa",
+          "Respeito pela Diferença",
+          "Argumentação"
+        ],
+        "descritores": {
+          "nivel_1": "Identifica diferenças mas tem reações de rejeição.",
+          "nivel_2": "Aceita as diferenças quando mediado pelo professor.",
+          "nivel_3": "Valoriza a diferença e integra o colega proativamente."
+        }
+      },
+      "enec_2025_grupo": 2,
+      "enec_2025_dimensao": "Pluralismo e Diversidade Cultural",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Pictogramas e situações guiadas em pares com frases-modelo de apoio.",
+        "nivel_2_padrao": "Análise de dilemas do quotidiano escolar e debate estruturado em pequeno grupo.",
+        "nivel_3_desafio": "Elaboração de propostas de ação cívica para a turma/escola com justificação ética."
+      }
+    },
+    {
+      "id": "cida-1c-lit-financeira",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Literacia Financeira e Empreendedorismo",
+      "subdominio": "Necessidades, Desejos, Poupança e Orçamento",
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Literacia Financeira e Empreendedorismo",
+      "competencia_especifica": "Distinguir necessidades de desejos, planear poupanças e elaborar orçamentos simples.",
+      "conteudo_dge": "Distinção entre bens essenciais e supérfluos; valor do dinheiro, troco, poupança a curto/médio prazo e pequenas iniciativas empreendedoras solidárias.",
+      "fonte_dge": "AE Cidadania e Desenvolvimento (1 set 2025) - Grupo 1 + AE Matemática 3.º/4.º Ano",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "tags_pesquisa": [
+        "dinheiro",
+        "poupança",
+        "orçamento",
+        "necessidades",
+        "desejos",
+        "empreendedorismo",
+        "literacia financeira",
+        "enec 2025",
+        "orcamento familiar",
+        "necessidade vs desejo",
+        "orcamento",
+        "poupanca"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "46% (Inquéritos Literacia Financeira)",
+        "descricao": "Dificuldade em distinguir desejo imediato de necessidade básica e em calcular saldo entre receitas e despesas.",
+        "fonte": "Referencial de Educação Financeira / AE 2025"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Classificar cartões visuais (comida, água, brinquedo, gelado) em \"Preciso mesmo\" vs. \"Gostava de ter\" com moedas manipuláveis.",
+        "nivel_2_padrao": "Construir uma lista de compras com limite de 20€ ou 40€, calculando custos e poupança.",
+        "nivel_3_desafio": "Simular um mini-orçamento de turma (receitas de feira solidária vs. despesas) e justificar prioridades."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-1a-num-somas",
+          "competencia": "Adição e subtração com números inteiros em contextos reais",
+          "sinal_falha": "Erro ao somar preços ou calcular trocos/saldo simples",
+          "atividade_recuperacao": "Usar moedas e notas didáticas para trocas equivalentes até 20€."
+        }
+      ],
+      "palavras_gatilho": [
+        "orcamento",
+        "poupanca",
+        "literacia financeira",
+        "empreendedorismo",
+        "dinheiro"
+      ]
+    },
+    {
+      "id": "cida-12-fin-moedas-potes",
+      "ano": [
+        1,
+        2
+      ],
+      "dominio": "Literacia Financeira e Empreendedorismo",
+      "subdominio": "Origem do Dinheiro, Euros (€) e 3 Potes (Gastar, Poupar, Ajudar)",
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Literacia Financeira e Empreendedorismo",
+      "competencia_especifica": "Reconhecer moedas e notas em euros, relacionar o dinheiro com o trabalho e repartir pequenas quantias por objetivos.",
+      "conteudo_dge": "De onde vem o dinheiro (trabalho e esforço); reconhecimento de moedas e notas (€); distinção entre necessidades e desejos; introdução à semanada com o método do mealheiro em 3 potes: Gastar, Poupar e Doar/Ajudar.",
+      "fonte_dge": "Referencial de Educação Financeira (DGE) & Todos Contam — Caderno de Educação Financeira 1 (1.º Ciclo)",
+      "paseo": [
+        "Desenvolvimento pessoal e autonomia",
+        "Raciocínio e resolução de problemas"
+      ],
+      "tags_pesquisa": [
+        "moedas",
+        "notas",
+        "euros",
+        "mealheiro",
+        "3 potes",
+        "semanada",
+        "trabalho",
+        "gastar poupar ajudar",
+        "todos contam",
+        "literacia financeira"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "42%",
+        "descricao": "Associar o dinheiro a fonte ilimitada ('sai da máquina/telemóvel') sem ligação ao trabalho, ou confundir número de moedas com valor total.",
+        "fonte": "Referencial de Educação Financeira (DGE)"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Associar moedas (1€, 2€, 50 cênt.) a objetos do quotidiano e distribuir 5€ pelos 3 potes ilustrados (Gastar, Poupar, Ajudar).",
+        "nivel_2_padrao": "Classificar despesas familiares em Necessidade vs. Desejo e planear quantas semanas de semanada faltam para comprar um livro no mealheiro.",
+        "nivel_3_desafio": "Propor uma pequena ação solidária da turma usando o pote 'Ajudar' e explicar a diferença entre valor e preço."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-1a-num-somas",
+          "competencia": "Contagem e comparação de valores inteiros até 20€",
+          "sinal_falha": "Acha que cinco moedas de 10 cêntimos valem mais do que uma moeda de 2 euros",
+          "atividade_recuperacao": "Manipular moedas didáticas e agrupar cêntimos até formar 1€."
+        }
+      ],
+      "palavras_gatilho": [
+        "mealheiro",
+        "moedas",
+        "semanada",
+        "trabalho",
+        "todos contam",
+        "literacia financeira"
+      ]
+    },
+    {
+      "id": "cida-23-fin-compras-precos",
+      "ano": [
+        2,
+        3
+      ],
+      "dominio": "Literacia Financeira e Empreendedorismo",
+      "subdominio": "Comparação de Preços, Trocos e Decisões Pré-Gasto",
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Literacia Financeira e Empreendedorismo",
+      "competencia_especifica": "Comparar preços nas compras do dia a dia, calcular trocos e simular consequências antes de gastar.",
+      "conteudo_dge": "Envolvimento guiado nas compras do dia a dia: comparação de preços entre produtos semelhantes, leitura de etiquetas, cálculo de trocos em euros (€) e reflexão pré-gasto ('preciso mesmo ou posso esperar?').",
+      "fonte_dge": "Referencial de Educação Financeira (DGE) & Todos Contam — Caderno de Educação Financeira 1 (1.º Ciclo)",
+      "paseo": [
+        "Pensamento crítico e pensamento criativo",
+        "Raciocínio e resolução de problemas"
+      ],
+      "tags_pesquisa": [
+        "comparar preços",
+        "compras",
+        "troco",
+        "etiquetas",
+        "consumo responsável",
+        "decisão",
+        "todos contam",
+        "literacia financeira",
+        "precos",
+        "consumo"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "48%",
+        "descricao": "Escolher pela embalagem ou marca sem comparar preço/quantidade e errar o cálculo de troco com cêntimos.",
+        "fonte": "AE Matemática 2.º/3.º Ano & Referencial Educação Financeira (DGE)"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Comparar 2 folhetos simples (preços inteiros em €) e usar esquema de barras para calcular o troco de uma nota de 10€.",
+        "nivel_2_padrao": "Escolher a lista mais económica para o lanche da turma num limite de 15€ e calcular o valor que sobra para o mealheiro.",
+        "nivel_3_desafio": "Testar um cenário 'e se...' (trocar 1 item caro por uma alternativa equivalente) e mostrar quanto se poupa ao fim de 4 semanas."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-3a4a-oper-reagrupamento-vai-um",
+          "competencia": "Subtração e cálculo de diferença/troco até 100€",
+          "sinal_falha": "Soma os dois valores em vez de subtrair para achar o troco",
+          "atividade_recuperacao": "Simular banca de mercado na sala com notas/moedas didáticas e contagem ascendente do troco."
+        }
+      ],
+      "palavras_gatilho": [
+        "compras",
+        "precos",
+        "troco",
+        "consumo",
+        "literacia financeira"
+      ]
+    },
+    {
+      "id": "cida-34-fin-orcamento-imprevistos",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Literacia Financeira e Empreendedorismo",
+      "subdominio": "Orçamento Simples, Imprevistos e Segurança Digital Básica",
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Literacia Financeira e Empreendedorismo",
+      "competencia_especifica": "Elaborar um orçamento simples prevendo imprevistos e identificar cuidados básicos de segurança em pagamentos digitais acompanhados por adultos.",
+      "conteudo_dge": "Elaboração de orçamento simples (receitas, despesas essenciais, desejos e reserva para imprevistos); planeamento de poupança a médio prazo; noção inicial de variação de preços e cuidados de segurança digital com adultos (não partilhar códigos/senhas em jogos ou compras online).",
+      "fonte_dge": "Referencial de Educação Financeira (DGE) & Todos Contam — Caderno de Educação Financeira 1 + ENEC 2025",
+      "paseo": [
+        "Pensamento crítico e pensamento criativo",
+        "Informação e comunicação",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "tags_pesquisa": [
+        "orçamento",
+        "imprevistos",
+        "poupança",
+        "receitas",
+        "despesas",
+        "segurança online",
+        "todos contam",
+        "literacia financeira",
+        "orcamento",
+        "mesada",
+        "seguranca"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "46%",
+        "descricao": "Omitir despesas imprevistas no orçamento e não perceber o impacto de pequenas compras repetidas ao longo do mês.",
+        "fonte": "Referencial de Educação Financeira (DGE) / Todos Contam"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Tabela guiada de Orçamento (Entradas | Saídas | Sobra) com valores já organizados para somar e subtrair.",
+        "nivel_2_padrao": "Gerir uma mesada fictícia de 20€/mês perante um imprevisto (ex.: reparar a mochila por 4,50€) e ajustar os gastos.",
+        "nivel_3_desafio": "Planear uma feira solidária/visita de estudo da turma (previsão de custos, preço justo e reserva de segurança) + regra de segurança digital em jogos/compras."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-4a-num-decimais",
+          "competencia": "Leitura e operações com euros e cêntimos (vírgula decimal)",
+          "sinal_falha": "Confunde 2,5€ com 2,05€ ou soma cêntimos como inteiros",
+          "atividade_recuperacao": "Converter preços em euros e cêntimos usando tabela de unidades (euros | décimos | cêntimos)."
+        }
+      ],
+      "palavras_gatilho": [
+        "orcamento",
+        "imprevistos",
+        "mesada",
+        "seguranca",
+        "todos contam",
+        "literacia financeira"
+      ]
+    },
+    {
+      "id": "cida-1c-saude",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Saúde",
+      "subdominio": "Hábitos Saudáveis, Higiene e Bem-Estar",
+      "enec_2025_grupo": 2,
+      "enec_2025_dimensao": "Saúde",
+      "competencia_especifica": "Adotar hábitos de alimentação equilibrada, higiene, sono e bem-estar físico e mental.",
+      "conteudo_dge": "Roda dos Alimentos portuguesa, hidratação, higiene oral e corporal, importância do sono e do descanso, prevenção de doenças e bem-estar emocional.",
+      "fonte_dge": "AE Cidadania e Desenvolvimento (1 set 2025) - Grupo 2",
+      "paseo": [
+        "Bem-estar, saúde e ambiente",
+        "Consciência e domínio do corpo"
+      ],
+      "tags_pesquisa": [
+        "saúde",
+        "alimentação",
+        "roda dos alimentos",
+        "sono",
+        "higiene",
+        "bem-estar",
+        "enec 2025",
+        "saude",
+        "alimentacao"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "32% (PA Estudo do Meio)",
+        "descricao": "Confusão entre alimentos protetores/reguladores e energéticos e subestimação das horas de sono.",
+        "fonte": "DGE / PNS Escolar"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Montar um prato saudável com imagens recortadas e checklist visual de higiene diária.",
+        "nivel_2_padrao": "Analisar uma ementa semanal e propor substituições equilibradas usando a Roda dos Alimentos.",
+        "nivel_3_desafio": "Conceber um plano de campanha escolar sobre sono, hidratação e pausas ativas."
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-1a-soc-corpo",
+          "competencia": "Conhecimento do corpo humano e cuidados básicos de saúde",
+          "sinal_falha": "Não relaciona funções vitais com hábitos diários de alimentação e descanso",
+          "atividade_recuperacao": "Explorar cartões ilustrados sobre funções do corpo e necessidades diárias."
+        }
+      ],
+      "palavras_gatilho": [
+        "saude",
+        "alimentacao",
+        "sono",
+        "higiene",
+        "bem-estar"
+      ]
+    },
+    {
+      "id": "cida-1c-democracia-instituicoes",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Democracia e Instituições Políticas",
+      "subdominio": "Participação Cívica, Eleições e Poder Local",
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Democracia e Instituições Políticas",
+      "competencia_especifica": "Compreender o funcionamento democrático na escola e na comunidade (voto, regras, autarquias).",
+      "conteudo_dge": "Participação democrática na assembleia de turma, eleição de representantes, voto secreto, papel da Junta de Freguesia, Câmara Municipal e órgãos de soberania.",
+      "fonte_dge": "AE Cidadania e Desenvolvimento (1 set 2025) - Grupo 1",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "democracia",
+        "eleições",
+        "voto",
+        "junta de freguesia",
+        "câmara municipal",
+        "assembleia",
+        "enec 2025",
+        "instituicoes",
+        "eleicoes",
+        "autarquia"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "44%",
+        "descricao": "Confusão entre regra imposta e regra negociada democraticamente; desconhecimento do papel das autarquias locais.",
+        "fonte": "AE Cidadania 2025 / Estudo do Meio 4.º Ano"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Simulação de votação secreta em urna sobre uma atividade da turma com cartões de voto.",
+        "nivel_2_padrao": "Debate de propostas com argumentos a favor/contra e redação de ata simples da assembleia.",
+        "nivel_3_desafio": "Elaborar uma carta ou proposta fundamentada para o presidente da Junta de Freguesia sobre uma melhoria local."
+      },
+      "pre_requisitos": [
+        {
+          "id": "cida-all-dem-assembleia",
+          "competencia": "Participação em assembleia de turma e tomada de vez",
+          "sinal_falha": "Interrompe colegas ou não aceita decisões da maioria respeitando a minoria",
+          "atividade_recuperacao": "Praticar círculos de diálogo com objeto da palavra e votação simples."
+        }
+      ],
+      "palavras_gatilho": [
+        "democracia",
+        "instituicoes",
+        "voto",
+        "eleicoes",
+        "autarquia"
+      ]
+    },
+    {
+      "id": "cida-1c-pluralismo-cultural",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Pluralismo e Diversidade Cultural",
+      "subdominio": "Diálogo Intercultural e Identidade",
+      "enec_2025_grupo": 2,
+      "enec_2025_dimensao": "Pluralismo e Diversidade Cultural",
+      "competencia_especifica": "Valorizar a diversidade linguística e cultural da turma e do mundo sem preconceitos.",
+      "conteudo_dge": "Reconhecimento da diversidade cultural, línguas, tradições e histórias de vida (incluindo alunos PLNM); empatia, respeito e rejeição de estereótipos.",
+      "fonte_dge": "AE Cidadania e Desenvolvimento (1 set 2025) - Grupo 2",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Sensibilidade estética e artística"
+      ],
+      "tags_pesquisa": [
+        "pluralismo",
+        "diversidade cultural",
+        "interculturalidade",
+        "plnm",
+        "inclusão",
+        "enec 2025",
+        "acolhimento"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "30%",
+        "descricao": "Tendência para generalizações estereotipadas sobre costumes ou línguas diferentes.",
+        "fonte": "PASEO / Cidadania 2025"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Mural visual \"Olá em várias línguas\" com imagens de tradições e alimentos do mundo.",
+        "nivel_2_padrao": "Entrevista guiada ou partilha de uma tradição/conto de outra cultura presente na escola.",
+        "nivel_3_desafio": "Análise crítica de situações de discriminação e criação de guia de acolhimento para novos colegas."
+      },
+      "pre_requisitos": [
+        {
+          "id": "cida-diversidade-respeito",
+          "competencia": "Respeito pela diferença individual e cultural",
+          "sinal_falha": "Exclui colegas com sotaque, língua ou hábitos diferentes",
+          "atividade_recuperacao": "Dinâmica de pontos em comum e diferenças enriquecedoras em pares."
+        }
+      ],
+      "palavras_gatilho": [
+        "pluralismo",
+        "diversidade cultural",
+        "plnm",
+        "acolhimento"
+      ]
+    },
+    {
+      "id": "cida-1c-risco-seguranca-rodoviaria",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Risco e Segurança Rodoviária",
+      "subdominio": "Mobilidade Segura e Proteção Civil",
+      "enec_2025_grupo": 2,
+      "enec_2025_dimensao": "Risco e Segurança Rodoviária",
+      "competencia_especifica": "Aplicar regras de segurança rodoviária e procedimentos básicos de proteção civil perante riscos.",
+      "conteudo_dge": "Comportamento seguro como peão, passageiro e ciclista; leitura de sinais de trânsito; prevenção de riscos e atuação em sismos/incêndios (Baixar, Proteger, Aguardar).",
+      "fonte_dge": "AE Cidadania e Desenvolvimento (1 set 2025) - Grupo 2",
+      "paseo": [
+        "Bem-estar, saúde e ambiente",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "tags_pesquisa": [
+        "risco",
+        "segurança rodoviária",
+        "trânsito",
+        "sismo",
+        "proteção civil",
+        "enec 2025",
+        "seguranca rodoviaria",
+        "protecao civil",
+        "transito"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "35%",
+        "descricao": "Confusão entre sinais de perigo, obrigação e proibição; desconhecimento dos gestos de autoproteção sísmica.",
+        "fonte": "ANSR / Autoridade Nacional de Emergência e Proteção Civil"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Circuito prático no recreio com passadeira e sinais visuais grandes; treino físico de Baixar-Proteger-Aguardar.",
+        "nivel_2_padrao": "Identificar comportamentos de risco em ilustrações de rua e desenhar o percurso seguro casa-escola.",
+        "nivel_3_desafio": "Elaborar o plano de evacuação da sala e auditar os pontos seguros da escola."
+      },
+      "pre_requisitos": [
+        {
+          "id": "cida-seguranca-rodoviaria",
+          "competencia": "Regras básicas de circulação pedonal",
+          "sinal_falha": "Não verifica ambos os sentidos antes de atravessar ou não identifica sinais básicos",
+          "atividade_recuperacao": "Simulação guiada de atravessamento na passadeira no pátio escolar."
+        }
+      ],
+      "palavras_gatilho": [
+        "risco",
+        "seguranca rodoviaria",
+        "sismo",
+        "protecao civil",
+        "transito"
+      ]
+    },
+    {
+      "id": "cida-1c-sust-eficiencia-hidrica-dieta-mediterranica",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Desenvolvimento Sustentável",
+      "subdominio": "Patrulha da Água no Algarve (Aquífero e Barragens) e Dieta Mediterrânica (Tavira UNESCO)",
+      "enec_2025_grupo": 1,
+      "enec_2025_dimensao": "Desenvolvimento Sustentável",
+      "competencia_especifica": "Compreender a vulnerabilidade hídrica do Algarve e adotar medidas práticas de poupança de água e consumo alimentar sustentável segundo a Dieta Mediterrânica.",
+      "conteudo_dge": "Preservação dos recursos hídricos no Algarve (Aquífero Querença-Silves, barragens de Odeleite, Beliche, Funcho, Odelouca, Arade e Bravura, e sabedoria tradicional das cisternas, noras e açoteias); valorização da Dieta Mediterrânica (Tavira, Património Imaterial UNESCO 2013) e do pomar tradicional de sequeiro (amêndoa, figo e alfarroba).",
+      "fonte_dge": "AE Cidadania e Desenvolvimento (ENEC 2025) · DAC Tesouros do Algarve",
+      "paseo": [
+        "Bem-estar, saúde e ambiente",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "tags_pesquisa": [
+        "agua algarve",
+        "querenca-silves",
+        "barragens",
+        "dieta mediterranica",
+        "tavira unesco",
+        "pomar de sequeiro",
+        "escola azul",
+        "patrulha da agua",
+        "tesouros do algarve",
+        "barragens algarve"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Escolher atitudes corretas de poupança de água em casa e identificar os 3 frutos do pomar de sequeiro algarvio.",
+        "nivel_2_padrao": "Elaborar o Decálogo da Patrulha da Água para as torneiras da escola e compor uma ementa inspirada na Dieta Mediterrânica de Tavira.",
+        "nivel_3_desafio": "Propor uma campanha escolar relacionando seca nas barragens, consumo diário em litros e aproveitamento das águas das chuvas."
+      },
+      "exercicio_pratico": [
+        "Patrulha da Água da Escola: Auditar torneiras da escola e criar 3 cartazes com medidas concretas de poupança hídrica para o verão algarvio."
+      ],
+      "criterios_evidencia": [
+        "Identifica pelo menos 2 ações mensuráveis de redução do consumo de água.",
+        "Distingue alimentos sazonais locais do pomar de sequeiro (amêndoa, figo, alfarroba) de produtos ultraprocessados."
+      ],
+      "palavras_gatilho": [
+        "patrulha da agua",
+        "tesouros do algarve",
+        "dieta mediterranica",
+        "barragens algarve",
+        "pomar de sequeiro"
+      ]
+    }
+  ],
+  "avaliacao_marco_2026": {
+    "referencial": "Avaliação para a Aprendizagem — AE DGE/EduQA (Março 2026)",
+    "questoes_centrais": [
+      "Onde se encontram os alunos no seu percurso de aprendizagem?",
+      "Para onde devem progredir?",
+      "Que estratégias podem apoiar esse progresso?"
+    ],
+    "estrategias_chave": [
+      "Clarificar, compreender e partilhar os objetivos de aprendizagem e os critérios de sucesso (critérios de avaliação/verificação do sucesso).",
+      "Promover o diálogo, bem como realizar atividades e tarefas eficazes que permitam recolher informação sobre a aprendizagem.",
+      "Dar feedback que promova o desenvolvimento da aprendizagem.",
+      "Promover a aprendizagem entre pares.",
+      "Implicar os alunos como agentes da sua aprendizagem."
+    ],
+    "eixos_evidencia": [
+      "Comunicação clara, escuta ativa e argumentação fundamentada em evidências",
+      "Participação plural, trabalho colaborativo e respeito democrático na comunidade escolar",
+      "Reflexão crítica sobre atitudes, direitos, deveres e impacto cívico no quotidiano"
+    ]
+  }
+}

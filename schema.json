@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ChainPainPT/ae-1ciclo-pt-json/schema.json",
+  "title": "Aprendizagens Essenciais 1.º Ciclo Portugal (DGE / EduQA Março 2026)",
+  "description": "Esquema estruturado para os 8 currículos JSON do 1.º Ciclo do Ensino Básico em Portugal (168 descritores curriculares com DUA multinível, PASEO, referências IAVE/ModA e Zero-PII).",
+  "type": "object",
+  "required": ["disciplina", "ciclo", "itens"],
+  "properties": {
+    "disciplina": { "type": "string", "minLength": 2 },
+    "ciclo": { "type": "string", "minLength": 2 },
+    "versao_documental": { "type": "string" },
+    "versao_metodologica": { "type": "string" },
+    "versao_curricular": { "type": "string" },
+    "data_atualizacao": { "type": "string" },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "total_items": { "type": "integer", "minimum": 1 },
+        "dominios": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "anos": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 1, "maximum": 4 }
+        },
+        "data_atualizacao": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "modulos": { "type": "array", "items": { "type": "object" } },
+    "itens": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "ano", "dominio", "subdominio", "conteudo_dge", "diferenciacao_dua"],
+        "properties": {
+          "id": { "type": "string", "minLength": 3 },
+          "titulo": { "type": "string" },
+          "ano": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "integer", "minimum": 1, "maximum": 4 },
+            "uniqueItems": true
+          },
+          "dominio": { "type": "string", "minLength": 1 },
+          "subdominio": { "type": "string", "minLength": 1 },
+          "dominio_marco_2026": { "type": "string" },
+          "conteudo_dge": { "type": "string", "minLength": 1 },
+          "competencia_especifica": { "type": "string" },
+          "fonte_dge": { "type": "string" },
+          "paseo": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "pre_requisitos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "competencia", "sinal_falha", "atividade_recuperacao"],
+              "properties": {
+                "id": { "type": "string", "minLength": 3 },
+                "competencia": { "type": "string", "minLength": 1 },
+                "sinal_falha": { "type": "string", "minLength": 1 },
+                "atividade_recuperacao": { "type": "string", "minLength": 1 }
+              },
+              "additionalProperties": true
+            }
+          },
+          "tags_pesquisa": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "recurso_visual": { "type": "string" },
+          "diferenciacao_dua": {
+            "type": "object",
+            "required": ["nivel_1_apoio", "nivel_2_padrao", "nivel_3_desafio"],
+            "properties": {
+              "nivel_1_apoio": { "type": "string", "minLength": 1 },
+              "nivel_2_padrao": { "type": "string", "minLength": 1 },
+              "nivel_3_desafio": { "type": "string", "minLength": 1 }
+            },
+            "additionalProperties": true
+          },
+          "inclusao_DL54": { "type": "string", "minLength": 1 },
+          "ambito": { "type": "string", "enum": ["nacional", "regional_algarve"] },
+          "metodologia_ativa": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "estrategia_intervencao": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "exercicio_pratico": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "triggers_recomendacao": { "type": "object" },
+          "palavras_gatilho": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "estrutura_cra": {
+            "type": "object",
+            "required": ["concreto", "representacao", "abstrato"],
+            "properties": {
+              "concreto": { "type": "string", "minLength": 1 },
+              "representacao": { "type": "string", "minLength": 1 },
+              "abstrato": { "type": "string", "minLength": 1 }
+            },
+            "additionalProperties": false
+          },
+          "alertas_iave": { "type": "string" },
+          "distratores_iave": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                { "type": "string", "minLength": 1 },
+                {
+                  "type": "object",
+                  "required": ["erro_comum", "distrator_gerado"],
+                  "properties": {
+                    "erro_comum": { "type": "string", "minLength": 1 },
+                    "distrator_gerado": { "type": "string", "minLength": 1 }
+                  },
+                  "additionalProperties": true
+                }
+              ]
+            }
+          },
+          "prioridade_iave_4ano": { "type": "boolean" },
+          "enec_2025_dimensao": { "type": "string" },
+          "enec_2025_grupo": { "type": "integer", "enum": [1, 2] }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

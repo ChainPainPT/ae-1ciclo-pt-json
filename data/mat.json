@@ -1,0 +1,3437 @@
+{
+  "disciplina": "Matemática",
+  "ciclo": "1.º Ciclo",
+  "versao_documental": "AE Matemática 1.º Ciclo (1.º-4.º Ano · DGE/EduQA Março 2026 + Guiões DGE 2025) + IAVE/ModA + TIMSS 2023",
+  "data_atualizacao": "2026-12-25",
+  "metadados_plataforma": {
+    "motor_recomendacao": "Ativo",
+    "diferenciacao_dua": "Obrigatória"
+  },
+  "modulos": [
+    {
+      "id": "mat_geo_perimetro_area",
+      "titulo": "Laboratório de Área vs. Perímetro",
+      "anos": [
+        3,
+        4
+      ],
+      "dominio": "Geometria e Medida",
+      "dificuldade_iave": {
+        "taxa_erro": "38.1% (Confusão conceptual grave)",
+        "descricao": "Alunos calculam área somando lados ou perímetro multiplicando lados. Falta de noção espacial.",
+        "fonte": "TIMSS 2019 / IAVE"
+      },
+      "metodologia_ativa": {
+        "nome": "CRA (Concreto-Representacional-Abstrato)",
+        "sequencia_obrigatoria": true
+      },
+      "estrutura_cra": {
+        "concreto": "Usar quadrados de cartolina ou bolachas quadradas para cobrir a superfície (Área) e cordel ou lã para contornar (Perímetro).",
+        "representacao": "Desenhar figuras no papel quadriculado e pintar os quadrados internos vs. sublinhar o bordo.",
+        "abstrato": "Privilegiar a pavimentação em malha quadriculada e a multiplicação de linhas por colunas (sem mecanizar fórmulas prematuras antes de dominar a unidade de área)."
+      },
+      "prompt_instruction": "Cria um plano de aula que siga estritamente a ordem CRA. Não introduzas fórmulas na primeira parte. O problema final deve ser 'O agricultor quer vedar o terreno (perímetro) e semear relva (área)'."
+    },
+    {
+      "id": "mat_prob_bar_modeling",
+      "titulo": "Resolução de Problemas (Modelo de Barras)",
+      "anos": [
+        3,
+        4
+      ],
+      "dominio": "Números",
+      "dificuldade_iave": {
+        "descricao": "Dificuldade em interpretar problemas de comparação ('tem a mais que') e problemas inversos.",
+        "fonte": "TIMSS (Domínio Raciocinar)"
+      },
+      "metodologia_ativa": {
+        "nome": "Singapore Bar Model",
+        "visualizacao": "Barras retangulares"
+      },
+      "prompt_instruction": "Para o problema fornecido, gera uma representação visual ASCII ou descrição de desenho de barras. Ex.: [ Parte A ] + [ Parte B ] = Total. Explica que a barra maior representa 'quem tem mais'."
+    },
+    {
+      "id": "mat_fracoes_visuais",
+      "titulo": "Frações na Reta Numérica",
+      "anos": [
+        3,
+        4
+      ],
+      "dominio": "Números",
+      "dificuldade_iave": {
+        "descricao": "Alunos veem fração apenas como 'fatia de pizza' e falham na ordenação na reta numérica.",
+        "fonte": "IAVE / PISA"
+      },
+      "metodologia_ativa": {
+        "nome": "Múltiplas Representações",
+        "foco": "Modelo Linear (Reta)"
+      },
+      "prompt_instruction": "Gera exercícios onde o aluno tem de colocar frações (1/2, 1/4, 3/4) num estendal de roupa físico (fio na sala de aula) antes de passar para o papel."
+    },
+    {
+      "id": "mat_equivalencia_sinal_igual",
+      "titulo": "Visão Relacional do Sinal de Igual (Balança de Equivalência)",
+      "anos": [
+        3,
+        4
+      ],
+      "dominio": "Álgebra",
+      "dificuldade_iave": {
+        "taxa_erro": "60% (Visão procedimental rígida)",
+        "descricao": "Alunos veem o sinal de igual (=) como um comando procedimental ('dá o resultado') em vez de uma relação de equivalência/balança (ex: falham em 9 - 3 = ? - 4).",
+        "fonte": "IAVE Provas ModA / Estudos Diagnósticos 4.º Ano"
+      },
+      "metodologia_ativa": {
+        "nome": "Balança de Dois Pratos",
+        "foco": "Pensamento Algébrico Precoce"
+      },
+      "prompt_instruction": "Gera problemas onde o sinal de igual funciona como equilíbrio de balança. Apresenta o modelo visual da balança com pesos/cubos de ambos os lados. Exclui a abordagem de apenas calcular o lado esquerdo; foca na equivalência das expressões."
+    },
+    {
+      "id": "mat_reagrupamento_decimal_vai_um",
+      "titulo": "Algoritmo de Reagrupamento Decimal ('Vai Um') em 3 Níveis C.R.A.",
+      "anos": [
+        3,
+        4
+      ],
+      "dominio": "Números",
+      "dificuldade_iave": {
+        "taxa_erro": "TIMSS 2023 Números: 516 pts (dificuldade persistente em algoritmo e valor posicional)",
+        "descricao": "Aplicação mecânica do algoritmo sem compreensão do valor posicional decimal, esquecendo o transporte ou agrupando incorretamente (ex: somar 367 + 486 e dar 713).",
+        "fonte": "IAVE TIMSS 2023 e Provas ModA 2025"
+      },
+      "metodologia_ativa": {
+        "nome": "C.R.A. com Trocas Decimais",
+        "sequencia": "1. MAB Concreto -> 2. Decomposição Decimal -> 3. Inversão/Desafio"
+      },
+      "prompt_instruction": "Aplica o algoritmo em 3 passos: Passo 1: Troca de 10 unidades por 1 barra (MAB/Caixas de 10); Passo 2: Cálculo expandido por decomposição ((300+400) + (60+80) + (7+6)); Passo 3: Tarefa de desafio com algarismos em falta (3_7 + 48_ = 853)."
+    },
+    {
+      "id": "mat_desmontador_casa_escola",
+      "titulo": "Desmontador de Enunciados (4 Passos) & Ponte Casa-Escola",
+      "anos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "dificuldade_iave": {
+        "taxa_erro": "Crítica (barreira linguística nos enunciados)",
+        "descricao": "Alunos saltam a leitura da pergunta para caçar números isolados; famílias ensinam algoritmos mecânicos antigos (vai um) que colidem com a decomposição e o Modelo de Barras.",
+        "fonte": "TIMSS / IAVE / Comunidades Docentes 1.º CEB"
+      },
+      "prompt_instruction": "Antes de problemas multietapa, inclui os 4 passos do Desmontador (1. Pergunta -> 2. Dados úteis -> 3. Desenhar Barras/MAB -> 4. Faz sentido?) e uma nota curta para os pais não usarem regras decoradas sem compreensão."
+    },
+    {
+      "id": "mat_ensino_reciproco_pcqs_grr",
+      "titulo": "Ensino Recíproco Matemático (PCQS) & Estrutura Híbrida GRR (Eu Faço -> Nós Fazemos -> Tu Fazes)",
+      "anos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "dificuldade_iave": {
+        "taxa_erro": "Elevada dificuldade em Números no 2.º ano · visão procedimental rígida da igualdade (=) · concentração no nível Básico em Resolver problemas (ModA 2025: 44,5% Básico; média 50,2 pts)",
+        "descricao": "Barreira semântica entre compreensão leitora e representação matemática; cálculo impulsivo sem estimar nem isolar a incógnita intermédia.",
+        "fonte": "Relatório ModA 2025 · TIMSS 2023 · Alfieri et al. (2011, d = 0,50 vs. Descoberta Pura d = -0,38) · Skene et al. (2022, g = 0,63 a 0,93)"
+      },
+      "metodologia_ativa": {
+        "nome": "Protocolo PCQS (Predict, Clarify, Question, Solve) + Libertação Gradual (GRR)",
+        "etapas_pcqs": {
+          "Predict": "Antecipar grandeza, unidade de medida e se o resultado será maior ou menor que os dados.",
+          "Clarify": "Clarificar termos relacionais ('o dobro', 'restante', 'diferença') e riscar dados distratores.",
+          "Question": "Identificar a pergunta central e a pergunta escondida (incógnita intermédia).",
+          "Solve": "Esquematizar (Modelo de Barras / MAB / Balança), calcular e verificar contra a estimativa inicial."
+        }
+      },
+      "prompt_instruction": "Estrutura a atividade em 3 momentos GRR: 1) 'Eu Faço' (Instrução Explícita com Exemplo Resolvido, d = 0,60); 2) 'Nós Fazemos' (Descoberta Guiada com protocolo PCQS e Brincar Guiado para geometria/vocabulário espacial, d = 0,50); 3) 'Tu Fazes' (Fading completo de andaimes no Nível 3 por Expertise Reversal Effect, pedindo criação de problema inverso)."
+    },
+    {
+      "id": "mat_heuristicas_singapura_koobits",
+      "titulo": "Modo Heurística Singapura / KooBits (Micro-Skills em 3 Quadros CPA)",
+      "anos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "dificuldade_iave": {
+        "descricao": "Passagem prematura do enunciado para a conta isolada sem representação pictórica intermédia (frações equivalentes, comparação «mais que / menos que», unidades repetidas e simetria em quadrícula).",
+        "fonte": "AE Matemática 1.º Ciclo · Pedagogia de Singapura (C.P.A.) · IAVE/TIMSS"
+      },
+      "metodologia_ativa": {
+        "nome": "Micro-Skills Visuais em 3 Quadros Pictóricos (KooBits / Singapura C.P.A.)",
+        "micro_skills": [
+          "tiras_fracoes_equivalentes: Observar inteiro -> Subdividir (×2) -> Concluir equivalência alinhada",
+          "bar_model_comparacao: Barra base -> Barra comparada com excesso (+ / -) -> Operação final",
+          "unidades_repetidas_barras: Desenhar K unidades iguais -> Achar 1 unidade (÷ K) -> Responder",
+          "simetria_quadricula: Contar quadrículas até ao eixo -> Marcar simétrico -> Ligar com régua"
+        ]
+      },
+      "prompt_instruction": "Antes das contas ou questões autónomas, apresenta um exemplo resolvido em 3 quadros pictóricos limpos e imprimíveis em A4 P&B (tiras de frações alinhadas, modelo de barras «mais que / menos que», unidades repetidas/método unitário ou simetria axial em quadrícula), 100% dentro das AE do 1.º ao 4.º ano (sem π nem transferidor em graus)."
+    }
+  ],
+  "itens": [
+    {
+      "id": "mat-1a-num-somas",
+      "ano": [
+        1
+      ],
+      "dominio": "Números",
+      "subdominio": "Adição e Subtração",
+      "conteudo_dge": "Adição e subtração até 100. Decomposição do 10.",
+      "tags_pesquisa": [
+        "somar",
+        "subtrair",
+        "amigos do 10",
+        "decompor",
+        "sentido de numero",
+        "subitizing",
+        "calculo mental",
+        "decomposicao decimal"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Adição até 100 (%)",
+        "mapeamento_score": {
+          "0-25": "Crítico",
+          "26-50": "Em Risco",
+          "51-75": "OK",
+          "76-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Decompõe 10 mentalmente?",
+          "peso": 0.5,
+          "tipo_avaliacao": "automatica",
+          "icon": "puzzle",
+          "cor": "#FF6B6B"
+        },
+        {
+          "criterio": "Usa moldura do 10?",
+          "peso": 0.3,
+          "tipo_avaliacao": "manual",
+          "icon": "grid",
+          "cor": "#4ECDC4"
+        },
+        {
+          "criterio": "Conhece amigos do 10?",
+          "peso": 0.2,
+          "tipo_avaliacao": "manual",
+          "icon": "heart",
+          "cor": "#FFD93D"
+        }
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "Fragilidade recorrente nos anos iniciais (IAVE)",
+        "descricao": "Dificuldade em decompor números mentalmente.",
+        "fonte": "Relatórios IAVE (1.º Ciclo)"
+      },
+      "estrutura_cra": {
+        "concreto": "Moldura do 10 com fichas: colocar 7, quantas faltam para 10?",
+        "representacao": "Desenhar moldura; colorir fichas; escrever 7+3=10",
+        "abstrato": "Memorizar amigos do 10: 1+9, 2+8, 3+7, 4+6, 5+5"
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "alunos_criticos_somas",
+          "threshold": "< 25%",
+          "percentagem_alunos_minima": 15,
+          "recomendacao": "Moldura do 10 sistemática + Jogos Amigos do 10",
+          "urgencia": "critica",
+          "duracao_estimada": "3 semanas",
+          "recursos": [
+            "moldura_10",
+            "fichas_coloridas",
+            "jogo_amigos10",
+            "guia_moldura"
+          ]
+        },
+        "trigger_risco": {
+          "nome": "alunos_risco_somas",
+          "threshold": "25-50%",
+          "recomendacao": "Reforço com material manipulável diário",
+          "urgencia": "alta",
+          "duracao_estimada": "2 semanas",
+          "recursos": [
+            "moldura_10",
+            "exercicios_decomposicao"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "moldura_10": {
+          "id": "moldura_10",
+          "titulo": "Template: Moldura do 10",
+          "descricao": "PDF com molduras para imprimir.",
+          "tipo": "template",
+          "formato": "pdf"
+        },
+        "fichas_coloridas": {
+          "id": "fichas_coloridas",
+          "titulo": "Fichas Coloridas",
+          "descricao": "100 fichas para recortar.",
+          "tipo": "template",
+          "formato": "pdf"
+        },
+        "jogo_amigos10": {
+          "id": "jogo_amigos10",
+          "titulo": "Jogo: Cartas Amigos do 10",
+          "descricao": "Baralho com pares que somam 10.",
+          "tipo": "template",
+          "formato": "pdf"
+        },
+        "guia_moldura": {
+          "id": "guia_moldura",
+          "titulo": "Guia: Implementar Moldura do 10",
+          "descricao": "Plano semanal.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "exercicios_decomposicao": {
+          "id": "exercicios_decomposicao",
+          "titulo": "Fichas Decomposição",
+          "descricao": "Exercícios variados.",
+          "tipo": "template",
+          "formato": "pdf"
+        }
+      },
+      "progresso_esperado": {
+        "semana_1": "Usa moldura com ajuda",
+        "semana_2": "Decompõe 10 com apoio",
+        "semana_3": "Amigos do 10 memorizados"
+      },
+      "estrategia_intervencao": [
+        "Moldura do 10 diária 10min",
+        "Jogos Amigos do 10",
+        "Decomposição Variada"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Moldura física; fichas coloridas",
+        "nivel_2_padrao": "Moldura desenhada; problemas",
+        "nivel_3_desafio": "Decomposição 20; cálculo mental"
+      },
+      "metodologia_ativa": [
+        "Jogos Matemáticos",
+        "Manipulação Concreta"
+      ]
+    },
+    {
+      "id": "mat-2a-oper-tabuadas",
+      "ano": [
+        2
+      ],
+      "dominio": "Números",
+      "subdominio": "Multiplicação",
+      "conteudo_dge": "Construção das tabuadas do 2, 4, 5, 10 e 3 (ordem relacional — AE Matemática 2.º Ano, Despacho n.º 8209/2021). Dobro e triplo.",
+      "tags_pesquisa": [
+        "tabuadas",
+        "multiplicar",
+        "vezes",
+        "dobro"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Tabuadas (%)",
+        "mapeamento_score": {
+          "0-30": "Crítico",
+          "31-50": "Em Risco",
+          "51-75": "OK",
+          "76-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Compreende grupos iguais?",
+          "peso": 0.4,
+          "tipo_avaliacao": "manual",
+          "icon": "layers",
+          "cor": "#9B59B6"
+        },
+        {
+          "criterio": "Tabuadas ×2, ×5?",
+          "peso": 0.3,
+          "tipo_avaliacao": "automatica",
+          "icon": "calculator",
+          "cor": "#3498DB"
+        },
+        {
+          "criterio": "Explica estratégia?",
+          "peso": 0.3,
+          "tipo_avaliacao": "manual",
+          "icon": "brain",
+          "cor": "#2ECC71"
+        }
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "38.1%",
+        "descricao": "Cálculo sem compreensão; dependência memorização.",
+        "fonte": "Provas de Aferição 2024"
+      },
+      "alertas_iave": "Confundem 3×4 com 3+4. Falta visualização de grupos.",
+      "estrutura_cra": {
+        "concreto": "Pauzinhos em grupos: 3 grupos de 4. Contar: 4, 8, 12.",
+        "representacao": "Desenhar 3 fileiras com 4 bolinhas. Tabuleiro 3×4.",
+        "abstrato": "Símbolo 3×4=12. Comutatividade: 4×3=12."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "tabuadas_critico",
+          "threshold": "< 30%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Materiais manipuláveis + Grupos Repetidos",
+          "urgencia": "critica",
+          "duracao_estimada": "4 semanas",
+          "recursos": [
+            "cubos_grupos",
+            "tabela_pitagoras",
+            "jogo_multiplicacao"
+          ]
+        },
+        "trigger_risco": {
+          "nome": "tabuadas_risco",
+          "threshold": "30-50%",
+          "recomendacao": "Cálculo mental diário + contexto real",
+          "urgencia": "alta",
+          "recursos": [
+            "problemas_contexto",
+            "flashcards_tabuadas"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "cubos_grupos": {
+          "id": "cubos_grupos",
+          "titulo": "Guia: Cubos em Grupos",
+          "descricao": "Atividades com cubos.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "tabela_pitagoras": {
+          "id": "tabela_pitagoras",
+          "titulo": "Tabela de Pitágoras",
+          "descricao": "Para consulta.",
+          "tipo": "template",
+          "formato": "pdf"
+        },
+        "jogo_multiplicacao": {
+          "id": "jogo_multiplicacao",
+          "titulo": "Jogo Multiplicação",
+          "descricao": "Cartas e dados.",
+          "tipo": "template",
+          "formato": "pdf"
+        },
+        "problemas_contexto": {
+          "id": "problemas_contexto",
+          "titulo": "Problemas Contextualizados",
+          "descricao": "Problemas do dia-a-dia.",
+          "tipo": "texto",
+          "formato": "pdf"
+        },
+        "flashcards_tabuadas": {
+          "id": "flashcards_tabuadas",
+          "titulo": "Flashcards Tabuadas",
+          "descricao": "Cartas para treino.",
+          "tipo": "template",
+          "formato": "pdf"
+        }
+      },
+      "progresso_esperado": {
+        "semana_1": "×2, ×5 com material",
+        "semana_2": "×3, ×4 com apoio",
+        "semana_3": "×2-×5 sem apoio",
+        "semana_4": "×2, ×4, ×5, ×10 e ×3 automatizadas"
+      },
+      "estrategia_intervencao": [
+        "Materiais Manipuláveis",
+        "Tabuadas como Grupos",
+        "Verbalização",
+        "Contexto Real"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Tabela de Pitágoras; material manipulável; ×2, ×5 e ×10",
+        "nivel_2_padrao": "Sem tabela; tabuadas do 2, 4, 5, 10 e 3 (ordem relacional)",
+        "nivel_3_desafio": "Problemas de várias etapas; relações de dobro/metade e padrões"
+      },
+      "metodologia_ativa": [
+        "Aprendizagem CRA",
+        "Problemas Contextualizados"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "mat-1a-num-somas",
+          "competencia": "Adição repetida de parcelas iguais e contagem por saltos (2 em 2, 5 em 5, 10 em 10)",
+          "sinal_falha": "Tenta decorar tabuadas isoladas sem compreender que 4 × 3 é juntar 4 grupos de 3.",
+          "atividade_recuperacao": "Construir matrizes retangulares com cubos/tampas (ex.: 3 filas de 4) e registar primeiro como soma repetida (4+4+4) antes de escrever 3 × 4."
+        }
+      ]
+    },
+    {
+      "id": "mat-3a-oper-tabuadas-6-9",
+      "ano": [
+        3
+      ],
+      "dominio": "Números",
+      "subdominio": "Multiplicação — Tabuadas do 6, 7, 8 e 9",
+      "conteudo_dge": "Construção e automatização das tabuadas do 8, 6, 9 e 7 a partir de relações numéricas (dobros de ×4 e ×3, propriedade distributiva e relações com ×10) — AE Matemática 3.º Ano (Despacho n.º 8209/2021).",
+      "fonte_dge": "AE Matemática 3.º Ano (Despacho n.º 8209/2021)",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "tabuadas",
+        "tabuada do 6",
+        "tabuada do 7",
+        "tabuada do 8",
+        "tabuada do 9",
+        "multiplicação",
+        "propriedade distributiva"
+      ],
+      "estrutura_cra": {
+        "concreto": "Construir matrizes retangulares com cubos ou tampas (ex.: 6×4 como dobro de 3×4; 8×5 como dobro de 4×5).",
+        "representacao": "Decompor retângulos em papel quadriculado (ex.: 7×6 = 5×6 + 2×6) e completar a tabela de Pitágoras destacando simetrias.",
+        "abstrato": "Automatizar factos multiplicativos de ×8, ×6, ×9 e ×7 recorrendo à comutatividade e distributividade sem contagem um a um."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Construir ×6 como dobro de ×3 e ×8 como dobro de ×4 com apoio de malha quadriculada e tabela de referência.",
+        "nivel_2_padrao": "Aplicar relações numéricas (×9 a partir de ×10 − 1 grupo; ×7 como ×5 + ×2) em cálculo mental e problemas do dia a dia.",
+        "nivel_3_desafio": "Resolver problemas multiplicativos inversos (divisão associada), descobrir padrões na tabela de Pitágoras e justificar estratégias."
+      },
+      "alertas_iave": "Memorização isolada sem compreensão relacional leva a erros frequentes em 6×7, 7×8 e 8×9; explorar sempre decomposição por ×5 e ×10.",
+      "distratores_iave": [
+        {
+          "erro_comum": "Somar os fatores ou errar por um grupo na tabuada do 7 ou do 8.",
+          "distrator_gerado": "Indicar 49 ou 64 em vez de 56 para 7 × 8."
+        }
+      ],
+      "pre_requisitos": [
+        {
+          "id": "mat-2a-oper-tabuadas",
+          "competencia": "Domínio relacional das tabuadas do 2, 4, 5, 10 e 3 e sentido de grupos iguais",
+          "sinal_falha": "Conta de 1 em 1 para calcular 6×4 ou não reconhece que 6×4 é o dobro de 3×4.",
+          "atividade_recuperacao": "Rever dobros (×2 → ×4) e partições por 5 e 10 com matrizes de cubos antes de introduzir ×6, ×7, ×8 e ×9."
+        }
+      ]
+    },
+    {
+      "id": "mat-3a-oper-divisao-contexto",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Números",
+      "subdominio": "Algoritmos e Sentido de Número",
+      "conteudo_dge": "Algoritmo da divisão inteira e compreensão da repartição equitativa com interpretação do resto.",
+      "tags_pesquisa": [
+        "divisão",
+        "dividir",
+        "resto",
+        "repartir",
+        "quociente",
+        "divisao resto contexto",
+        "interpretacao do resto",
+        "divisao por excesso ou defeito"
+      ],
+      "dificuldade_iave": {
+        "percentagem_erro": 50,
+        "descricao": "Cálculo sem compreensão e ausência de interpretação do 'Resto'.",
+        "fonte": "IAVE Provas de Aferição"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Ignorar o resto.",
+          "distrator_gerado": "Apresentar como resposta apenas o quociente exato, deixando elementos que sobraram do resto de fora da repartição prática."
+        }
+      ],
+      "agente_ia_responsavel": "Tutor de Problemas",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: É OBRIGATÓRIO gerar sempre uma questão interpretativa final do tipo: 'O que representa o número que sobrou (o resto) neste problema de forma concreta?'.",
+      "estrutura_cra": {
+        "concreto": "Ato de repartir fisicamente. Distribuir materiais contáveis (cubos/feijões) por caixas físicas.",
+        "representacao": "Desenho de círculos de agrupamento. Desenhar o número de contentores e distribuir marcas de contagem, colocando o resto num quadrado à parte.",
+        "abstrato": "Formalização do algoritmo. Treino da conta de dividir armada, legendando Dividendo, Divisor, Quociente e Resto."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-2a-oper-tabuadas",
+          "competencia": "Multiplicação e relação inversa com as tabuadas",
+          "sinal_falha": "Não identifica quantos grupos cabem num total porque ainda não domina factos multiplicativos básicos.",
+          "atividade_recuperacao": "Partilha física de contadores em copos/caixas (ex.: 24 tampas por 4 caixas) e registo da multiplicação inversa correspondente (4 × __ = 24)."
+        },
+        {
+          "id": "mat-3a4a-oper-reagrupamento-vai-um",
+          "competencia": "Subtração com reagrupamento para calcular restos no algoritmo",
+          "sinal_falha": "Erra o resto parcial dentro do algoritmo da divisão ao subtrair com troca de ordem.",
+          "atividade_recuperacao": "Praticar 3 subtrações com decomposição antes de dividir números de dois/três algarismos."
+        }
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Repartição concreta com material manipulável (fichas ou cubos MAB) em grupos iguais, registando quociente e resto em contexto simples.",
+        "nivel_2_padrao": "Resolução de divisões inteiras por divisor de 1 algarismo com interpretação prática do resto (arredondar por excesso ou descartar).",
+        "nivel_3_desafio": "Resolução autónoma de problemas de divisão com resto e criação de dois contextos diferentes que atribuam interpretações opostas ao mesmo resto."
+      }
+    },
+    {
+      "id": "mat-3a-num-fracoes",
+      "ano": [
+        3
+      ],
+      "dominio": "Números",
+      "subdominio": "Números Racionais",
+      "conteudo_dge": "Frações: leitura, representação, comparação.",
+      "tags_pesquisa": [
+        "frações",
+        "metade",
+        "terça parte",
+        "pizza",
+        "tiras de frações",
+        "frações equivalentes",
+        "vies numero natural",
+        "erro denominador maior",
+        "reta numerica fracoes"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Frações (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Identifica numerador/denominador?",
+          "peso": 0.5,
+          "tipo_avaliacao": "manual",
+          "icon": "layers",
+          "cor": "#9B59B6"
+        },
+        {
+          "criterio": "Representa fração visualmente?",
+          "peso": 0.5,
+          "tipo_avaliacao": "manual",
+          "icon": "pie-chart",
+          "cor": "#FF6B6B"
+        }
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "52%",
+        "descricao": "Confusão numerador/denominador.",
+        "fonte": "Provas de Aferição 2024"
+      },
+      "estrutura_cra": {
+        "concreto": "Discos de frações: pizza em 4 partes; comer 1 = 1/4.",
+        "representacao": "Desenhar círculo; dividir; colorir.",
+        "abstrato": "Símbolo 1/4, 2/4. Leitura: um quarto."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "fracoes_critico",
+          "threshold": "< 30%",
+          "recomendacao": "Discos de frações + Linguagem consistente",
+          "urgencia": "critica",
+          "recursos": [
+            "discos_fracoes",
+            "guia_fracoes"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "discos_fracoes": {
+          "id": "discos_fracoes",
+          "titulo": "Discos de Frações",
+          "descricao": "Template para recortar.",
+          "tipo": "template",
+          "formato": "pdf"
+        },
+        "guia_fracoes": {
+          "id": "guia_fracoes",
+          "titulo": "Guia: Ensinar Frações",
+          "descricao": "Linguagem e atividades.",
+          "tipo": "guia",
+          "formato": "pdf"
+        }
+      },
+      "progresso_esperado": {
+        "semana_1": "Identifica 1/2, 1/4 com material",
+        "semana_2": "Desenha frações",
+        "semana_3": "Compara frações"
+      },
+      "estrategia_intervencao": [
+        "Linguagem Consistente",
+        "Dobrar Papel",
+        "Conexão Real"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Material; 1/2, 1/4",
+        "nivel_2_padrao": "Desenhar; 1/2-1/5",
+        "nivel_3_desafio": "Equivalentes; problemas"
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-3a-oper-divisao-contexto",
+          "competencia": "Repartição equitativa em partes iguais (o todo dividido sem sobras desiguais)",
+          "sinal_falha": "Conta partes de tamanhos diferentes como frações iguais ou soma numerador com denominador (ex.: 1/2 + 1/3 = 2/5).",
+          "atividade_recuperacao": "Dobrar tiras de papel iguais em 2, 3 e 4 partes iguais, colorir a unidade fracionária e comparar tamanhos lado a lado (muro de frações)."
+        }
+      ]
+    },
+    {
+      "id": "mat-4a-num-decimais",
+      "ano": [
+        4
+      ],
+      "dominio": "Números",
+      "subdominio": "Números Decimais",
+      "conteudo_dge": "Decimais: décimas, centésimas. Operações.",
+      "tags_pesquisa": [
+        "decimais",
+        "vírgula",
+        "dinheiro",
+        "trocos",
+        "vies numero natural",
+        "valor posicional",
+        "comprimento decimal vs valor",
+        "reta numerica decimais"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Decimais (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "48%",
+        "descricao": "Erros alinhamento vírgula. Confusão décima/centésima.",
+        "fonte": "Provas de Aferição 2024"
+      },
+      "alertas_iave": "Não alinhar vírgulas. Confundir 0,5 com 0,05.",
+      "estrutura_cra": {
+        "concreto": "Dinheiro: 1€ = 10 décimas = 100 centésimas.",
+        "representacao": "Grelha 10×10; colorir décimas e centésimas.",
+        "abstrato": "0,1 = décima; 0,01 = centésima. Valor posicional."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "decimais_critico",
+          "threshold": "< 25%",
+          "recomendacao": "Contexto dinheiro + Grelha 10×10",
+          "urgencia": "critica",
+          "recursos": [
+            "grelha_10x10",
+            "exercicios_dinheiro"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "grelha_10x10": {
+          "id": "grelha_10x10",
+          "titulo": "Grelha 10×10",
+          "descricao": "Para decimais.",
+          "tipo": "template",
+          "formato": "pdf"
+        },
+        "exercicios_dinheiro": {
+          "id": "exercicios_dinheiro",
+          "titulo": "Exercícios com Dinheiro",
+          "descricao": "Problemas euros/cêntimos.",
+          "tipo": "texto",
+          "formato": "pdf"
+        }
+      },
+      "progresso_esperado": {
+        "semana_1": "Décimas com dinheiro",
+        "semana_2": "Centésimas",
+        "semana_3": "Operações alinhadas"
+      },
+      "estrategia_intervencao": [
+        "Contexto Dinheiro",
+        "Grelha Visual",
+        "Alinhamento Explícito"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Dinheiro físico; décimas",
+        "nivel_2_padrao": "Décimas e centésimas",
+        "nivel_3_desafio": "Milésimas; multi-etapa"
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-3a-num-fracoes",
+          "competencia": "Compreensão de décima (1/10) e centésima (1/100) como frações da unidade",
+          "sinal_falha": "Pensa que 0,25 é maior do que 0,4 porque 25 > 4 (erro de número inteiro aplicado aos decimais).",
+          "atividade_recuperacao": "Representar 0,4 e 0,25 numa grelha 10×10 (ou barra de 10) e ler sempre \"4 décimas = 40 centésimas vs 25 centésimas\"."
+        },
+        {
+          "id": "mat-3a4a-oper-reagrupamento-vai-um",
+          "competencia": "Alinhamento por ordens decimais no sistema de numeração",
+          "sinal_falha": "Alinha os números à direita ignorando a vírgula ao somar ou subtrair.",
+          "atividade_recuperacao": "Usar papel quadriculado com a coluna da vírgula destacada a cor e completar com zero à direita (ex.: 6,0 − 2,5)."
+        }
+      ]
+    },
+    {
+      "id": "mat-2a-geom-formas",
+      "ano": [
+        2,
+        3
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Figuras Geométricas",
+      "conteudo_dge": "Triângulos, quadrados, retângulos, círculos.",
+      "tags_pesquisa": [
+        "formas",
+        "triângulo",
+        "quadrado",
+        "lados"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Formas Geométricas (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "63%",
+        "descricao": "Visualização espacial fraca. Posições não standard.",
+        "fonte": "Provas de Aferição 2024"
+      },
+      "alertas_iave": "Não reconhecem triângulo 'de cabeça para baixo'. Confundem quadrado rodado com losango.",
+      "estrutura_cra": {
+        "concreto": "Geoplano e elásticos; Palhinhas.",
+        "representacao": "Desenhar em papel ponteado; Rodar formas.",
+        "abstrato": "Propriedades: 3 lados = triângulo; 4 lados iguais = quadrado."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "formas_critico",
+          "threshold": "< 40%",
+          "recomendacao": "Rotação sistemática + Construção com materiais",
+          "urgencia": "alta",
+          "recursos": [
+            "geoplano_atividades",
+            "formas_rotacao"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "geoplano_atividades": {
+          "id": "geoplano_atividades",
+          "titulo": "Atividades Geoplano",
+          "descricao": "Construções geométricas.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "formas_rotacao": {
+          "id": "formas_rotacao",
+          "titulo": "Formas em Rotação",
+          "descricao": "Fichas com formas rodadas.",
+          "tipo": "template",
+          "formato": "pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Rotação Sistemática",
+        "Propriedades vs Posição",
+        "Construção com Materiais"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Formas cartão; posição standard",
+        "nivel_2_padrao": "Múltiplas posições",
+        "nivel_3_desafio": "Quadrado vs losango; composição"
+      }
+    },
+    {
+      "id": "mat-3a-geom-perimetro-area",
+      "ano": [
+        3
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Perímetro e Área",
+      "conteudo_dge": "Cálculo de perímetro de polígonos (cm, m) e introdução da área por pavimentação em unidades arbitrárias.",
+      "tags_pesquisa": [
+        "perímetro",
+        "área",
+        "contorno",
+        "superfície"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Perímetro e Área (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "TIMSS 2023 Medida e Geometria: 510 pts (−8, significativamente abaixo da média 517)",
+        "descricao": "Confusão perímetro (contorno 1D, trabalhado desde o 3.º ano) com área (superfície 2D em cm² e m², objetivo central do 4.º ano nas AE 2021) e aplicação mecânica de fórmulas sem pavimentação prévia.",
+        "fonte": "IAVE TIMSS 2023 / AE Matemática 4.º Ano (2021)"
+      },
+      "alertas_iave": "Usar fórmula área para perímetro. Não distinguem 'volta' de 'dentro'.",
+      "distratores_iave": [
+        {
+          "erro_comum": "Somar em vez de multiplicar (ou vice-versa).",
+          "distrator_gerado": "Se a área for 4x3=12, colocar a opção 14 (4+3+4+3) como alínea distratora."
+        }
+      ],
+      "estrutura_cra": {
+        "concreto": "Perímetro: corda à volta. Área: cobrir com folhas A4.",
+        "representacao": "Papel quadriculado: marcar contorno; colorir dentro.",
+        "abstrato": "Perímetro como soma dos lados do contorno (cm, m); área por pavimentação em malha quadriculada (u.a. no 3.º ano; cm² e m² no 4.º ano AE 2021)."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "perimetro_area_critico",
+          "threshold": "< 30%",
+          "recomendacao": "Atividade física + Cores diferentes",
+          "urgencia": "critica",
+          "recursos": [
+            "atividades_fisicas_geom",
+            "fichas_perimetro_area"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "atividades_fisicas_geom": {
+          "id": "atividades_fisicas_geom",
+          "titulo": "Atividades Físicas Geometria",
+          "descricao": "Andar à volta; cobrir chão.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "fichas_perimetro_area": {
+          "id": "fichas_perimetro_area",
+          "titulo": "Fichas Perímetro e Área",
+          "descricao": "Exercícios com papel quadriculado.",
+          "tipo": "template",
+          "formato": "pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Vocabulário Distinto",
+        "Atividade Física",
+        "Cores Diferentes"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Atividade física; retângulos simples",
+        "nivel_2_padrao": "Papel quadriculado e geoplano (distinguir contorno 1D de superfície 2D)",
+        "nivel_3_desafio": "Figuras compostas; otimização"
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-2a-geom-formas",
+          "competencia": "Identificação dos lados e vértices de polígonos no plano",
+          "sinal_falha": "Confunde contorno (perímetro) com superfície interior (área) ou esquece lados não rotulados em figuras.",
+          "atividade_recuperacao": "Contornar polígonos num geoplano com elástico/lã (medir o fio = perímetro) e cobrir o interior com quadrados unitários (contar quadrados = área)."
+        },
+        {
+          "id": "mat-3a-geo-medida",
+          "competencia": "Medição de comprimentos e coerência de unidades lineares (cm, m)",
+          "sinal_falha": "Mistura centímetros com metros ao somar lados ou usa unidades erradas.",
+          "atividade_recuperacao": "Medir objetos reais da sala com régua/fita métrica e registar sempre a unidade ao lado de cada lado da figura."
+        }
+      ]
+    },
+    {
+      "id": "mat-3a-geom-simetria",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Transformações Geométricas",
+      "conteudo_dge": "Eixos de simetria. Figuras simétricas.",
+      "tags_pesquisa": [
+        "simetria",
+        "eixo",
+        "espelho",
+        "dobrar",
+        "simetria em quadrícula",
+        "eixo de simetria",
+        "simetria obliquo",
+        "eixo obliquo",
+        "reflexao axial"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Simetria (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "TIMSS 2023 Medida e Geometria = 510 (−8, mais fraco)",
+        "descricao": "Dificuldade identificar eixos de simetria e distância ao eixo; visão prototípica de figuras.",
+        "fonte": "TIMSS 2023 & Relatórios IAVE"
+      },
+      "estrutura_cra": {
+        "concreto": "Dobrar papel; recortar; ver simetria. Espelho.",
+        "representacao": "Papel quadriculado: completar simétrico.",
+        "abstrato": "Eixo divide em partes iguais espelhadas."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "simetria_critico",
+          "threshold": "< 35%",
+          "recomendacao": "Dobragem de papel + Espelho real",
+          "urgencia": "alta",
+          "recursos": [
+            "dobragem_simetria",
+            "espelho_atividades"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "dobragem_simetria": {
+          "id": "dobragem_simetria",
+          "titulo": "Atividades Dobragem",
+          "descricao": "Dobrar e recortar.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "espelho_atividades": {
+          "id": "espelho_atividades",
+          "titulo": "Atividades com Espelho",
+          "descricao": "Ver reflexão real.",
+          "tipo": "guia",
+          "formato": "pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Dobragem de Papel",
+        "Espelho Real",
+        "Contagem Quadradinhos"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Dobragem; eixo vertical",
+        "nivel_2_padrao": "Papel quadriculado; vertical e horizontal",
+        "nivel_3_desafio": "Eixos diagonais; múltiplos eixos"
+      }
+    },
+    {
+      "id": "mat-4a-geom-angulos",
+      "ano": [
+        4
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Ângulos",
+      "conteudo_dge": "Classificação intuitiva de ângulos (reto, agudo, obtuso e raso) em polígonos com detetor de ângulo reto/canto da folha e associação a rotações de referência (1/4 de volta = 90° e 1/2 volta = 180°).",
+      "tags_pesquisa": [
+        "ângulos",
+        "ângulo reto",
+        "reto",
+        "agudo",
+        "obtuso",
+        "raso",
+        "esquadro de canto",
+        "rotação",
+        "angulo raso",
+        "amplitudes visualizadas"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Ângulos (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "TIMSS 2023 Medida e Geometria: 510 pts (−8, ponto mais fraco)",
+        "descricao": "Confusão entre amplitude do ângulo e comprimento dos lados; dificuldade em reconhecer ângulos retos em figuras rodadas (como um quadrado apoiado num vértice). Nas AE 2021 (4.º ano), o foco é classificação intuitiva com canto da folha/esquadro de canto em quadriláteros e rotações de 1/4 de volta (90°) e 1/2 volta (180°).",
+        "fonte": "IAVE TIMSS 2023 / AE Matemática 4.º Ano (2021)"
+      },
+      "alertas_iave": "Confundir o comprimento dos lados desenhados com a abertura do ângulo ou não reconhecer um ângulo reto quando a figura está rodada.",
+      "estrutura_cra": {
+        "concreto": "Abrir/fechar tesoura: ângulo aumenta.",
+        "representacao": "Testar aberturas com canto de folha dobrada / esquadro de canto e classificar ângulos em polígonos rodados.",
+        "abstrato": "Comparação com o ângulo reto (1/4 de volta = 90°): agudo (menor que o reto), reto (igual ao canto da folha), obtuso (maior que o reto) e raso (1/2 volta = 180°)."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "angulos_critico",
+          "threshold": "< 35%",
+          "recomendacao": "Classificação visual com esquadro de canto (ângulos retos em quadriláteros rodados)",
+          "urgencia": "alta",
+          "recursos": [
+            "guia_angulos"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "guia_angulos": {
+          "id": "guia_angulos",
+          "titulo": "Guia: Ensinar Ângulos",
+          "descricao": "Com esquadro como referência.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "detetor_angulo_reto": {
+          "id": "detetor_angulo_reto",
+          "titulo": "Detetor de Ângulo Reto (Canto de Folha)",
+          "descricao": "Cartão dobrável para comparar ângulos retos, agudos e obtusos sem escala numérica.",
+          "tipo": "template",
+          "formato": "pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Canto da Folha / Esquadro de Canto como Referência",
+        "Classificação Visual em Polígonos Rodados",
+        "Associação a Rotações de Referência (1/4 e 1/2 volta)"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Classificação visual por sobreposição direta com o canto da folha dobrada (reto, menor que o reto, maior que o reto).",
+        "nivel_2_padrao": "Classificar ângulos (reto, agudo, obtuso e raso) em polígonos e quadriláteros rodados com esquadro de canto.",
+        "nivel_3_desafio": "Desenhar quadriláteros com exatamente 1 ou 2 ângulos retos em malha pontilhada e justificar a classificação hierárquica das figuras."
+      },
+      "recurso_visual": "Imagem comparativa tipos de ângulos",
+      "pre_requisitos": [
+        {
+          "id": "mat-2a-geom-formas",
+          "competencia": "Reconhecimento de vértices e lados em polígonos (quadriláteros e triângulos)",
+          "sinal_falha": "Não identifica ângulos retos em posições rodadas (\"quadrilátero com apenas um ângulo reto\" no geoplano).",
+          "atividade_recuperacao": "Usar um \"esquadro de canto\" feito em folha dobrada para testar ângulos retos em várias rotações no geoplano ou na sala."
+        },
+        {
+          "id": "mat-3a-geom-simetria",
+          "competencia": "Orientação espacial e rotação de figuras no plano",
+          "sinal_falha": "Julga o ângulo pelo comprimento dos lados em vez da abertura entre semirretas.",
+          "atividade_recuperacao": "Construir ângulos com duas palhinhas ligadas por atache e comparar aberturas agudas, retas e obtusas independentemente do tamanho das palhinhas."
+        }
+      ]
+    },
+    {
+      "id": "mat-3a-problemas-multi-etapas",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "subdominio": "Problemas de Várias Etapas (Multi-step)",
+      "conteudo_dge": "Modelar e resolver problemas matemáticos que exigem planeamento, múltiplas operações e interpretação de contexto.",
+      "tags_pesquisa": [
+        "problemas",
+        "raciocínio",
+        "múltiplas etapas",
+        "interpretação",
+        "contexto",
+        "barreira semântica",
+        "multi-step",
+        "prioridade_4ano",
+        "incognita inicial",
+        "incognita intermedia",
+        "metade de",
+        "dobro de",
+        "a menos que",
+        "pratica intercalada",
+        "feedback diferido",
+        "espacamento uniforme",
+        "sem cronometro punitivo",
+        "auditoria dimensional"
+      ],
+      "prioridade_iave_4ano": true,
+      "urgencia_iave": "critica",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Problemas Multi-Etapas (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "ModA 2025 Resolver problemas: 50,2 pts (44,5% no descritor Básico)",
+        "descricao": "Barreira semântica e linguística na tradução de problemas multi-etapa em esquemas relacionais; paragem no passo intermédio ou aplicação cega por «palavras-chave». TIMSS 2023 média 517 pts (rapazes 528 vs. raparigas 506, diferença de 22 pts — vigiar equidade).",
+        "fonte": "IAVE ModA 2025 & TIMSS 2023 (4.º Ano)"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Paragem na primeira etapa.",
+          "distrator_gerado": "Opção que mostra o resultado de apenas a primeira operação, ignorando as etapas seguintes."
+        },
+        {
+          "erro_comum": "Impulsividade numérica: operar todos os números do enunciado.",
+          "distrator_gerado": "Opção que soma/multiplica todos os números visíveis, incluindo dados irrelevantes."
+        },
+        {
+          "erro_comum": "Inversão relacional «metade de ___» / «o dobro de ___» / «a menos que».",
+          "distrator_gerado": "Dividir 350 por 2 (175) quando o enunciado diz que 350 já é metade do total (correto: 700), ou subtrair em «a menos que» quando se pede o termo maior."
+        },
+        {
+          "erro_comum": "Incógnita inicial ou intermédia resolvida com a operação contrária.",
+          "distrator_gerado": "Calcular 28 – 14 = 14 em vez de 28 + 14 = 42 ao procurar o valor inicial antes de dar."
+        }
+      ],
+      "agente_ia_responsavel": "Tutor de Problemas",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: A IA DEVE aplicar a técnica do 'Problema sem Números' (Numberless Word Problems) ou o guião em 4 passos: 1) O que sei? (Dados); 2) O que quero saber? (Pergunta); 3) Qual o esquema/operação?; 4) A resposta faz sentido? Apresentar o enunciado tapando as quantidades numéricas iniciais, contendo perguntas de debate lógico, e só no final revelar os números.",
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "problemas_multi_etapa_critico",
+          "threshold": "< 30%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Desconstrução obrigatória em 4 passos e Bar Model antes de qualquer cálculo numérico",
+          "urgencia": "critica",
+          "duracao_estimada": "3 semanas"
+        },
+        "trigger_risco": {
+          "nome": "problemas_multi_etapa_risco",
+          "threshold": "30-50%",
+          "recomendacao": "Prática com enunciados sem números e identificação da pergunta final",
+          "urgencia": "alta",
+          "duracao_estimada": "2 semanas"
+        }
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-Xa-problemas-bar-model",
+          "competencia": "Esquematização visual da relação entre dados conhecidos e incógnita intermédia",
+          "sinal_falha": "Resolve apenas a primeira operação e dá esse resultado intermédio como resposta final.",
+          "atividade_recuperacao": "Praticar problemas de \"2 passos escondidos\" com caixa obrigatória para o Passo 1 (\"O que preciso de descobrir primeiro?\") e Passo 2."
+        },
+        {
+          "id": "mat-3a4a-oper-reagrupamento-vai-um",
+          "competencia": "Cálculo exato com reagrupamento nas operações intermédias",
+          "sinal_falha": "Interpreta bem o problema mas perde pontos por erro de transporte/empréstimo numa das etapas.",
+          "atividade_recuperacao": "Separar a validação em duas fases: primeiro aprovar apenas o plano de barras sem calcular; só depois executar os algoritmos."
+        }
+      ],
+      "alertas_iave": "Evidência Ruitenburg et al. (2026) & Zourmpakis et al. (2026): usar prática intercalada (g = 0,40) com feedback diferido em bloco (o feedback imediato anula o ganho na resolução intercalada), espaçamento uniforme (ISI/RI 10–100%) e evitar cronómetros punitivos visíveis (>1/3 ansiedade). Verificar incógnita inicial/intermédia e inversões relacionais («metade de ___», «o dobro de ___», «a menos que»).",
+      "estrategia_intervencao": [
+        "Blocos de prática intercalada com feedback diferido no final do bloco (sem cronómetro punitivo)",
+        "Aquecimento Espiralar com espaçamento uniforme e auditoria dimensional rigorosa (cm / m / cm² / m² / L / cL / mL / €)"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Problema em 2 passos com modelo de barras pré-desenhado e separação explícita da pergunta intermédia e da pergunta final.",
+        "nivel_2_padrao": "Resolução de problemas de 2 etapas com registo estruturado de dados, estratégia, cálculo e verificação da razoabilidade.",
+        "nivel_3_desafio": "Resolução autónoma de problemas multi-etapa com dados supérfluos e justificação escrita da estratégia sem modelo prévio."
+      }
+    },
+    {
+      "id": "mat-Xa-problemas-bar-model",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "subdominio": "Modelo de Barras (Singapura)",
+      "conteudo_dge": "Representar problemas com modelo de barras.",
+      "tags_pesquisa": [
+        "modelo de barras",
+        "diagrama",
+        "singapura",
+        "parte-todo",
+        "barras de singapura",
+        "incognita inicial",
+        "incognita intermedia",
+        "comparacao inversa",
+        "unidades repetidas",
+        "método unitário",
+        "mais que / menos que",
+        "heurísticas singapura"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Modelo de Barras (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "55%",
+        "descricao": "Dificuldade representar relações.",
+        "fonte": "TIMSS"
+      },
+      "estrutura_cra": {
+        "concreto": "Cubos empilhados: parte-todo.",
+        "representacao": "Desenhar barras: Maria 12 livros, João 5 menos.",
+        "abstrato": "Identificar operação a partir do desenho."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "bar_model_critico",
+          "threshold": "< 35%",
+          "recomendacao": "Sempre desenhar diagrama primeiro",
+          "urgencia": "alta",
+          "recursos": [
+            "guia_bar_model",
+            "fichas_bar_model"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "guia_bar_model": {
+          "id": "guia_bar_model",
+          "titulo": "Guia: Modelo de Barras",
+          "descricao": "Parte-Todo e Comparação.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "fichas_bar_model": {
+          "id": "fichas_bar_model",
+          "titulo": "Fichas Modelo de Barras",
+          "descricao": "Exercícios desenhar e calcular.",
+          "tipo": "template",
+          "formato": "pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Modelo Parte-Todo",
+        "Modelo Comparação",
+        "Sempre Desenhar"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Modelo já desenhado",
+        "nivel_2_padrao": "Desenhar modelo",
+        "nivel_3_desafio": "Múltiplos modelos combinados"
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-2a-num-problemas",
+          "competencia": "Identificação da estrutura aditiva/multiplicativa (Parte-Todo, Mudança, Comparação) em problemas de 1 passo",
+          "sinal_falha": "Procura \"palavras-chave\" isoladas (\"mais\" = somar) sem perceber a história do problema.",
+          "atividade_recuperacao": "Pedir ao aluno que conte o problema sem números e desenhe apenas uma barra indicando o todo e as partes antes de fazer qualquer conta."
+        }
+      ],
+      "alertas_iave": "Modelo de Barras de Singapura obrigatório para desbloquear incógnita inicial («tinha alguns...»), incógnita intermédia («1 200 – ___ = 750») e comparações relacionais inversas."
+    },
+    {
+      "id": "mat-3a-otd-tabelas-graficos",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Dados e Probabilidades",
+      "subdominio": "Tabelas e Gráficos",
+      "conteudo_dge": "Ler, interpretar e construir tabelas e gráficos.",
+      "tags_pesquisa": [
+        "tabelas",
+        "gráficos",
+        "barras",
+        "pictograma",
+        "pictograma nao-unitario",
+        "meios-simbolos",
+        "tabela dupla entrada",
+        "leitura escalas graficos"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Tabelas e Gráficos (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "40-50%",
+        "descricao": "Dificuldade interpretar dados. Confundem frequência com categoria.",
+        "fonte": "Provas de Aferição 2024"
+      },
+      "alertas_iave": "TIMSS 2023 Dados = 528 pts (+10, domínio mais forte): usar como veículo de comunicação e raciocínio crítico. Vigiar leitura literal 1:1 de pictogramas sem atenção à escala não-unitária/meios-símbolos e leitura de tabelas de dupla entrada.",
+      "estrutura_cra": {
+        "concreto": "Contagem real: cor de olhos na turma.",
+        "representacao": "Tabela e gráfico de barras.",
+        "abstrato": "Ler gráfico dado; responder perguntas."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "graficos_critico",
+          "threshold": "< 35%",
+          "recomendacao": "Recolha real de dados + Gráfico humano",
+          "urgencia": "alta",
+          "recursos": [
+            "guia_recolha_dados",
+            "perguntas_multinivel_otd"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "guia_recolha_dados": {
+          "id": "guia_recolha_dados",
+          "titulo": "Guia: Recolha de Dados",
+          "descricao": "Atividades com a turma.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "perguntas_multinivel_otd": {
+          "id": "perguntas_multinivel_otd",
+          "titulo": "Perguntas Multinível OTD",
+          "descricao": "Ler, comparar, sintetizar.",
+          "tipo": "template",
+          "formato": "pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Recolha Real de Dados",
+        "Gráfico Humano",
+        "Perguntas Multinível"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Pictograma; leitura direta",
+        "nivel_2_padrao": "Gráfico de barras; comparação",
+        "nivel_3_desafio": "Gráfico duplo; síntese e inferência"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Leitura unitária 1:1 de pictograma com escala 4, 5 ou 6 e erro em meios-ícones.",
+          "distrator_gerado": "Contar 3 ícones e meio com escala 6 como \"3,5\" ou \"19\" em vez de 21."
+        }
+      ],
+      "paseo": [
+        "Informação e comunicação",
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "criterios_para_analise": [
+        {
+          "criterio": "Identifica e inclui o título do gráfico ou tabela?",
+          "peso": 0.3,
+          "tipo_avaliacao": "manual",
+          "icon": "type",
+          "cor": "#2563eb"
+        },
+        {
+          "criterio": "Lê e constrói corretamente os eixos, categorias e escalas numéricas (1, 2, 5, 10)?",
+          "peso": 0.4,
+          "tipo_avaliacao": "manual",
+          "icon": "bar-chart-2",
+          "cor": "#059669"
+        },
+        {
+          "criterio": "Interpreta e inclui a legenda (valor de cada símbolo no pictograma ou cor/padrão nas barras duplas)?",
+          "peso": 0.3,
+          "tipo_avaliacao": "manual",
+          "icon": "tag",
+          "cor": "#d97706"
+        }
+      ]
+    },
+    {
+      "id": "mat-4a-otd-media-moda",
+      "ano": [
+        4
+      ],
+      "dominio": "Dados e Probabilidades",
+      "subdominio": "Medidas de Tendência Central",
+      "conteudo_dge": "Identificar a moda, distribuição e valores atípicos em conjuntos de dados (AE 4.º ano 2021). [Enriquecimento / transição 2.º Ciclo: noção intuitiva de média aritmética]",
+      "tags_pesquisa": [
+        "média",
+        "moda",
+        "estatística",
+        "moda vs frequencia absoluta",
+        "tabelas dado vs frequencia",
+        "distribuicao equilibrada media"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Média e Moda (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "TIMSS 2023 Dados: 528 pts (+10, domínio mais forte)",
+        "descricao": "Leitura direta consolidada, mas alunos tendem a indicar a frequência absoluta (ex.: 9 votos) em vez da categoria modal (ex.: Canoagem). Nota AE 2021: a média aritmética passou para o 2.º Ciclo (manter apenas como enriquecimento opcional).",
+        "fonte": "IAVE TIMSS 2023 / AE Matemática 4.º Ano (2021)"
+      },
+      "estrutura_cra": {
+        "concreto": "Agrupar cartões ou cubos por categoria para identificar a torre/barra mais frequente (moda).",
+        "representacao": "Construir gráfico de barras ou diagrama de caule-e-folhas distinguindo categoria de frequência absoluta.",
+        "abstrato": "Moda = valor ou categoria mais frequente (AE 4.º Ano 2021). [Enriquecimento · 2.º Ciclo: noção intuitiva de média por redistribuição equitativa]."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "media_moda_critico",
+          "threshold": "< 35%",
+          "recomendacao": "Redistribuição física + Vocabulário distinto",
+          "urgencia": "alta",
+          "recursos": [
+            "atividades_cubos_media",
+            "exercicios_moda"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "atividades_cubos_media": {
+          "id": "atividades_cubos_media",
+          "titulo": "Atividades Cubos - Média",
+          "descricao": "Redistribuição física.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "exercicios_moda": {
+          "id": "exercicios_moda",
+          "titulo": "Exercícios Moda",
+          "descricao": "Identificar valor mais frequente.",
+          "tipo": "template",
+          "formato": "pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Redistribuição Física",
+        "Vocabulário Distinto",
+        "Contexto Real"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Contagem visual com cubos/pictogramas; identificar a barra mais alta (moda)",
+        "nivel_2_padrao": "Determinar a moda em tabelas e gráficos de barras duplos ou diagramas de caule-e-folhas",
+        "nivel_3_desafio": "[Enriquecimento · 2.º Ciclo] Noção intuitiva de média por redistribuição física (cubos) e conjuntos bimodais"
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-3a-otd-tabelas-graficos",
+          "competencia": "Leitura e extração de frequências absolutas em tabelas e gráficos de barras",
+          "sinal_falha": "Confunde o valor/categoria com a sua frequência absoluta ou esquece categorias com contagem repetida.",
+          "atividade_recuperacao": "Construir tabelas com duas colunas explícitas (Dado/Categoria vs. Frequência Absoluta) e assinalar a categoria modal."
+        },
+        {
+          "id": "mat-3a-oper-divisao-contexto",
+          "competencia": "Organização e comparação de dados discretos em tabelas de frequência e diagramas simples",
+          "sinal_falha": "Soma frequências sem interpretar qual é o valor típico ou mais frequente do conjunto.",
+          "atividade_recuperacao": "Ordenar registos de frequência do maior para o menor antes de responder a perguntas de moda e extremos."
+        }
+      ],
+      "alertas_iave": "Armadilha frequente em OTD (TIMSS 2023 Dados = 528 pts, domínio mais forte; foco em análise crítica e comunicação): alunos indicam a frequência absoluta (ex.: 9 votos) em vez da categoria modal (ex.: Canoagem). Formatar sempre tabelas separando explicitamente a coluna \"Dado / Categoria\" da coluna \"Frequência Absoluta\". [AE 2021: Média aritmética apenas como enriquecimento / transição 2.º Ciclo.]",
+      "distratores_iave": [
+        {
+          "erro_comum": "Indicar a frequência máxima (número de votos) em vez do valor modal (categoria).",
+          "distrator_gerado": "Responder \"9\" à pergunta \"Qual é a moda?\" quando a categoria Canoagem teve 9 votos."
+        }
+      ],
+      "paseo": [
+        "Informação e comunicação",
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ]
+    },
+    {
+      "id": "mat-3a-dados-interp",
+      "ano": [
+        3
+      ],
+      "dominio": "Dados e Probabilidades",
+      "subdominio": "Interpretação de Gráficos",
+      "conteudo_dge": "Ler e interpretar representações de dados.",
+      "dificuldade_iave": {
+        "percentagem_alunos": "N/A",
+        "percentagem_erro": 48,
+        "descricao": "Dificuldade em extrair informação não explícita (ex: 'quantos a mais?', comparações).",
+        "fonte": "TIMSS 2019 (Declínio em Dados) "
+      },
+      "agente_ia_responsavel": "Tutor de Problemas",
+      "contexto_real": {
+        "input_dados": "recolher_dados_turma",
+        "parametros": [
+          "altura",
+          "cor dos olhos",
+          "número de irmãos"
+        ],
+        "acao": "Gerar gráfico de barras dinâmico com os dados reais inseridos pelo professor."
+      },
+      "tipo_problema": "problema_comparacao",
+      "questoes_foco": [],
+      "tags_pesquisa": [
+        "gráficos",
+        "pictograma",
+        "tabelas",
+        "frequência",
+        "interpretação de dados",
+        "otd",
+        "interpretacao graficos",
+        "barras horizontais",
+        "grafico de pontos",
+        "pictograma com escala",
+        "titulo eixos legenda"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Gráfico de barras ou pictograma com escala unitária (1:1) e perguntas diretas de leitura literal.",
+        "nivel_2_padrao": "Leitura e comparação de frequências em tabelas e gráficos de barras com escalas de 2 em 2 ou 5 em 5.",
+        "nivel_3_desafio": "Análise autónoma de gráficos com escalas compostas e formulação de duas conclusões e uma pergunta nova a partir dos dados."
+      },
+      "paseo": [
+        "Informação e comunicação",
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "criterios_para_analise": [
+        {
+          "criterio": "Identifica e inclui o título do gráfico ou tabela?",
+          "peso": 0.3,
+          "tipo_avaliacao": "manual",
+          "icon": "type",
+          "cor": "#2563eb"
+        },
+        {
+          "criterio": "Lê e constrói corretamente os eixos, categorias e escalas numéricas (1, 2, 5, 10)?",
+          "peso": 0.4,
+          "tipo_avaliacao": "manual",
+          "icon": "bar-chart-2",
+          "cor": "#059669"
+        },
+        {
+          "criterio": "Interpreta e inclui a legenda (valor de cada símbolo no pictograma ou cor/padrão nas barras duplas)?",
+          "peso": 0.3,
+          "tipo_avaliacao": "manual",
+          "icon": "tag",
+          "cor": "#d97706"
+        }
+      ],
+      "palavras_gatilho": [
+        "interpretacao graficos",
+        "barras horizontais",
+        "grafico de pontos",
+        "pictograma com escala",
+        "titulo eixos legenda"
+      ]
+    },
+    {
+      "id": "mat-4a-geo-perimetro-area",
+      "ano": [
+        4
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Perímetro e Área",
+      "conteudo_dge": "Distinguir e calcular perímetro e área de polígonos.",
+      "tags_pesquisa": [
+        "área",
+        "perímetro",
+        "medida",
+        "polígonos",
+        "confusão concetual",
+        "timss 21% area 2d",
+        "mesmo perimetro areas diferentes",
+        "cm vs cm2",
+        "malha quadriculada",
+        "confusao area perimetro"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "TIMSS 2023 Medida e Geometria: 510 pts (−8, domínio mais fraco de Matemática)",
+        "descricao": "Alunos somam lados para achar área ou multiplicam para achar perímetro (contexto/pré-requisito vs. área em cm²/m², objetivo AE 4.º ano 2021). Faltam comparações de polígonos com o mesmo perímetro e áreas diferentes (ex.: 4×2 vs. 3×3).",
+        "fonte": "IAVE TIMSS 2023 / AE Matemática 4.º Ano (2021)"
+      },
+      "agente_ia_responsavel": "Construtor C.R.A.",
+      "estrutura_cra": {
+        "concreto": "Atividade 'Bolachas e Fio': Usar bolachas quadradas para cobrir a superfície (Área) e um fio de alcaçuz para o contorno (Perímetro).",
+        "representacao": "Geoplano Virtual ou Papel Quadriculado: Desenhar figuras com mesma área mas perímetros diferentes.",
+        "abstrato": "Problemas de aplicação: 'Quanto custa vedar o terreno?' (Perímetro) vs 'Quanto custa relvar o terreno?' (Área)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Uso exclusivo de grelha quadriculada para contagem direta.",
+        "nivel_2_padrao": "Decomposição de figuras compostas em retângulos simples.",
+        "nivel_3_desafio": "Problemas inversos: 'Se a área é 24, quais podem ser as medidas dos lados?'"
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-3a-geom-perimetro-area",
+          "competencia": "Distinção conceptual entre contorno (perímetro) e interior preenchido (área)",
+          "sinal_falha": "Multiplica lados quando é pedido perímetro ou soma comprimentos quando é pedida área.",
+          "atividade_recuperacao": "Comparar duas figuras no quadriculado com a mesma área e perímetros diferentes (construídas com 6 quadrados de cartão)."
+        }
+      ],
+      "alertas_iave": "TIMSS 2023: Medida e Geometria (510 pts, −8) é o domínio mais fraco de Matemática. Contrastar explicitamente contorno (perímetro como contexto/pré-requisito) e superfície (área em cm² e m², foco do 4.º ano AE 2021), incluindo figuras 4×2 cm e 3×3 cm (mesmo perímetro 12 cm, áreas 8 cm² vs. 9 cm²).",
+      "distratores_iave": [
+        {
+          "erro_comum": "Assumir que polígonos com o mesmo perímetro têm sempre a mesma área ou trocar m/cm por m²/cm².",
+          "distrator_gerado": "Indicar \"18 m\" para uma área de 6 m × 3 m ou \"20 cm²\" para o perímetro."
+        }
+      ]
+    },
+    {
+      "id": "mat-2a-num-problemas",
+      "ano": [
+        2,
+        3
+      ],
+      "dominio": "Números",
+      "subdominio": "Resolução de Problemas (Aditivos/Multiplicativos)",
+      "conteudo_dge": "Resolver problemas envolvendo operações elementares.",
+      "dificuldade_iave": {
+        "percentagem_alunos": "N/A",
+        "descricao": "Dificuldade na interpretação do enunciado e identificação dos dados relevantes vs. supérfluos.",
+        "fonte": "PA 2022/2024"
+      },
+      "agente_ia_responsavel": "Descodificador de Problemas",
+      "estrategia_intervencao": [
+        "Problemas sem Números (Numberless Word Problems) para focar no raciocínio antes do cálculo."
+      ],
+      "tags_pesquisa": [
+        "problemas",
+        "adição",
+        "subtração",
+        "multiplicação",
+        "resolução de problemas",
+        "cálculo"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Problemas de 1 passo com números até 50, apoio de moldura do 10 ou desenho esquemático para escolher a operação.",
+        "nivel_2_padrao": "Problemas aditivos e multiplicativos simples com registo da expressão numérica e resposta completa com unidade.",
+        "nivel_3_desafio": "Problemas de comparação e inversão («quantos a menos / o dobro») resolvidos autonomamente com explicação do raciocínio."
+      }
+    },
+    {
+      "id": "mat-3a-geo-solidos",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Sólidos Geométricos e Planificações",
+      "conteudo_dge": "Reconhecer e caracterizar sólidos geométricos, identificando faces, arestas, vértices e respetivas planificações.",
+      "tags_pesquisa": [
+        "sólidos",
+        "3D",
+        "arestas",
+        "vértices",
+        "faces",
+        "planificações",
+        "cubo",
+        "poliedros"
+      ],
+      "dificuldade_iave": {
+        "percentagem_erro": 68,
+        "descricao": "Transição prematura do espaço 3D para o papel 2D, causando a 'Cegueira' das Faces Ocultas.",
+        "fonte": "IAVE Provas ModA; TIMSS"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "A 'cegueira' das faces ocultas.",
+          "distrator_gerado": "Perguntar quantas arestas tem um cubo e colocar '9' (apenas as visíveis num desenho) como distrator principal."
+        },
+        {
+          "erro_comum": "Confundir sólido (3D) com figura plana (2D).",
+          "distrator_gerado": "Nomear um cilindro como 'círculo' ou um cubo como 'quadrado'."
+        },
+        {
+          "erro_comum": "Armadilha do Cilindro (Nível 1 van Hiele).",
+          "distrator_gerado": "Afirmar que o cilindro tem 4 vértices ou 2 arestas retas por causa dos cantos aparentes no desenho 2D em papel (na realidade tem 0 vértices e 0 arestas retas)."
+        }
+      ],
+      "agente_ia_responsavel": "Construtor C.R.A.",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA DE OUTPUT: A IA NÃO PODE desenhar atividades de contagem no papel sem impor o modelo C.R.A. FASE 1 CONCRETO OBRIGATÓRIA: Gerar instrução para construir o sólido fisicamente com palitos e gomas/plasticina.",
+      "estrutura_cra": {
+        "concreto": "Construção de esqueletos geométricos. Os alunos constroem o sólido físico utilizando gomas/plasticina (vértices) e palitos (arestas).",
+        "representacao": "Carimbos 2D na tinta. Molhar a face do sólido em tinta e carimbar no papel.",
+        "abstrato": "Fecho de Planificações no papel. Exercícios de visualização espacial com sólidos em posições não padronizadas."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-2a-geom-formas",
+          "competencia": "Reconhecimento de figuras planas (quadrado, retângulo, triângulo, círculo) que compõem as faces dos sólidos",
+          "sinal_falha": "Não consegue ligar a planificação ao sólido porque não conta nem identifica o formato das faces.",
+          "atividade_recuperacao": "Desmontar caixas de cartão reais (prismas/pirâmides), contornar as faces no papel e dobrar de volta para ver a relação sólido ↔ planificação."
+        }
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Manipulação física de sólidos geométricos (cubo, prisma, pirâmide, cilindro, esfera) com tabela ilustrada de faces, arestas e vértices.",
+        "nivel_2_padrao": "Classificação de poliedros e não poliedros e associação correta entre sólidos e as suas planificações.",
+        "nivel_3_desafio": "Identificação autónoma de planificações válidas e inválidas do cubo ou prisma, justificando faces opostas sem modelo físico."
+      }
+    },
+    {
+      "id": "mat-3a-geo-medida",
+      "titulo": "Comprimento, Altitude e o Mundo Real",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Comprimento e Altitude",
+      "conteudo_dge": "Relacionar unidades de medida e aplicá-las em problemas práticos de comprimento e distância.",
+      "tags_pesquisa": [
+        "medida",
+        "distância",
+        "altura",
+        "metros",
+        "quilómetros",
+        "contexto",
+        "altitude",
+        "relogio analogico",
+        "ponteiro horas vs minutos",
+        "duracoes",
+        "unidades dimensionais"
+      ],
+      "dificuldade_iave": {
+        "percentagem_erro": 55,
+        "descricao": "Dificuldade na abstração de grandes medidas (ex: quilómetros) e em operar transições entre ordens de grandeza.",
+        "fonte": "TIMSS 2019",
+        "armadilha_cognitiva": "O aluno soma números que se encontram em unidades de medida distintas (ex: somar 100 cm com 2 m resultando em 102) sem proceder previamente à conversão."
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Somar unidades diferentes sem converter.",
+          "distrator_gerado": "Somar centímetros com metros sem converter (100 cm + 2 m = 102)."
+        },
+        {
+          "erro_comum": "Erro na conversão km/m.",
+          "distrator_gerado": "Achar que 1 km = 100 m em vez de 1000 m."
+        },
+        {
+          "erro_comum": "Confusão altitude relativa vs. absoluta.",
+          "distrator_gerado": "Confundir 'mais alto' (altitude relativa) com 'maior altitude' (nível médio mar)."
+        },
+        {
+          "erro_comum": "Trocar ponteiro das horas pelo dos minutos ou ler o numeral do relógio literalmente para os minutos (ex.: ponteiro no 6 = 6 min em vez de 30 min).",
+          "distrator_gerado": "Ler 3:30 como \"6 horas e 15 minutos\" ou \"3 horas e 6 minutos\"."
+        }
+      ],
+      "agente_ia_responsavel": "Tutor de Problemas",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: Ao desenhar exercícios sobre medidas, a IA DEVE injetar micro-problemas que cruzem a matemática com as características geográficas reais (ex: diferenças de altitude entre a Serra da Estrela e o local da escola do aluno, ou os quilómetros dos rios). Os dados numéricos têm de ser fiáveis e do mundo real.",
+      "estrutura_cra": {
+        "concreto": "O Laboratório do Metro. Uso de fita métrica para medir a altura e largura da própria sala de aula antes de transitar para contas de papel.",
+        "representacao": "Esquemas de Barras Diferenciadas. Representar duas elevações em barras no papel quadriculado, de forma a visualizar a diferença de altitude (subtração) entre os dois pontos.",
+        "abstrato": "Tabela de Conversões e Problemas Complexos. Resolução de problemas de diferença de altitudes ou distâncias que exijam pelo menos dois passos operatórios (ex: conversão + adição)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Fita métrica física; medições na sala; cm e m apenas",
+        "nivel_2_padrao": "Conversões cm/m/km; problemas com contexto geográfico",
+        "nivel_3_desafio": "Multi-passo; conversões mistas; dados reais do INE/IPMA"
+      },
+      "alertas_iave": "Incluir leitura rigorosa de relógio analógico (ponteiro curto = horas, ponteiro comprido = minutos em múltiplos de 5; ex.: 14:45 → 15:30 = 45 min) e auditoria dimensional entre comprimento (cm/m) e área (cm²/m²)."
+    },
+    {
+      "id": "mat-3a-dados-estatistica",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Dados e Probabilidades",
+      "subdominio": "Gráficos, Tabelas e Extremos",
+      "conteudo_dge": "Interpretar dados, ler gráficos com escalas não unitárias e identificar a moda, o mínimo, o máximo e a amplitude (diferença entre máximo e mínimo).",
+      "tags_pesquisa": [
+        "gráficos",
+        "tabelas",
+        "moda",
+        "frequência absoluta",
+        "escalas",
+        "amplitude",
+        "mínimo",
+        "máximo",
+        "extremos",
+        "extremos minimo maximo",
+        "barras duplas",
+        "escala 2 5 10",
+        "leitura critica graficos"
+      ],
+      "dificuldade_iave": {
+        "percentagem_erro": 75,
+        "descricao": "Confusão da 'Moda' com 'Frequência Absoluta' e 'Cegueira' às escalas não-unitárias.",
+        "fonte": "IAVE Provas de Aferição; TIMSS",
+        "armadilha_cognitiva": "O aluno foca-se no extremo numérico (eixo vertical) em vez de identificar a categoria (eixo horizontal). Leem gráficos assumindo quadrículas unitárias."
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Confundir 'Moda' com 'Frequência Absoluta mais alta'.",
+          "distrator_gerado": "Opção que diz que a moda é o número mais alto do eixo Y, em vez da categoria com mais ocorrências."
+        },
+        {
+          "erro_comum": "Ignorar escalas não-unitárias.",
+          "distrator_gerado": "Opção que lê cada quadrícula como 1 unidade quando a escala é de 2 em 2."
+        }
+      ],
+      "agente_ia_responsavel": "Cientista de Dados",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: A IA DEVE forçar o formato da resposta escrevendo respostas completas em frases. Os gráficos gerados pela IA DEVEM ter obrigatoriamente escalas não-unitárias (ex: o eixo Y cresce de 2 em 2, ou de 10 em 10).",
+      "estrutura_cra": {
+        "concreto": "Construção de Gráficos Físicos. Usar blocos de construção ou post-its para construir as barras do gráfico, onde cada bloco vale obrigatoriamente 2 ou 5 unidades.",
+        "representacao": "Pintura de Quadrículas. Pintar papel quadriculado focando a atenção na escala do eixo Y antes de começar.",
+        "abstrato": "Análise Interpretativa. Responder a questões de comparação ('quantos a mais') escrevendo a operação de subtração correspondente."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Tabela de frequências simples com ordenação visual dos valores para identificar o mínimo, o máximo e a moda (valor mais frequente).",
+        "nivel_2_padrao": "Leitura de gráficos de barras e diagramas de caule-e-folhas com escala não unitária para determinar extremos (mínimo e máximo), a diferença entre extremos e a moda.",
+        "nivel_3_desafio": "Interpretação autónoma de conjuntos de dados comparando a moda e os extremos de duas turmas e justificando decisões baseadas em evidência."
+      },
+      "paseo": [
+        "Informação e comunicação",
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "palavras_gatilho": [
+        "moda",
+        "extremos minimo maximo",
+        "amplitude",
+        "barras duplas",
+        "escala 2 5 10",
+        "leitura critica graficos"
+      ]
+    },
+    {
+      "id": "mat-3a-dados-infograficos",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Dados e Probabilidades",
+      "subdominio": "Literacia Visual e Infográficos",
+      "conteudo_dge": "Interpretar textos multimodais e descontinuados, integrando texto, números e imagens.",
+      "tags_pesquisa": [
+        "infográficos",
+        "pictogramas",
+        "legendas",
+        "leitura visual",
+        "infografico",
+        "grafico circular leitura",
+        "textos descontinuados",
+        "legenda dados",
+        "literacia visual"
+      ],
+      "dificuldade_iave": {
+        "percentagem_erro": 80,
+        "descricao": "Leitura 'Scanning' periférica e falha na integração Texto-Imagem.",
+        "fonte": "PIRLS; IAVE"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Leitura periférica (scanning).",
+          "distrator_gerado": "Opção que usa um número visível no infográfico, mas que responde a outra pergunta."
+        },
+        {
+          "erro_comum": "Não cruzar texto com imagem.",
+          "distrator_gerado": "Opção que usa apenas o dado do texto ignorando o dado complementar da imagem."
+        }
+      ],
+      "agente_ia_responsavel": "Detetive de Inferências Matemáticas",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: Aplicar a técnica 'Think Aloud'. O plano de aula DEVE incluir um guião onde o professor conduz o dedo do aluno pelas partes do infográfico. As perguntas devem cruzar explicitamente um dado da imagem com um dado do texto.",
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Infográfico simples com 2 zonas destacadas e legenda guiada para cruzar imagem, texto curto e valores numéricos.",
+        "nivel_2_padrao": "Leitura integrada de infográfico escolar combinando tabela, gráfico e texto para responder a perguntas de comparação.",
+        "nivel_3_desafio": "Análise crítica autónoma de um infográfico multimodal, detetando informação implícita ou escalas que possam induzir em erro."
+      },
+      "paseo": [
+        "Informação e comunicação",
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "palavras_gatilho": [
+        "infografico",
+        "grafico circular leitura",
+        "textos descontinuados",
+        "legenda dados",
+        "literacia visual"
+      ]
+    },
+    {
+      "id": "mat-4a-num-equivalencia-igual",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Álgebra",
+      "subdominio": "Equivalência e Relações",
+      "conteudo_dge": "Compreender o sinal de igual como relação de equivalência e resolver problemas de equilíbrio numérico.",
+      "tags_pesquisa": [
+        "sinal de igual",
+        "equivalência",
+        "balança",
+        "expressões",
+        "álgebra",
+        "igualdade",
+        "prioridade_4ano",
+        "dificuldade_estrutural",
+        "pensamento relacional",
+        "visao operacional vs relacional"
+      ],
+      "prioridade_iave_4ano": true,
+      "urgencia_iave": "alta",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Equivalência e Sinal Igual (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Reconhece o sinal de igual como balança de dois pratos?",
+          "peso": 0.5,
+          "tipo_avaliacao": "automatica",
+          "icon": "scale",
+          "cor": "#4ECDC4"
+        },
+        {
+          "criterio": "Resolve igualdades do tipo a + b = c + [ ]?",
+          "peso": 0.5,
+          "tipo_avaliacao": "automatica",
+          "icon": "equal",
+          "cor": "#FF6B6B"
+        }
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "ModA 2025 Raciocinar e comunicar: 51,3 pts (37,8% Básico)",
+        "descricao": "Visão procedimental do sinal de igual: o aluno não reconhece que a expressão à esquerda tem o mesmo valor que a da direita em itens como 9 - 3 = [ ] - 4 ou 8 + 5 = 10 + [ ].",
+        "fonte": "IAVE ModA 2025 & Literatura Early Algebra"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Colocar o resultado da primeira operação no espaço em branco.",
+          "distrator_gerado": "Em 9 - 3 = [ ] - 4, colocar 6 (o resultado de 9 - 3)."
+        },
+        {
+          "erro_comum": "Somar todos os números visíveis na equação.",
+          "distrator_gerado": "Somar 9 + 3 + 4 = 16 como resposta final."
+        }
+      ],
+      "agente_ia_responsavel": "Mestre da Balança Algébrica",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: A IA DEVE modelar o sinal de igual como o fiel de uma balança de dois pratos. Proibido apresentar exercícios que sejam meros cálculos unilaterais. Obrigatório incluir representação visual ou textual de balança e meta-pergunta: 'Os dois pratos têm o mesmo peso?'.",
+      "estrutura_cra": {
+        "concreto": "Balança física de dois pratos com cubos de madeira em cada prato até ficarem nivelados.",
+        "representacao": "Desenho de balança com expressão no prato esquerdo (9 - 3 = 6) e prato direito ([ ] - 4 = 6, logo [ ] = 10).",
+        "abstrato": "Equações abertas com termos em falta e propriedades da igualdade: 8 + 5 = 10 + 3."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Apoio visual: representação de balança com pesos ilustrados e peças manipuláveis virtuais.",
+        "nivel_2_padrao": "Guião em 2 passos: 1) Quanto vale o lado esquerdo? 2) Que valor falta no lado direito para igualar?",
+        "nivel_3_desafio": "Igualdades com incógnitas em ambos os lados e formulação de problemas de equilíbrio da vida real."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "equivalencia_critico",
+          "threshold": "< 40%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Intervenção intensiva com modelo de Balança de Dois Pratos antes de qualquer cálculo vertical",
+          "urgencia": "alta",
+          "duracao_estimada": "2 semanas",
+          "recursos": [
+            "guia_balanca_equivalencia",
+            "fichas_balanca_visual"
+          ]
+        },
+        "trigger_risco": {
+          "nome": "equivalencia_risco",
+          "threshold": "40-60%",
+          "recomendacao": "Reforço com exercícios guiados de igualdade bilateral",
+          "urgencia": "media",
+          "duracao_estimada": "1 semana"
+        }
+      },
+      "recursos_disponiveis": {
+        "guia_balanca_equivalencia": {
+          "titulo": "Guia Prático: A Balança de Dois Pratos",
+          "descricao": "Guia pedagógico para desconstruir a visão procedimental do sinal de igual.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "fichas_balanca_visual": {
+          "titulo": "Caderno de Balanças e Equivalências",
+          "descricao": "Fichas visuais com balanças e desafios de equilíbrio numérico para 3.º e 4.º anos.",
+          "tipo": "template",
+          "formato": "pdf"
+        }
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-1a-num-somas",
+          "competencia": "Sinal de igual (=) como relação de equivalência (equilíbrio) e não como \"dar o resultado\"",
+          "sinal_falha": "Em igualdades do tipo (27 × 10) + (27 × 8) = 27 × __ ou 8 + 4 = __ + 5, soma tudo ou olha apenas para o número imediatamente antes do =.",
+          "atividade_recuperacao": "Atividade com balança de dois pratos (ou diagrama de balança): cobrir um bloco e perguntar \"quanto falta deste lado para ficar com o mesmo peso do outro?\" antes de passar às expressões."
+        },
+        {
+          "id": "mat-2a-oper-tabuadas",
+          "competencia": "Decomposição distributiva de fatores (ex.: 18 = 10 + 8 ou 16 = 20 − 4)",
+          "sinal_falha": "Não percebe que multiplicar um número por 18 equivale a somar (×10) com (×8).",
+          "atividade_recuperacao": "Usar retângulos quadriculados partidos em duas cores (ex.: 10 colunas + 8 colunas) para visualizar a propriedade distributiva."
+        }
+      ]
+    },
+    {
+      "id": "mat-3a4a-oper-reagrupamento-vai-um",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Números",
+      "subdominio": "Adição e Subtração com Reagrupamento",
+      "conteudo_dge": "Calcular adições e subtrações com reagrupamento (transporte e empréstimo) compreendendo o valor posicional na estrutura decimal.",
+      "tags_pesquisa": [
+        "reagrupamento",
+        "vai um",
+        "transporte",
+        "empréstimo",
+        "adição",
+        "subtração",
+        "valor posicional",
+        "decomposição",
+        "prioridade_4ano",
+        "dificuldade_estrutural",
+        "reagrupamento subtracao",
+        "algoritmo subtracao",
+        "dezena emprestada"
+      ],
+      "prioridade_iave_4ano": true,
+      "urgencia_iave": "alta",
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Reagrupamento e Valor Posicional (%)",
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Compreende que 10 unidades formam 1 dezena e 10 dezenas formam 1 centena?",
+          "peso": 0.5,
+          "tipo_avaliacao": "automatica",
+          "icon": "layers",
+          "cor": "#FFD93D"
+        },
+        {
+          "criterio": "Executa o algoritmo com transporte e empréstimo sem erros concetuais?",
+          "peso": 0.5,
+          "tipo_avaliacao": "automatica",
+          "icon": "calculator",
+          "cor": "#FF6B6B"
+        }
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "TIMSS 2023 Números: 516 pts (−1); ModA 2025 Matemática: 50,9 pts",
+        "descricao": "Aplicação cega do algoritmo sem compreensão decimal: esquecimento do transporte (\"vai um\") ou subtração do menor ao maior sem desagrupamento (ex: 52 - 38 = 26).",
+        "fonte": "IAVE TIMSS 2023 & ModA 2025"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Esquecer o transporte da adição.",
+          "distrator_gerado": "Somar 367 + 486 e escrever 713 por esquecer os transportes das dezenas e centenas."
+        },
+        {
+          "erro_comum": "Subtrair o menor do maior na coluna das unidades (sem empréstimo).",
+          "distrator_gerado": "Em 62 - 37, calcular 7 - 2 = 5 e 6 - 3 = 3, obtendo 35 em vez de 25."
+        }
+      ],
+      "agente_ia_responsavel": "Construtor de Estrutura Decimal C.R.A.",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: A IA DEVE aplicar a progressão em 3 fases: Fase 1 (Concreto) com trocas no MAB/Caixas de 10; Fase 2 (Pictórico/Expandido) com cálculo por decomposição decimal explícita; Fase 3 (Desafio/Inversão) com algarismos em falta.",
+      "estrutura_cra": {
+        "concreto": "Nível 1 DUA (Apoio Concreto): Manipulação de MAB ou caixas de 10 unidades. Regra obrigatória: 'Juntou 10 cubinhos? Troca logo por 1 barra antes de escrever!'.",
+        "representacao": "Nível 2 DUA (Padrão Pictórico): Cálculo expandido por decomposição: (300 + 400) + (60 + 80) + (7 + 6) = 700 + 140 + 13 = 853.",
+        "abstrato": "Nível 3 DUA (Desafio/Inversão): Descobrir os algarismos em falta no cálculo incompleto: 3_7 + 48_ = 853."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Apoio visual: grelha colorida de valor posicional (C-D-U) com caixas de transporte destacadas e representação MAB.",
+        "nivel_2_padrao": "Cálculo expandido passo a passo com decomposição em centenas, dezenas e unidades.",
+        "nivel_3_desafio": "Problemas de criptaritmos e algarismos ocultos com verificação de sentido contextual."
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "reagrupamento_critico",
+          "threshold": "< 35%",
+          "percentagem_alunos_minima": 15,
+          "recomendacao": "Retorno imediato ao MAB e Caixas de 10; suspender algoritmo vertical isolado",
+          "urgencia": "critica",
+          "duracao_estimada": "3 semanas",
+          "recursos": [
+            "kit_mab_trocas",
+            "fichas_decomposicao_decimal"
+          ]
+        },
+        "trigger_risco": {
+          "nome": "reagrupamento_risco",
+          "threshold": "35-55%",
+          "recomendacao": "Prática diária de 10 minutos com cálculo expandido por decomposição",
+          "urgencia": "alta",
+          "duracao_estimada": "2 semanas"
+        }
+      },
+      "recursos_disponiveis": {
+        "kit_mab_trocas": {
+          "titulo": "Kit de Trocas Decimais MAB",
+          "descricao": "Cartões de troca e guião de suporte concreto para adição e subtração.",
+          "tipo": "guia",
+          "formato": "pdf"
+        },
+        "fichas_decomposicao_decimal": {
+          "titulo": "Caderno de Cálculo Expandido",
+          "descricao": "Fichas de trabalho focadas na decomposição decimal pré-algoritmo vertical.",
+          "tipo": "template",
+          "formato": "pdf"
+        }
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-1a-num-somas",
+          "competencia": "Valor posicional e composição/decomposição na base 10 (10 unidades = 1 dezena; 10 dezenas = 1 centena)",
+          "sinal_falha": "Escreve os dois algarismos na mesma ordem sem transportar ou esquece-se de subtrair 1 ordem no empréstimo (ex.: confundir \"430 centenas\" ou falhar no \"vai um\").",
+          "atividade_recuperacao": "Sessão curta de 10 min com Material Multibásico (MAB) ou ábaco físico: trocar 10 cubinhos por 1 barra (dezena) e decompor números em tabela U/D/C/UM/DM antes de voltar ao algoritmo."
+        }
+      ]
+    },
+    {
+      "id": "mat-1a-pc-abstracao-padroes",
+      "ano": [
+        1
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "subdominio": "Pensamento Computacional — Padrões e Itinerários",
+      "competencia_especifica": "Mobilizar abstração, decomposição, reconhecimento de padrões, algoritmia e depuração em sequências concretas e itinerários simples.",
+      "conteudo_dge": "Identificar regularidades em sequências de repetição concretas/pictóricas (reconhecimento de padrões), reter os dados essenciais do trajeto (abstração), dividir um percurso curto em passos elementares (decomposição), criar itinerários simples em grelha (desplugado ou Scratch Jr) (algoritmia) e detetar/corrigir um erro numa sequência curta (depuração).",
+      "fonte_dge": "AE Matemática 1.º Ano - Capacidades Matemáticas Transversais (Pensamento Computacional)",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo",
+        "Saber científico, técnico e tecnológico"
+      ],
+      "tags_pesquisa": [
+        "pensamento computacional",
+        "abstração",
+        "decomposição",
+        "padrões",
+        "algoritmia",
+        "depuração",
+        "itinerários",
+        "scratch jr",
+        "desplugado",
+        "itinerarios",
+        "padroes",
+        "depuracao"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "48% (ModA / Diagnóstico 1.º Ciclo)",
+        "descricao": "Dificuldade em continuar sequências com dois atributos ou distinguir virar à esquerda/direita num itinerário curto em grelha.",
+        "fonte": "AE Matemática / IAVE"
+      },
+      "distratores_iave": [
+        "Trocar esquerda e direita relativamente à orientação do robô/personagem na grelha.",
+        "Quebrar o módulo de repetição pictórico ao ignorar o segundo atributo da sequência."
+      ],
+      "estrutura_cra": {
+        "concreto": "Percurso em grelha 4×4 no chão da sala com cartões físicos de setas (avançar 1 casa, virar à esquerda/direita), testando passo a passo.",
+        "representacao": "Desenho de itinerários simples em papel quadriculado ligando a partida ao tesouro e continuação de sequências pictóricas.",
+        "abstrato": "Montagem de blocos visuais simples no Scratch Jr ou sequência codificada de setas com verificação de 1 erro intencional."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Grelha 3×3 com apenas 3 a 4 cartões de setas manipuláveis e validação imediata passo a passo.",
+        "nivel_2_padrao": "Completar o motivo de repetição pictórico e corrigir 1 seta errada num itinerário curto de 4 passos.",
+        "nivel_3_desafio": "Planear dois itinerários diferentes numa grelha 4×4 evitando obstáculos e explicar o caminho mais curto."
+      },
+      "pre_requisitos": [],
+      "palavras_gatilho": [
+        "pensamento computacional",
+        "itinerarios",
+        "scratch jr",
+        "padroes",
+        "depuracao",
+        "algoritmia"
+      ]
+    },
+    {
+      "id": "mat-2a-pc-decomposicao-algoritmia",
+      "ano": [
+        2
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "subdominio": "Pensamento Computacional — Decomposição e Instruções",
+      "competencia_especifica": "Decompor tarefas em etapas ordenadas, reconhecer padrões numéricos e construir e depurar sequências de instruções direcionais.",
+      "conteudo_dge": "Separar informação relevante da acessória (abstração), decompor uma tarefa ou problema em etapas ordenadas (decomposição), explorar padrões numéricos e geométricos (reconhecimento de padrões), estruturar sequências de instruções direcionais incluindo quartos de volta (90°) (algoritmia) e testar/corrigir desvios num percurso (depuração).",
+      "fonte_dge": "AE Matemática 2.º Ano - Capacidades Matemáticas Transversais (Pensamento Computacional)",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo",
+        "Saber científico, técnico e tecnológico"
+      ],
+      "tags_pesquisa": [
+        "pensamento computacional",
+        "abstração",
+        "decomposição",
+        "padrões numéricos",
+        "algoritmia",
+        "depuração",
+        "instruções direcionais",
+        "grelha",
+        "decomposicao",
+        "depuracao",
+        "padroes numericos"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "50% (ModA / IAVE)",
+        "descricao": "Dificuldade em identificar o passo exato onde um algoritmo direcional falha quando envolve rotação antes de avançar.",
+        "fonte": "AE Matemática / IAVE"
+      },
+      "distratores_iave": [
+        "Executar instruções fora da ordem sequencial sem simular cada passo.",
+        "Contar a casa de partida como primeiro movimento ao avançar."
+      ],
+      "estrutura_cra": {
+        "concreto": "Decompor uma receita ou rotina escolar em cartões ordenados e percorrer uma grelha 5×5 com cartões de setas e quartos de volta (90°).",
+        "representacao": "Registo escrito do algoritmo em tabela passo-a-passo e descoberta da regra em sequências numéricas crescentes/decrescentes.",
+        "abstrato": "Tradução do algoritmo em blocos direcionais no Scratch Jr / papel quadriculado com deteção de 2 erros de sequência."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Decomposição em 3 cartões ilustrados ordenáveis e algoritmo de 4 passos já iniciado para completar.",
+        "nivel_2_padrao": "Identificar o padrão numérico (+2/+5/+10) e depurar 1 a 2 passos errados num trajeto em grelha 5×5.",
+        "nivel_3_desafio": "Decompor um problema de 2 etapas num algoritmo escrito e justificar por que duas sequências diferentes chegam ao mesmo destino."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-1a-pc-abstracao-padroes",
+          "competencia": "Sequências de repetição concretas e itinerários simples em grelha",
+          "sinal_falha": "Não consegue seguir uma sequência de 4 setas sem perder a contagem",
+          "atividade_recuperacao": "Marcar cada cartão executado com um marcador físico ao longo do percurso."
+        }
+      ],
+      "palavras_gatilho": [
+        "pensamento computacional",
+        "decomposicao",
+        "algoritmia",
+        "depuracao",
+        "padroes numericos"
+      ]
+    },
+    {
+      "id": "mat-3a-pc-ciclos-depuracao",
+      "ano": [
+        3
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "subdominio": "Pensamento Computacional — Algoritmia e Ciclos",
+      "competencia_especifica": "Construir algoritmos passo a passo em programação visual (Scratch), introduzir ciclos de repetição simples e depurar instruções.",
+      "conteudo_dge": "Modelar situações selecionando elementos essenciais (abstração), decompor problemas multi-etapas em subproblemas (decomposição), reconhecer sequências repetitivas comprimíveis (reconhecimento de padrões), construir algoritmos passo a passo em programação visual (Scratch) com ciclos de repetição simples (algoritmia) e testar/corrigir erros em blocos ou instruções (depuração).",
+      "fonte_dge": "AE Matemática 3.º Ano - Capacidades Matemáticas Transversais (Pensamento Computacional)",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo",
+        "Saber científico, técnico e tecnológico"
+      ],
+      "tags_pesquisa": [
+        "pensamento computacional",
+        "abstração",
+        "decomposição",
+        "padrões",
+        "algoritmia",
+        "depuração",
+        "ciclos de repetição",
+        "scratch",
+        "ciclos de repeticao",
+        "depuracao"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "52% (ModA / ICILS)",
+        "descricao": "Dificuldade em substituir instruções repetidas por um ciclo simples e em prever o estado final após o ciclo.",
+        "fonte": "AE Matemática / IAVE"
+      },
+      "distratores_iave": [
+        "Colocar fora do ciclo a instrução de rotação (90°) ao desenhar um quadrado.",
+        "Contar mal o número de repetições do ciclo por incluir o estado inicial."
+      ],
+      "estrutura_cra": {
+        "concreto": "Agrupar cartões repetidos idênticos com um clipe marcado «repetir N vezes» para guiar o colega na grelha.",
+        "representacao": "Esboçar o percurso em papel quadriculado associando blocos de repetição simples às faces ou lados iguais.",
+        "abstrato": "Construir e depurar sequências em blocos tipo Scratch com ciclo simples para traçar quadrados/retângulos ou resolver séries numéricas."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Algoritmo pré-montado com blocos visuais onde o aluno completa apenas o número de repetições do ciclo.",
+        "nivel_2_padrao": "Converter uma sequência longa de 8 instruções num ciclo simples e corrigir um erro de ordem no bloco.",
+        "nivel_3_desafio": "Decompor o desenho de dois polígonos separados num algoritmo Scratch usando ciclos e prever a posição final."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-2a-pc-decomposicao-algoritmia",
+          "competencia": "Decomposição em etapas e sequências de instruções direcionais",
+          "sinal_falha": "Não identifica blocos idênticos repetidos consecutivamente",
+          "atividade_recuperacao": "Sublinhar com a mesma cor grupos de instruções repetidas numa lista escrita."
+        }
+      ],
+      "palavras_gatilho": [
+        "pensamento computacional",
+        "scratch",
+        "ciclos de repeticao",
+        "depuracao",
+        "algoritmia"
+      ]
+    },
+    {
+      "id": "mat-4a-pc-algoritmos-scratch",
+      "ano": [
+        4
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "subdominio": "Pensamento Computacional — Otimização e Depuração",
+      "competencia_especifica": "Otimizar algoritmos com ciclos (repita N vezes), generalizar regularidades e depurar sistematicamente soluções em problemas complexos.",
+      "conteudo_dge": "Modelar problemas complexos abstraindo variáveis essenciais (abstração), decompor em módulos/sub-rotinas reutilizáveis (decomposição), generalizar regularidades numéricas e geométricas (reconhecimento de padrões), otimizar algoritmos com ciclos «repita N vezes» e rotações de referência (90°/180°) no Scratch (algoritmia) e executar depuração sistemática por casos de teste (depuração).",
+      "fonte_dge": "AE Matemática 4.º Ano - Capacidades Matemáticas Transversais (Pensamento Computacional)",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo",
+        "Saber científico, técnico e tecnológico"
+      ],
+      "tags_pesquisa": [
+        "pensamento computacional",
+        "abstração",
+        "decomposição",
+        "generalização de regularidades",
+        "algoritmia",
+        "otimização",
+        "repita N vezes",
+        "depuração sistemática",
+        "scratch",
+        "depuracao algoritmos",
+        "pensamento computacional unplugged",
+        "otimizacao",
+        "generalizacao",
+        "depuracao"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "54% (ModA / ICILS)",
+        "descricao": "Dificuldade em otimizar algoritmos longos recorrendo a ciclos e em depurar erros lógicos combinados em problemas multi-etapas.",
+        "fonte": "AE Matemática / IAVE"
+      },
+      "distratores_iave": [
+        "Manter blocos duplicados sem reconhecer o padrão de repetição generalizável.",
+        "Alterar um parâmetro dentro do ciclo sem verificar o impacto em todas as iterações."
+      ],
+      "estrutura_cra": {
+        "concreto": "Simulação em equipa onde um grupo escreve o algoritmo mais curto possível com cartões «repita N vezes» e outro testa casos-limite para o depurar.",
+        "representacao": "Tabela de rastreio (passo, posição, direção, valor acumulado) em grelha quadriculada e fluxograma modular.",
+        "abstrato": "Otimização em blocos Scratch («repita N vezes») para generalizar padrões de perímetro/área em malha quadriculada e depurar falhas sistematicamente."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Tabela de rastreio guiada para seguir 3 iterações de um bloco «repita 3 vezes» com apoio visual na grelha.",
+        "nivel_2_padrao": "Reduzir um algoritmo de 12 instruções para um ciclo «repita N vezes» e detetar 2 bugs na tabela de rastreio.",
+        "nivel_3_desafio": "Generalizar uma regra para qualquer figura em L/escada com ciclos aninhados ou sequência parametrizada e justificar a otimização."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-3a-pc-ciclos-depuracao",
+          "competencia": "Algoritmos passo a passo em Scratch com ciclos simples e correção de instruções",
+          "sinal_falha": "Não antecipa o resultado acumulado após várias iterações de um ciclo",
+          "atividade_recuperacao": "Preencher linha a linha uma tabela de estado (iteração 1, 2, 3) antes de executar o algoritmo."
+        }
+      ],
+      "palavras_gatilho": [
+        "pensamento computacional",
+        "otimizacao",
+        "repita N vezes",
+        "generalizacao",
+        "depuracao",
+        "scratch"
+      ]
+    },
+    {
+      "id": "mat-2a-num-fracoes-unitarias",
+      "ano": [
+        2,
+        3
+      ],
+      "dominio": "Números",
+      "subdominio": "Frações Unitárias e Partilha Equitativa",
+      "competencia_especifica": "Compreender a fração como relação parte-todo em partilha equitativa e comparar frações unitárias.",
+      "conteudo_dge": "Reconhecer a fração em partilha equitativa de uma unidade contínua (1/2, 1/3, 1/4, 1/5, 1/10), explicar numerador e denominador e comparar frações unitárias.",
+      "fonte_dge": "AE Matemática 2.º e 3.º Anos - Números (Frações)",
+      "paseo": [
+        "Linguagens e textos",
+        "Raciocínio e resolução de problemas"
+      ],
+      "tags_pesquisa": [
+        "frações",
+        "fração unitária",
+        "metade",
+        "quarta parte",
+        "partilha equitativa",
+        "numerador",
+        "denominador",
+        "fracoes unitarias"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "55% (IAVE / TIMSS)",
+        "descricao": "Alunos pensam que 1/4 é maior que 1/2 porque 4 > 2 (aplicação errada da ordem dos naturais aos denominadores) e não verificam se as partes são iguais.",
+        "fonte": "TIMSS / IAVE 1.º Ciclo"
+      },
+      "distratores_iave": [
+        "Achar que 1/8 > 1/4 porque 8 > 4.",
+        "Considerar 1/2 quando uma figura está dividida em 2 partes desiguais."
+      ],
+      "estrutura_cra": {
+        "concreto": "Dobragens de tiras de papel e círculos de frações para sobrepor 1/2, 1/3 e 1/4 da mesma unidade.",
+        "representacao": "Barras de frações alinhadas verticalmente para visualizar a equivalência (1/2 = 2/4) e a ordem.",
+        "abstrato": "Comparação simbólica com <, >, = e resolução de problemas de partilha equitativa."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Comparar apenas 1/2 e 1/4 com tiras de papel pré-cortadas e partilha de figuras em partes iguais vs. desiguais.",
+        "nivel_2_padrao": "Ordenar frações unitárias (1/2, 1/3, 1/4, 1/5) e justificar usando barras de frações.",
+        "nivel_3_desafio": "Resolver problemas inversos (ex.: se 5 livros são 1/4 da coleção, quantos livros tem a coleção?)."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-1a-num-somas",
+          "competencia": "Sentido de número, metade e dobro até 20",
+          "sinal_falha": "Não reconhece que duas metades iguais formam o todo",
+          "atividade_recuperacao": "Dividir folhas A4 e tiras de cartolina ao meio por dobragem exata."
+        }
+      ],
+      "palavras_gatilho": [
+        "fracoes unitarias",
+        "partilha equitativa",
+        "metade",
+        "quarta parte",
+        "denominador"
+      ]
+    },
+    {
+      "id": "mat-4a-alg-sequencias-letras",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Álgebra",
+      "subdominio": "Sequências de Crescimento e Expressões com Letras",
+      "competencia_especifica": "Generalizar regularidades em sequências de crescimento e usar letras para representar quantidades variáveis.",
+      "conteudo_dge": "Identificar e descrever regularidades em sequências pictóricas e numéricas de crescimento; prever termos distantes; usar tabelas e expressões com letras (ex.: 4 × C + 2); propriedades das operações.",
+      "fonte_dge": "AE Matemática 3.º e 4.º Anos - Álgebra",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "álgebra",
+        "sequências",
+        "crescimento",
+        "padrões",
+        "expressões com letras",
+        "generalização",
+        "tabelas",
+        "sequencias de crescimento",
+        "algebra",
+        "expressoes com letras",
+        "regularidades",
+        "termo distante"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "61% (TIMSS / ModA)",
+        "descricao": "Alunos continuam apenas termo a termo (+4, +4) mas falham ao prever o 10.º ou 20.º termo e ao traduzir a regra numa expressão com letra.",
+        "fonte": "TIMSS / AE Matemática 4.º Ano"
+      },
+      "distratores_iave": [
+        "Multiplicar diretamente o termo anterior em vez de relacionar o n.º de ordem com a regra.",
+        "Confundir a letra variável com uma abreviatura de objeto (ex.: C = cadeiras em vez de número de mesas)."
+      ],
+      "estrutura_cra": {
+        "concreto": "Construir figuras de mesas e cadeiras ou sequências de pontos com cubos de encaixe para os termos 1, 2, 3 e 4.",
+        "representacao": "Tabela de duas colunas (Ordem do termo | N.º de elementos) destacando o que fica fixo e o que varia.",
+        "abstrato": "Escrever a regra em linguagem natural e com letra (ex.: 4 × M + 2) e calcular o 20.º termo."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Completar termos 4 e 5 com cubos e tabela pré-estruturada.",
+        "nivel_2_padrao": "Descobrir a regra e prever o 10.º e o 20.º termo sem desenhar todos os passos.",
+        "nivel_3_desafio": "Escrever a expressão algébrica com letra e criar uma sequência própria para o par descobrir."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-2a-oper-tabuadas",
+          "competencia": "Sequências de múltiplos e multiplicação como adição repetida",
+          "sinal_falha": "Não identifica o salto constante ou múltiplos na sequência",
+          "atividade_recuperacao": "Pintar múltiplos num quadro dos 100 e associar à tabela da multiplicação."
+        }
+      ],
+      "palavras_gatilho": [
+        "sequencias de crescimento",
+        "algebra",
+        "expressoes com letras",
+        "regularidades",
+        "termo distante"
+      ]
+    },
+    {
+      "id": "mat-3a4a-dados-probabilidades",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Dados e Probabilidades",
+      "subdominio": "Probabilidades, Caule-e-Folhas Duplos e Gráficos Duplos",
+      "competencia_especifica": "Avaliar a probabilidade de acontecimentos aleatórios e comparar distribuições em diagramas de caule-e-folhas e gráficos duplos.",
+      "conteudo_dge": "Realizar experiências aleatórias (dados, moedas, roletas) e classificar acontecimentos em impossível, improvável, igualmente provável, provável e certo; construir e interpretar diagramas de caule-e-folhas (simples e duplos) e gráficos de barras duplos justapostos; identificar moda, mínimo, máximo e amplitude.",
+      "fonte_dge": "AE Matemática 3.º e 4.º Anos - Dados e Probabilidades",
+      "paseo": [
+        "Informação e comunicação",
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "probabilidades",
+        "certo",
+        "impossível",
+        "improvável",
+        "igualmente provável",
+        "caule e folhas",
+        "gráfico duplo",
+        "dados",
+        "grafico duplo",
+        "incerteza",
+        "improvavel",
+        "experiências aleatórias",
+        "mais provável",
+        "menos provável",
+        "amplitude",
+        "experiencias aleatorias",
+        "certo impossivel",
+        "mais provavel",
+        "menos provavel"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "TIMSS 2023 Dados: 528 pts (+10, domínio mais forte)",
+        "descricao": "Confusão ocasional entre \"impossível\" e \"improvável\" e leitura isolada da folha no diagrama de caule-e-folhas (ler a folha isolada sem o caule).",
+        "fonte": "IAVE TIMSS 2023 / AE Matemática 2021"
+      },
+      "distratores_iave": [
+        "Ler o número 3 | 5 como \"5\" em vez de \"35\".",
+        "Considerar um acontecimento raro (1 bola em 10) como \"impossível\"."
+      ],
+      "estrutura_cra": {
+        "concreto": "Sacos opacos com bolas coloridas e dados para registar saídas reais e classificar a escala de probabilidade.",
+        "representacao": "Reta da probabilidade (0 Impossível -> 1 Certo) e diagrama de caule-e-folhas construído com post-its.",
+        "abstrato": "Comparação crítica de duas distribuições em gráficos de barras duplos justapostos e caule-e-folhas duplo."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Classificar situações em apenas 3 categorias (Impossível, Possível, Certo) com imagens de dados e roletas.",
+        "nivel_2_padrao": "Usar a escala completa de 5 níveis e ler valores mínimo, máximo e moda num caule-e-folhas.",
+        "nivel_3_desafio": "Comparar dois conjuntos de dados num caule-e-folhas duplo e justificar decisões probabilísticas."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-3a-otd-tabelas-graficos",
+          "competencia": "Leitura e construção de tabelas de frequências absolutas e gráficos de barras simples",
+          "sinal_falha": "Não associa a altura da barra ou contagem à frequência absoluta",
+          "atividade_recuperacao": "Construir tabela de contagem com agrupamentos de 5 e passar para gráfico de barras."
+        }
+      ],
+      "palavras_gatilho": [
+        "probabilidades",
+        "caule e folhas",
+        "grafico duplo",
+        "incerteza",
+        "improvavel",
+        "experiencias aleatorias",
+        "certo impossivel",
+        "mais provavel",
+        "menos provavel",
+        "amplitude"
+      ]
+    },
+    {
+      "id": "mat-4a-geo-circulo-circunferencia",
+      "ano": [
+        4
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Círculo e Circunferência (Raio e Diâmetro)",
+      "competencia_especifica": "Distinguir círculo de circunferência, identificar centro, raio e diâmetro e relacionar r e d (sem usar π).",
+      "conteudo_dge": "Reconhecer a circunferência como linha de fronteira e o círculo como superfície interior; identificar centro, raio e diâmetro (d = 2 × r) com compasso e dobragens. NOTA CURRICULAR 1.º CICLO: NÃO introduzir π (3,14) nem cálculo do perímetro do círculo.",
+      "fonte_dge": "AE Matemática 4.º Ano - Geometria e Medida (Geometria)",
+      "paseo": [
+        "Linguagens e textos",
+        "Raciocínio e resolução de problemas"
+      ],
+      "tags_pesquisa": [
+        "círculo",
+        "circunferência",
+        "raio",
+        "diâmetro",
+        "centro",
+        "compasso",
+        "geometria 4 ano",
+        "circulo",
+        "circunferencia",
+        "diametro"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "57% (IAVE / PA)",
+        "descricao": "Alunos usam círculo e circunferência como sinónimos e confundem raio (do centro à fronteira) com diâmetro (de um lado ao outro passando pelo centro).",
+        "fonte": "Relatórios IAVE 1.º Ciclo"
+      },
+      "distratores_iave": [
+        "Medir uma corda que não passa pelo centro como se fosse diâmetro.",
+        "Confundir raio com metade da área em vez de metade do diâmetro."
+      ],
+      "estrutura_cra": {
+        "concreto": "Recortar círculos de papel, dobrar ao meio duas vezes para marcar o centro, contornar a circunferência com fio e pintar o círculo.",
+        "representacao": "Traçar circunferências com compasso e marcar raio (vermelho) e diâmetro (azul) em esquemas.",
+        "abstrato": "Resolver problemas relacionando raio e diâmetro (d = 2 × r; r = d ÷ 2) sem recurso a π."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Dobragens guiadas em círculos pré-cortados e identificação tátil de fronteira (circunferência) vs. interior (círculo).",
+        "nivel_2_padrao": "Traçar circunferências de raio dado com régua e compasso e calcular diâmetros correspondentes.",
+        "nivel_3_desafio": "Desafios de construção geométrica (ex.: círculos tangentes ou concêntricos) com cálculo de distâncias entre centros."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-2a-geom-formas",
+          "competencia": "Reconhecimento de polígonos, círculos e linhas curvas/retas",
+          "sinal_falha": "Não distingue linha de fronteira de região interior",
+          "atividade_recuperacao": "Contornar sólidos cilíndricos no papel e distinguir o traço do lápis da área pintada."
+        }
+      ],
+      "palavras_gatilho": [
+        "circulo",
+        "circunferencia",
+        "raio",
+        "diametro",
+        "compasso"
+      ]
+    },
+    {
+      "id": "mat-4a-geo-quadrilateros-rotacao",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Quadriláteros e Simetrias de Reflexão e Rotação",
+      "competencia_especifica": "Classificar hierarquicamente quadriláteros e identificar/construir simetrias de reflexão e de rotação (90° e 180°).",
+      "conteudo_dge": "Classificação inclusiva de quadriláteros (quadrado como caso particular de retângulo e de losango; paralelogramo; trapézio); simetria de reflexão (eixos) e simetria de rotação (quartos de volta 90° e meias voltas 180°).",
+      "fonte_dge": "AE Matemática 3.º e 4.º Anos - Geometria e Medida",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Sensibilidade estética e artística"
+      ],
+      "tags_pesquisa": [
+        "quadriláteros",
+        "quadrado",
+        "retângulo",
+        "losango",
+        "paralelogramo",
+        "trapézio",
+        "rotação",
+        "reflexão",
+        "simetria",
+        "quadrilateros",
+        "rotacao",
+        "simetria de rotacao",
+        "trapezio"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "59% (TIMSS / IAVE)",
+        "descricao": "Alunos rejeitam que um quadrado seja um retângulo ou um losango (visão exclusiva por protótipo visual) e rodam figuras no sentido contrário ao pedido.",
+        "fonte": "TIMSS / IAVE 4.º Ano"
+      },
+      "distratores_iave": [
+        "Dizer que um quadrado rodado 45° é um \"losango\" e deixa de ser quadrado.",
+        "Desenhar uma translação em vez de uma reflexão ou rotação."
+      ],
+      "estrutura_cra": {
+        "concreto": "Construir quadriláteros articulados com palhinhas/geoplano e usar espelhos (Mira) e papel vegetal rodado com pionés no centro.",
+        "representacao": "Diagrama de Venn inclusivo dos quadriláteros e malha quadriculada com eixo de reflexão e centro de rotação.",
+        "abstrato": "Justificar classificações por propriedades (lados paralelos, comprimentos e ângulos retos) e descrever rotações de 90°/180°."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Geoplano e espelho para completar reflexões simples com eixo vertical.",
+        "nivel_2_padrao": "Classificar quadriláteros numa tabela de propriedades e rodar figuras 90° no sentido horário.",
+        "nivel_3_desafio": "Identificar eixos e ordens de simetria rotacional em painéis de azulejos portugueses."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-3a-geom-simetria",
+          "competencia": "Reconhecimento de eixos de simetria de reflexão simples",
+          "sinal_falha": "Não mantém a equidistância ao eixo na imagem refletida",
+          "atividade_recuperacao": "Dobrar papel e picotar ou pintar metade para observar a simetria por dobragem."
+        },
+        {
+          "id": "mat-4a-geom-angulos",
+          "competencia": "Identificação de ângulos retos, agudos e obtusos",
+          "sinal_falha": "Não reconhece ângulos retos quando a figura está inclinada",
+          "atividade_recuperacao": "Usar o detetor de ângulos retos em cartolina em todas as orientações."
+        }
+      ],
+      "palavras_gatilho": [
+        "quadrilateros",
+        "losango",
+        "paralelogramo",
+        "rotacao",
+        "simetria de rotacao",
+        "trapezio"
+      ]
+    },
+    {
+      "id": "mat-4a-med-capacidade-orcamentos",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Capacidade (l, cl, ml) e Dinheiro / Orçamentos Simples",
+      "competencia_especifica": "Medir, estimar e converter unidades de capacidade e resolver problemas de educação financeira e orçamentos simples.",
+      "conteudo_dge": "Unidades de capacidade (litro, centilitro, mililitro) e relações decimais/fracionárias (1/2 l = 500 ml); leitura e elaboração de orçamentos simples com receitas, despesas e saldo.",
+      "fonte_dge": "AE Matemática 2.º, 3.º e 4.º Anos - Medida (Capacidade e Dinheiro)",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "tags_pesquisa": [
+        "capacidade",
+        "litro",
+        "mililitro",
+        "centilitro",
+        "dinheiro",
+        "orçamento",
+        "receitas",
+        "despesas",
+        "saldo",
+        "orcamento",
+        "receitas e despesas"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "49% (IAVE / PA)",
+        "descricao": "Erro na conversão entre l, cl e ml (fator 100 vs. 1000) e confusão entre receita, despesa e saldo positivo/negativo.",
+        "fonte": "Provas de Aferição / AE Matemática"
+      },
+      "distratores_iave": [
+        "Considerar que 1 litro = 100 ml.",
+        "Somar despesas às receitas em vez de subtrair para obter o saldo."
+      ],
+      "estrutura_cra": {
+        "concreto": "Transvasar água entre garrafas de 1 l, copos de 250 ml e provetas graduadas; manipular moedas/notas em loja simulada.",
+        "representacao": "Tabela de equivalências de capacidade (l / cl / ml) e tabela de orçamento a duas colunas (Entradas | Saídas).",
+        "abstrato": "Problemas multi-etapas com conversão de capacidade e cálculo de saldo e poupança."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Comparação visual de recipientes (1 l vs. 500 ml vs. 250 ml) e compras simples com valores inteiros.",
+        "nivel_2_padrao": "Converter l/cl/ml em problemas e preencher orçamento simples calculando o saldo final.",
+        "nivel_3_desafio": "Comparar preços por litro em embalagens diferentes e planear orçamento de festa de turma."
+      },
+      "pre_requisitos": [
+        {
+          "id": "mat-3a-geo-medida",
+          "competencia": "Medição e conversão de grandezas convencionais (comprimento e massa)",
+          "sinal_falha": "Não compreende a relação decimal entre unidade principal e submúltiplos",
+          "atividade_recuperacao": "Usar fita métrica e balança digital para consolidar base 10 nas unidades."
+        }
+      ],
+      "palavras_gatilho": [
+        "capacidade",
+        "litro",
+        "mililitro",
+        "orcamento",
+        "saldo",
+        "receitas e despesas"
+      ]
+    },
+    {
+      "id": "mat-3a4a-med-receitas-geometria-algarve",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Matemática dos Sabores (Receitas Algarvias) e Geometria das Platibandas e Chaminés (1713)",
+      "competencia_especifica": "Resolver problemas de proporcionalidade simples e conversão de massa (g/kg) com receitas regionais e identificar simetrias, frisos e raio/diâmetro no património algarvio.",
+      "conteudo_dge": "Resolução de problemas de proporcionalidade (dobro, metade, triplo) e conversão de medidas de massa (g e kg) com receitas da Dieta Mediterrânica (Morgadinhos de Amêndoa: 250 g de amêndoa e 100 g de açúcar; Dom Rodrigos; alfarroba em arrobas de 15 kg); simetria, frisos e sólidos geométricos nas platibandas e chaminés algarvias (século XVIII, 1713 em Porches) e diâmetro/raio no Monumento n.º 7 de Alcalar (27 m de diâmetro).",
+      "fonte_dge": "AE Matemática 3.º e 4.º Anos · DAC Sabores & Geometria do Algarve",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "morgadinhos",
+        "dom rodrigos",
+        "arroba",
+        "15 kg",
+        "platibandas",
+        "chamines algarvias",
+        "alcalar",
+        "27 m",
+        "simetria",
+        "dobro e metade",
+        "sabores algarvios",
+        "arrobas",
+        "alcalar 27"
+      ],
+      "estrutura_cra": {
+        "concreto": "Pesagem de frutos secos (ou fichas de massas equivalentes) e dobragem em papel de frisos simétricos de platibandas algarvias.",
+        "representacao": "Tabela de proporcionalidade (½ receita | 1 receita | 2 receitas) e desenho cotado com eixo de simetria vertical e raio = diâmetro ÷ 2.",
+        "abstrato": "Problemas multi-etapas em gramas, quilogramas, arrobas (15 kg) e cálculo de anos decorridos desde marcos históricos regionais."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Calcular o dobro dos ingredientes de Morgadinhos (250 g e 100 g) com esquema visual passo a passo e identificar 1 eixo de simetria.",
+        "nivel_2_padrao": "Converter gramas em quilogramas, calcular 3 arrobas de alfarroba e determinar o raio da mamoa de Alcalar (27 m ÷ 2 = 13,5 m).",
+        "nivel_3_desafio": "Criar um friso simétrico completo de platibanda algarvia e planear ingredientes para 4 turmas mantendo a proporção."
+      },
+      "palavras_gatilho": [
+        "sabores algarvios",
+        "morgadinhos",
+        "platibandas",
+        "chamines algarvias",
+        "arrobas",
+        "alcalar 27"
+      ],
+      "ambito": "regional_algarve"
+    },
+    {
+      "id": "mat-1a4a-prob-pcqs-grr",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "subdominio": "Ensino Recíproco Matemático (PCQS), Visão Relacional do Igual (=) e Arquitetura Híbrida GRR",
+      "competencia_especifica": "Resolver problemas de uma ou múltiplas etapas aplicando o protocolo metacognitivo PCQS (Prever/Estimar, Clarificar, Questionar, Resolver) e a visão relacional do sinal de igual em progressão GRR.",
+      "conteudo_dge": "Resolução e formulação de problemas envolvendo números naturais e racionais não negativos (frações e decimais), visão relacional do sinal de igual como equivalência/balança e propriedades geométricas através da sequência híbrida GRR: Instrução Explícita ('Eu Faço', d = 0,60) → Descoberta Guiada / Brincar Guiado ('Nós Fazemos', Alfieri d = 0,50, Skene g = 0,63–0,93) → Aplicação Autónoma com Fading ('Tu Fazes', Expertise Reversal Effect).",
+      "fonte_dge": "AE Matemática 1.º ao 4.º Ano · Relatório ModA 2025 · Evidência Científica NotebookLM",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo",
+        "Saber científico, técnico e tecnológico"
+      ],
+      "alertas_iave": "Risco Crítico (ModA 2025 / IAVE): visão procedimental rígida do sinal '=' no 1.º Ciclo; dificuldade em Resolver problemas multi-etapa no 4.º ano (ModA 2025: 50,2 pts; 44,5% no nível Básico) devido à barreira semântica.",
+      "articulacao_cidadania": {
+        "dimensao_2025": "Literacia Financeira e Empreendedorismo & Desenvolvimento Sustentável (Despacho n.º 10637-A/2025)",
+        "projeto": "Balança de trocas comerciais (necessidades vs. desejos) e auditoria quantitativa de recursos escolares."
+      },
+      "tags_pesquisa": [
+        "pcqs",
+        "ensino reciproco matematica",
+        "grr",
+        "eu faco nos fazemos tu fazes",
+        "expertise reversal",
+        "fading",
+        "visao relacional igual",
+        "balanca equivalencia",
+        "brincar guiado",
+        "estrutura hibrida 3-passos",
+        "grr matematica",
+        "fading nivel 3",
+        "barreira semantica"
+      ],
+      "estrutura_cra": {
+        "concreto": "Balança de dois pratos, barras Cuisenaire/MAB e Brincar Guiado com geoplano/formas geométricas (Skene et al., g = 0,63–0,93).",
+        "representacao": "Modelo de Barras de Singapura aliado aos 4 cartões PCQS (🔮 Prever/Estimar → 🔍 Clarificar Termos → ❓ Questionar Incógnita → 📝 Resolver).",
+        "abstrato": "Equações não canónicas (a + b = c + _) e formulação autónoma de problemas inversos sem andaimes procedimentais no Nível 3 (Fading)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Decomposição guiada com Modelo de Barras pré-dividido, exemplo resolvido ('Eu Faço') e cartões PCQS com frases-guia.",
+        "nivel_2_padrao": "Guião metacognitivo PCQS em 4 passos ('Nós Fazemos'): 1. Estimativa; 2. Termos clarificados; 3. Pergunta escondida; 4. Operações encadeadas.",
+        "nivel_3_desafio": "Fading completo de andaimes (Expertise Reversal Effect — 'Tu Fazes'): resolver sem apoios procedimentais e criar um problema de 2 etapas cuja resposta final seja um valor-alvo dado."
+      },
+      "palavras_gatilho": [
+        "pcqs",
+        "estrutura hibrida 3-passos",
+        "grr matematica",
+        "fading nivel 3",
+        "barreira semantica"
+      ]
+    },
+    {
+      "id": "mat-1a4a-prob-heuristicas-singapura-3quadros",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Capacidades Matemáticas",
+      "subdominio": "Heurísticas Visuais de Singapura (3 Quadros CPA): Frações Equivalentes, Comparação, Unidades Repetidas e Simetria em Quadrícula",
+      "competencia_especifica": "Representar e resolver situações problemáticas com 3 quadros pictóricos C.P.A. antes de passar às contas (frações equivalentes em tiras alinhadas, comparação por barras «mais que / menos que», unidades repetidas/método unitário e simetria axial em quadrícula), estritamente dentro das AE do 1.º Ciclo.",
+      "conteudo_dge": "Construção de equivalências entre frações simples através de tiras alinhadas; comparação de quantidades «mais que / menos que» com modelo de barras; introdução às unidades repetidas (dobro, triplo, quádruplo e método unitário sem equações formais y = kx); e completamento de figuras por simetria axial em papel quadriculado com eixo de simetria vertical (impressão A4 P&B sem uso de transferidor nem π).",
+      "fonte_dge": "AE Matemática 1.º ao 4.º Ano (DGE) · Heurísticas Singapura / KooBits em Micro-Skills CPA",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo",
+        "Saber científico, técnico e tecnológico"
+      ],
+      "tags_pesquisa": [
+        "heuristicas",
+        "koobits",
+        "singapura 3 quadros",
+        "tiras de fracoes",
+        "fracoes equivalentes",
+        "unidades repetidas",
+        "metodo unitario",
+        "comparacao mais que menos que",
+        "simetria em quadricula",
+        "heuristicas singapura",
+        "tiras de fracoes equivalentes"
+      ],
+      "estrutura_cra": {
+        "concreto": "Manipular tiras de papel dobradas (metades/quartos/terços/sextos), cubos encaixáveis para igualar/comparar barras e espelho pequeno na folha quadriculada.",
+        "representacao": "Sequência visual de 3 quadros pictóricos CPA em A4 P&B: 1) Observar/Montar o esquema base; 2) Subdividir, comparar excesso ou reduzir a 1 unidade; 3) Preencher a igualdade e responder.",
+        "abstrato": "Transição curta e direta dos 3 quadros para expressões numéricas de equivalência, soma/subtração comparativa, multiplicação/divisão por 1 unidade e verificação simétrica por contagem de quadrículas."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "3 quadros já pré-desenhados com tiras divididas, barra de excesso ou eixo e metade da figura traçada para completar apenas a última resposta ou ligar vértices.",
+        "nivel_2_padrao": "Aplicar a heurística dos 3 quadros a um novo par de frações alinhadas, problema de comparação «mais que / menos que» até à ordem das AE do ano, unidades repetidas (1u → k·u) ou simetria em quadrícula 8×6.",
+        "nivel_3_desafio": "Fading do esquema guiado: criar o próprio diagrama de 3 quadros para explicar uma equivalência ou relação «triplo + restante» a um colega."
+      },
+      "palavras_gatilho": [
+        "heuristicas singapura",
+        "koobits",
+        "tiras de fracoes equivalentes",
+        "unidades repetidas",
+        "simetria em quadricula",
+        "comparacao mais que menos que"
+      ]
+    },
+    {
+      "id": "mat-1a-num-contagem-ordinais",
+      "ano": [
+        1
+      ],
+      "dominio": "Números",
+      "subdominio": "Contagem até 100, Ordinais e Comparação",
+      "competencia_especifica": "Contar de forma ascendente e descendente até 100 (de 1 em 1, 2 em 2, 5 em 5 e 10 em 10), identificar posições com números ordinais até 20.º e comparar quantidades usando os símbolos >, < e =.",
+      "conteudo_dge": "Contagem progressiva e regressiva até 100 em escadas numéricas; leitura e representação de números ordinais até 20.º em filas ilustradas; comparação e ordenação de números naturais até 100 com cartões de algarismos e símbolos >, <, =.",
+      "fonte_dge": "AE Matemática 1.º Ano (DGE / Março 2026)",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Linguagens e textos"
+      ],
+      "tags_pesquisa": [
+        "1 ano",
+        "contagem",
+        "ordinais",
+        "escada numerica",
+        "comparacao",
+        "maior menor igual",
+        "cartoes algarismos",
+        "fila ordinal",
+        "contagem 1 ano",
+        "comparar maior menor"
+      ],
+      "estrutura_cra": {
+        "concreto": "Organizar fila de alunos ou bonecos com cartões ordinais (1.º ao 10.º) e subir/descer degraus físicos no chão da sala.",
+        "representacao": "Fila ilustrada para rodear/pintar o 3.º, 7.º e 10.º elementos, escada numérica com passos de +2/+5/+10 e círculo central para >, < ou =.",
+        "abstrato": "Completar sequências numéricas até 100, ordenar 3 a 4 números e formar o maior e o menor número com dois cartões de algarismos."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Fila ilustrada até 10 elementos com a meta assinalada (1.º junto à entrada) e escada numérica de +1 ou +2 até 20 com o 1.º degrau preenchido.",
+        "nivel_2_padrao": "Identificar ordinais até 20.º em fila ilustrada, comparar pares de números até 50 com círculo (>, <, =) e completar escada de +5 ou -5.",
+        "nivel_3_desafio": "Descobrir a posição após 2 elementos saírem da fila (raciocínio ordinal inverso) e construir o maior e o menor número possível até 99 com dois algarismos dados."
+      },
+      "palavras_gatilho": [
+        "ordinais",
+        "fila ordinal",
+        "escada numerica",
+        "contagem 1 ano",
+        "comparar maior menor"
+      ]
+    },
+    {
+      "id": "mat-1a-num-amigos10-mental",
+      "ano": [
+        1
+      ],
+      "dominio": "Números",
+      "subdominio": "Amigos do 10, Moldura de 10 e Cálculo Mental",
+      "competencia_especifica": "Reconhecer automaticamente pares que completam a dezena (Amigos do 10), decompor números até 20 e aplicar estratégias simples de cálculo mental em jogos de bingo.",
+      "conteudo_dge": "Factos básicos da adição e subtração até 20 (Amigos do 10, dobros e quase-dobros); preenchimento de molduras de 10 e partilha em bingos de cálculo mental 3x3.",
+      "fonte_dge": "AE Matemática 1.º Ano (DGE / Março 2026) · Guião DGE 2025",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "tags_pesquisa": [
+        "amigos do 10",
+        "moldura 10",
+        "calculo mental",
+        "bingo",
+        "dobros",
+        "1 ano",
+        "moldura de 10",
+        "bingo calculo mental",
+        "dobros 1 ano"
+      ],
+      "estrutura_cra": {
+        "concreto": "Moldura de 10 física com fichas de duas cores (ex.: 6 vermelhas + 4 azuis = 10) e mãos/dedos em pares.",
+        "representacao": "Moldura de 10 pintada a P&B (círculos cheios vs. vazios), cartão de Bingo 3x3 com resultados e pirâmide de decomposição até 20.",
+        "abstrato": "Completar igualdades relacionais (10 = 7 + __; 12 - __ = 5) e explicar uma estratégia de cálculo mental (ex.: completar 10 primeiro)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Moldura de 10 já com o primeiro grupo desenhado para pintar o que falta até 10 e ligar com pinos ao par correspondente.",
+        "nivel_2_padrao": "Resolver somas e subtrações até 20 usando os Amigos do 10 e marcar os resultados certos num cartão de Bingo 3x3.",
+        "nivel_3_desafio": "Descobrir várias decomposições equivalentes do mesmo número até 20 e usar o dobro para calcular quase-dobros (ex.: 6 + 7)."
+      },
+      "palavras_gatilho": [
+        "amigos do 10",
+        "moldura de 10",
+        "bingo calculo mental",
+        "dobros 1 ano"
+      ]
+    },
+    {
+      "id": "mat-1a-med-dinheiro-tempo",
+      "ano": [
+        1
+      ],
+      "dominio": "Geometria e Medida",
+      "subdominio": "Dinheiro (Euros), Comprimento e Tempo",
+      "competencia_especifica": "Identificar moedas e notas simples em euros (€), comparar comprimentos diretamente e ler horas certas e meias-horas, relacionando dias da semana e meses do ano.",
+      "conteudo_dge": "Reconhecimento e contagem de moedas (1 cênt., 2 cênt., 5 cênt., 10 cênt., 20 cênt., 50 cênt., 1 €, 2 €) e notas (5 €, 10 €, 20 €); medição com unidades não padronizadas; leitura de horas certas e meias-horas em relógio analógico (sem graus); sequência dos dias da semana e meses.",
+      "fonte_dge": "AE Matemática 1.º Ano (DGE / Março 2026)",
+      "paseo": [
+        "Saber científico, técnico e tecnológico",
+        "Raciocínio e resolução de problemas"
+      ],
+      "tags_pesquisa": [
+        "euros",
+        "moedas",
+        "horas certas",
+        "relogio 1 ano",
+        "dias da semana",
+        "meses",
+        "medida",
+        "euros 1 ano",
+        "moedas 1 ano",
+        "meia hora"
+      ],
+      "estrutura_cra": {
+        "concreto": "Manipular moedas e notas didáticas em euros numa pequena loja da sala e acertar um relógio de ponteiros móveis nas horas certas.",
+        "representacao": "Desenhos P&B de moedas em euros (€), relógios analógicos de horas certas e meias-horas com ponteiros distintos e ligações por pinos.",
+        "abstrato": "Calcular o total de moedas até 20 € em problemas simples de compras e associar a hora à rotina escolar."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Contar moedas de 1 € e 2 € ilustradas e ligar relógios em horas certas (ex.: 9:00) às respetivas etiquetas.",
+        "nivel_2_padrao": "Combinar notas de 5 € e moedas para pagar um objeto até 20 € e desenhar os ponteiros de horas certas ou meias-horas.",
+        "nivel_3_desafio": "Encontrar duas formas diferentes de perfazer 10 € com moedas e notas e resolver um problema com troco simples."
+      },
+      "palavras_gatilho": [
+        "euros 1 ano",
+        "moedas 1 ano",
+        "horas certas",
+        "meia hora",
+        "dias da semana"
+      ]
+    },
+    {
+      "id": "mat-2a-num-valor-posicional-1000",
+      "ano": [
+        2
+      ],
+      "dominio": "Números",
+      "subdominio": "Valor Posicional até 1 000 e Reagrupamento",
+      "competencia_especifica": "Ler, decompor e reagrupar números até 1 000 por centenas, dezenas e unidades, comparando representações com fichas posicionais, escadas numéricas e símbolos >, <, =.",
+      "conteudo_dge": "Sistema de numeração decimal até 1 000; valor posicional e reagrupamento de 10 unidades em 1 dezena e de 10 dezenas em 1 centena; contagens progressivas e regressivas de 10 em 10 e 100 em 100 em escadas numéricas; comparação até 1 000.",
+      "fonte_dge": "AE Matemática 2.º Ano (DGE / Março 2026)",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Linguagens e textos"
+      ],
+      "tags_pesquisa": [
+        "sistema decimal 2 ano",
+        "centenas",
+        "reagrupamento",
+        "fichas valor posicional",
+        "2 ano",
+        "escada numerica",
+        "valor posicional 2 ano",
+        "centenas dezenas unidades",
+        "fichas posicionais",
+        "ate 1000"
+      ],
+      "estrutura_cra": {
+        "concreto": "Trocar 10 cubinhos por 1 barra e 10 barras por 1 placa com material multibase (MAB) ou fichas de 100, 10 e 1.",
+        "representacao": "Cartões com fichas de valor posicional para reagrupar (ex.: 100×3, 10×14, 1×5) e escada numérica com saltos de +10 ou +100.",
+        "abstrato": "Comparar números em formas mistas (ex.: 4 C e 12 D vs. 520) usando >, < ou = e construir o maior/menor número de 3 algarismos."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Quadro C D U preenchido parcialmente com material MAB ou fichas simples de 100, 10 e 1 sem troca dupla.",
+        "nivel_2_padrao": "Determinar o número formado por fichas posicionais com reagrupamento (ex.: 14 dezenas) e comparar pares com >, < ou =.",
+        "nivel_3_desafio": "Justificar por escrito porque é que 3 C e 15 D corresponde a 450 e formar o maior número par e o menor número ímpar de 3 algarismos."
+      },
+      "palavras_gatilho": [
+        "valor posicional 2 ano",
+        "centenas dezenas unidades",
+        "fichas posicionais",
+        "ate 1000"
+      ]
+    },
+    {
+      "id": "mat-1a-dados-contagem-pontos",
+      "ano": [
+        1
+      ],
+      "dominio": "Dados e Probabilidades",
+      "subdominio": "Tabelas de Contagem, Pictogramas (1:1) e Gráficos de Pontos",
+      "competencia_especifica": "Recolher dados simples na turma, organizar registos em tabelas de contagem (traços de 5 em 5), pictogramas 1:1 e gráficos de pontos, e comparar frequências diretamente.",
+      "conteudo_dge": "Tabelas de contagem (agrupamento de 5 traços), pictogramas com correspondência 1:1 e gráficos de pontos para comparar categorias (mais frequente / menos frequente / total de participantes), reconhecendo título e legenda.",
+      "fonte_dge": "AE Matemática 1.º Ano - Dados e Probabilidades",
+      "paseo": [
+        "Informação e comunicação",
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "tabela de contagem",
+        "tracos de contagem",
+        "pictograma 1:1",
+        "grafico de pontos",
+        "recolha de dados",
+        "titulo e legenda",
+        "grafico de pontos 1 ano",
+        "recolha de dados turma"
+      ],
+      "criterios_para_analise": [
+        {
+          "criterio": "Conta corretamente traços agrupados de 5 em 5 na tabela de contagem?",
+          "peso": 0.4,
+          "tipo_avaliacao": "automatica",
+          "icon": "check-square",
+          "cor": "#2563eb"
+        },
+        {
+          "criterio": "Associa cada ponto ou símbolo a 1 resposta (correspondência 1:1) e identifica o mais/menos frequente?",
+          "peso": 0.35,
+          "tipo_avaliacao": "manual",
+          "icon": "bar-chart-2",
+          "cor": "#059669"
+        },
+        {
+          "criterio": "Identifica o título e a legenda do pictograma ou gráfico de pontos?",
+          "peso": 0.25,
+          "tipo_avaliacao": "manual",
+          "icon": "tag",
+          "cor": "#d97706"
+        }
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "Avaliação Diagnóstica 1.º Ciclo",
+        "descricao": "Contar o feixe de 5 traços como apenas 4 ou esquecer de contar todos os pontos para achar o total da turma.",
+        "fonte": "AE Matemática 2021 / DGE"
+      },
+      "distratores_iave": [
+        "Contar 4 traços verticais e ignorar o 5.º traço diagonal.",
+        "Confundir o valor de uma categoria com a posição na coluna sem contar os pontos um a um."
+      ],
+      "estrutura_cra": {
+        "concreto": "Recolher preferências da turma usando cubos de encaixe ou paus de contagem (agrupados em feixes de 5).",
+        "representacao": "Registar os dados em tabela de contagem, passar para gráfico de pontos ou pictograma 1:1 com título.",
+        "abstrato": "Responder a perguntas diretas (mais votado, menos votado, diferença e total de respostas)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Completar um pictograma 1:1 ou gráfico de pontos com até 3 categorias e apoio de blocos.",
+        "nivel_2_padrao": "Passar uma tabela de contagem com traços de 5 em 5 para gráfico de pontos e indicar o título e a moda.",
+        "nivel_3_desafio": "Calcular a diferença entre a opção mais votada e a menos votada e verificar o total de participantes."
+      },
+      "palavras_gatilho": [
+        "tabela de contagem",
+        "pictograma 1:1",
+        "grafico de pontos 1 ano",
+        "recolha de dados turma"
+      ]
+    },
+    {
+      "id": "mat-2a-dados-barras-venn-carroll",
+      "ano": [
+        2
+      ],
+      "dominio": "Dados e Probabilidades",
+      "subdominio": "Gráficos de Barras Simples, Pictogramas e Diagramas de Venn e Carroll",
+      "competencia_especifica": "Construir e interpretar gráficos de barras simples (verticais e horizontais), pictogramas, gráficos de pontos e diagramas de classificação (Venn e Carroll).",
+      "conteudo_dge": "Gráficos de barras simples a partir de tabelas de frequência, pictogramas e gráficos de pontos, identificando título, eixos/categorias e legenda; classificação segundo 1 ou 2 propriedades em diagramas de Venn e de Carroll.",
+      "fonte_dge": "AE Matemática 2.º Ano - Dados e Probabilidades",
+      "paseo": [
+        "Informação e comunicação",
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "grafico de barras simples",
+        "diagrama de carroll",
+        "diagrama de venn",
+        "pictograma",
+        "grafico de pontos",
+        "titulo eixos legenda",
+        "barras simples 2 ano",
+        "venn e carroll"
+      ],
+      "criterios_para_analise": [
+        {
+          "criterio": "Identifica e inclui o título do gráfico ou tabela?",
+          "peso": 0.3,
+          "tipo_avaliacao": "manual",
+          "icon": "type",
+          "cor": "#2563eb"
+        },
+        {
+          "criterio": "Lê e constrói corretamente os eixos, categorias e escalas numéricas (1, 2, 5, 10)?",
+          "peso": 0.4,
+          "tipo_avaliacao": "manual",
+          "icon": "bar-chart-2",
+          "cor": "#059669"
+        },
+        {
+          "criterio": "Interpreta e inclui a legenda (valor de cada símbolo no pictograma ou cor/padrão nas barras duplas)?",
+          "peso": 0.3,
+          "tipo_avaliacao": "manual",
+          "icon": "tag",
+          "cor": "#d97706"
+        }
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "Avaliação Intermédia 2.º Ano",
+        "descricao": "Trocar os eixos ao construir o gráfico de barras ou colocar o mesmo elemento em duas casas do diagrama de Carroll.",
+        "fonte": "AE Matemática 2021 / IAVE"
+      },
+      "distratores_iave": [
+        "Omitir o título ou os rótulos dos eixos no gráfico de barras.",
+        "Ignorar uma das duas condições (linha × coluna) num diagrama de Carroll 2×2."
+      ],
+      "estrutura_cra": {
+        "concreto": "Classificar blocos lógicos ou cartas numéricas em dois arcos (Venn) ou numa grelha 2×2 no tapete (Carroll).",
+        "representacao": "Construir gráfico de barras simples (vertical e horizontal) a partir de tabela de frequências com título e eixos.",
+        "abstrato": "Extrair moda, diferenças entre categorias e total de participantes comparando gráfico e tabela."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Ler barras já desenhadas numa escala unitária e preencher apenas 1 célula em falta num diagrama de Carroll.",
+        "nivel_2_padrao": "Completar um gráfico de barras simples a partir da tabela, assinalar título/eixos e classificar elementos em Venn/Carroll.",
+        "nivel_3_desafio": "Formular duas perguntas comparativas sobre o gráfico e justificar porque um elemento pertence à interseção."
+      },
+      "palavras_gatilho": [
+        "diagrama de carroll",
+        "barras simples 2 ano",
+        "venn e carroll",
+        "titulo eixos legenda"
+      ]
+    }
+  ],
+  "metadata": {
+    "total_items": 42,
+    "dominios": [
+      "Números",
+      "Geometria e Medida",
+      "Capacidades Matemáticas",
+      "Dados e Probabilidades",
+      "Álgebra"
+    ],
+    "anos": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "triggers_disponiveis": 20,
+    "recursos_totais": 44,
+    "nota": "Arquitetura V4 Unificada. Inclui micro-skills Heurísticas Singapura / KooBits em 3 quadros CPA e foco IAVE 4.º ano (multi-etapas, equivalência, reagrupamento decimal)."
+  },
+  "versao_curricular": "AE DGE 1.º Ciclo (em vigor 2026/27 · atualizável para revisão 2027/28)",
+  "avaliacao_marco_2026": {
+    "referencial": "Avaliação para a Aprendizagem — AE DGE/EduQA (Março 2026)",
+    "questoes_centrais": [
+      "Onde se encontram os alunos no seu percurso de aprendizagem?",
+      "Para onde devem progredir?",
+      "Que estratégias podem apoiar esse progresso?"
+    ],
+    "estrategias_chave": [
+      "Clarificar, compreender e partilhar os objetivos de aprendizagem e os critérios de sucesso (critérios de avaliação/verificação do sucesso).",
+      "Promover o diálogo, bem como realizar atividades e tarefas eficazes que permitam recolher informação sobre a aprendizagem.",
+      "Dar feedback que promova o desenvolvimento da aprendizagem.",
+      "Promover a aprendizagem entre pares.",
+      "Implicar os alunos como agentes da sua aprendizagem."
+    ]
+  },
+  "guioes_dge_2025": [
+    {
+      "titulo": "Capacidades matemáticas transversais no 1.º Ciclo do Ensino Básico – 1.º e 2.º anos",
+      "entidade": "DGE — Direção-Geral da Educação",
+      "ano": 2025,
+      "foco": "Raciocínio matemático, comunicação matemática, representações e resolução de problemas nos 1.º e 2.º anos dentro dos limites AE 2021."
+    },
+    {
+      "titulo": "Capacidades matemáticas transversais no 1.º Ciclo do Ensino Básico – 3.º e 4.º anos",
+      "entidade": "DGE — Direção-Geral da Educação",
+      "ano": 2025,
+      "foco": "Generalização, argumentação, conexões e modelação matemática nos 3.º e 4.º anos sem antecipação de conteúdos do 2.º Ciclo."
+    },
+    {
+      "titulo": "Pensamento Computacional no Ensino Básico",
+      "entidade": "DGE — Direção-Geral da Educação (ISBN 978-972-742-600-3)",
+      "ano": 2025,
+      "foco": "Abstração, decomposição, reconhecimento de padrões, algoritmia e depuração integrados na Matemática do 1.º Ciclo."
+    }
+  ]
+}

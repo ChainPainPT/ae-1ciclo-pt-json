@@ -1,0 +1,618 @@
+{
+  "disciplina": "Educação Artística",
+  "ciclo": "1.º Ciclo",
+  "versao_documental": "AE Educação Artística 1.º Ciclo — Artes Visuais, Dança, Música e Expressão Dramática/Teatro (DGE/EduQA, Março 2026)",
+  "itens": [
+    {
+      "id": "art-vis-tecnicas",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Artes Visuais",
+      "subdominio": "Técnicas de Expressão Plástica",
+      "conteudo_dge": "Exploração de técnicas: pintura, recorte, colagem, modelagem, desenho.",
+      "tags_pesquisa": [
+        "pintura",
+        "desenho",
+        "dia do pai",
+        "dia da mãe",
+        "natal",
+        "colagem",
+        "recorte",
+        "tintas",
+        "trabalhos manuais"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "20-30% (estimativa)",
+        "descricao": "Dificuldades em motricidade fina (traços descontrolados), perfeccionismo paralisante, sensibilidade sensorial (tintas).",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Alguns alunos evitam desenho/pintura por: (a) dificuldades motoras, (b) frustração perfeccionista, (c) sensibilidade sensorial.",
+      "estrategia_intervencao": [
+        "Ferramentas Adaptadas: Pincéis grossos/finos por tipo de aluno; esponjas (menos precisão necessária)",
+        "Predefinição de Formas: Fornecer contornos para colorir; reduz frustração de desenho imperfeito",
+        "Sensibilidade Sensorial: Tintas não-tóxicas; permitir luvas; exploração gradual de texturas",
+        "Foco no Processo, não Produto: Valorizar exploração ('Como misturaste as cores?')"
+      ],
+      "exercicio_pratico": [
+        "Pintura com Esponjas: Menos controlo fino necessário; resultado rápido",
+        "Recorte e Colagem: Motricidade menos crítica; assemblagem criativa",
+        "Impressão com objetos: Folhas, rolhas, tampas - menos controlo necessário",
+        "Releitura de obras famosas com materiais reciclados"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Pré-desenhos para colorir; tintas diluídas; esponja; duração reduzida",
+        "nivel_2_padrao": "Desenho livre; tintas normais; pincéis variados; duração normal",
+        "nivel_3_desafio": "Técnicas complexas (degradé, perspetiva); análise de artistas; trabalho independente"
+      },
+      "metodologia_ativa": [
+        "Projeto Colaborativo",
+        "Exploração Sensorial",
+        "Galeria de Arte"
+      ],
+      "criterios_evidencia": [
+        "O aluno participa (independentemente do produto)?",
+        "O aluno experimenta técnicas/materiais?",
+        "O aluno expressa-se criativamente?"
+      ]
+    },
+    {
+      "id": "art-vis-apreciacao",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Artes Visuais",
+      "subdominio": "Apreciação Artística",
+      "conteudo_dge": "Observar e descrever obras de arte. Identificar elementos visuais (cor, forma, linha).",
+      "tags_pesquisa": [
+        "arte",
+        "museu",
+        "quadro",
+        "pintor",
+        "cores",
+        "formas",
+        "observar arte"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "25% (estimativa)",
+        "descricao": "Dificuldade em descrever o que veem. Vocabulário artístico limitado.",
+        "fonte": "Observação pedagógica"
+      },
+      "estrategia_intervencao": [
+        "Vocabulário Visual: Ensinar termos (linha, forma, cor quente/fria, textura)",
+        "Perguntas Guiadas: 'O que vês? Como te faz sentir? Porque será que o artista fez isso?'",
+        "Menos Julgamento: 'Gosto' vs 'O que observo' - descrever antes de avaliar"
+      ],
+      "exercicio_pratico": [
+        "Descrição de Obra: Usar 5 palavras para descrever um quadro",
+        "Detetive de Arte: Encontrar elementos específicos (quantas linhas? que cores?)",
+        "Sentimentos: Que emoção transmite esta obra? Porquê?"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Vocabulário dado; perguntas fechadas; obra simples",
+        "nivel_2_padrao": "Perguntas abertas; descrição livre; obra com mais detalhes",
+        "nivel_3_desafio": "Comparar obras; pesquisar sobre artista; crítica fundamentada"
+      },
+      "cidadania_integrada": {
+        "dominio": "Interculturalidade",
+        "tema": "Arte de Diferentes Culturas",
+        "sugestao_contexto": "Explorar arte portuguesa e de outros países. O que é diferente? O que é parecido?"
+      },
+      "metodologia_ativa": [
+        "Diálogo Visual",
+        "Investigação Artística"
+      ],
+      "criterios_evidencia": [
+        "O aluno descreve elementos visuais?",
+        "O aluno usa vocabulário artístico?",
+        "O aluno expressa opinião fundamentada?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "art-vis-tecnicas",
+          "competencia": "Exploração prática de linha, cor, textura e forma",
+          "sinal_falha": "Limita-se a dizer \"gosto / não gosto\" sem identificar elementos visuais.",
+          "atividade_recuperacao": "Observar uma obra usando 3 lupas de papel focadas em: Cores quentes/frias, Linhas e Formas geométricas."
+        }
+      ]
+    },
+    {
+      "id": "art-mus-ritmo",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Música",
+      "subdominio": "Ritmo e Percussão",
+      "conteudo_dge": "Percussão corporal e instrumental. Reprodução de ritmos. Pulso e compasso.",
+      "tags_pesquisa": [
+        "música",
+        "canções",
+        "bater palmas",
+        "ritmo",
+        "instrumentos",
+        "percussão",
+        "compasso"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "25% (estimativa)",
+        "descricao": "Dificuldade em manter ritmo constante. Confusão entre pulso e ritmo.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Alguns alunos têm dificuldade em coordenar movimentos com som. Praticar devagar antes de acelerar.",
+      "estrategia_intervencao": [
+        "Corpo Primeiro: Palmas, pés, pernas antes de instrumentos",
+        "Devagar e Constante: Começar ritmos lentos; acelerar gradualmente",
+        "Imitação: Professor faz padrão; alunos repetem (eco)",
+        "Visual + Auditivo: Mostrar padrão visualmente enquanto toca"
+      ],
+      "exercicio_pratico": [
+        "Eco Rítmico: Professor bate palmas; turma repete",
+        "Ritmo do Nome: Bater palmas no ritmo do próprio nome",
+        "Orquestra de Corpo: Dividir turma em grupos com diferentes sons corporais"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Acompanhar apenas o pulso (batida base) da música",
+        "nivel_2_padrao": "Reproduzir padrões rítmicos simples; percussão corporal",
+        "nivel_3_desafio": "Criar padrões próprios; usar instrumentos; ostinatos"
+      },
+      "metodologia_ativa": [
+        "Imitação (Eco)",
+        "Criação Colaborativa"
+      ],
+      "criterios_evidencia": [
+        "O aluno mantém o pulso constante?",
+        "O aluno reproduz padrões rítmicos?",
+        "O aluno coordena movimento com som?"
+      ]
+    },
+    {
+      "id": "art-mus-canto",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Música",
+      "subdominio": "Canto e Voz",
+      "conteudo_dge": "Cantar canções simples. Explorar a voz como instrumento. Altura, intensidade, timbre.",
+      "tags_pesquisa": [
+        "cantar",
+        "canções",
+        "voz",
+        "melodia",
+        "coro",
+        "hino"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "20% (estimativa)",
+        "descricao": "Vergonha de cantar. Dificuldade em afinar. Não distinguem grave/agudo.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Nunca criticar a voz de um aluno. Cantar em grupo reduz exposição individual.",
+      "estrategia_intervencao": [
+        "Cantar em Grupo: Menor exposição individual; mais confiança",
+        "Jogos Vocais: Sons de animais, sirenes (agudo-grave) - não é 'cantar'",
+        "Movimento + Canto: Gestos ajudam a memorizar e a soltar inibição",
+        "Escolha do Repertório: Músicas que os alunos conhecem e gostam"
+      ],
+      "exercicio_pratico": [
+        "Telefone Estragado Musical: Passar melodia pelo grupo",
+        "Sons de Animais: Imitar sons graves (vaca) e agudos (passarinho)",
+        "Canção com Gestos: Associar movimentos às palavras"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cantar em grupo; seguir melodia; repetir refrões",
+        "nivel_2_padrao": "Cantar sozinho em pequeno grupo; melodia completa",
+        "nivel_3_desafio": "Solo; criar variações; cânone a duas vozes"
+      },
+      "metodologia_ativa": [
+        "Canto Coral",
+        "Jogos Vocais"
+      ],
+      "criterios_evidencia": [
+        "O aluno participa em atividades de canto?",
+        "O aluno distingue sons graves e agudos?",
+        "O aluno memoriza canções simples?"
+      ]
+    },
+    {
+      "id": "art-drama-expressao",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Teatro e Drama",
+      "subdominio": "Expressão Dramática",
+      "conteudo_dge": "Interpretação de papéis, dramatização de histórias, jogos dramáticos, improvisação. [AE Março 2026 — Expressão Dramática/Teatro: articula Aproximação e reflexão, Interpretação e comunicação, e Experimentação e criação.]",
+      "tags_pesquisa": [
+        "teatro",
+        "drama",
+        "representar",
+        "personagem",
+        "peça",
+        "atuar",
+        "dramatização"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "30% (estimativa)",
+        "descricao": "Timidez extrema para representar. Dificuldade em 'ser outro'. Vergonha de falar em voz alta.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Começar com jogos sem público (turma toda ao mesmo tempo). Nunca forçar aluno a representar sozinho.",
+      "estrategia_intervencao": [
+        "Todos ao Mesmo Tempo: Todos fazem a mesma ação; sem exposição individual",
+        "Mímica Primeiro: Sem falar; reduz barreira da verbalização",
+        "Personagens Conhecidas: Representar histórias já conhecidas (menos medo)",
+        "Progressão: Grupo → pares → individual (apenas quando confortável)"
+      ],
+      "exercicio_pratico": [
+        "Espelho: Em pares, um lidera movimentos, outro imita",
+        "Estátua Emocional: Quando a música para, congelar mostrando uma emoção",
+        "Dramatização de Conto: Dividir turma em personagens; atuar história conhecida"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Mímica sem fala; movimentos guiados; papel pré-definido; grupo grande",
+        "nivel_2_padrao": "Dramatização com diálogos curtos; escolha de papel; grupo pequeno",
+        "nivel_3_desafio": "Criar cena própria; improvisação; direção de grupo"
+      },
+      "cidadania_integrada": {
+        "dominio": "Empatia",
+        "tema": "Ver o Mundo pelos Olhos de Outro",
+        "sugestao_contexto": "Representar personagens diferentes de nós ajuda a compreender os outros."
+      },
+      "metodologia_ativa": [
+        "Dramatização",
+        "Jogos Teatrais",
+        "Improvisação Guiada"
+      ],
+      "criterios_evidencia": [
+        "O aluno participa em jogos dramáticos?",
+        "O aluno assume diferentes papéis/personagens?",
+        "O aluno expressa emoções através do corpo?"
+      ],
+      "fonte_dge": "AE Expressão Dramática/Teatro 1.º Ciclo (DGE/EduQA, Março 2026)"
+    },
+    {
+      "id": "art-danca-movimento",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Dança",
+      "subdominio": "Movimento Expressivo",
+      "conteudo_dge": "Explorar o movimento corporal. Danças tradicionais e contemporâneas. Coreografias simples.",
+      "tags_pesquisa": [
+        "dança",
+        "movimento",
+        "coreografia",
+        "danças tradicionais",
+        "expressão corporal",
+        "baile"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "25% (estimativa)",
+        "descricao": "Timidez. Estereótipos de género ('dança é para meninas'). Dificuldade em coordenar movimentos.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Quebrar estereótipos de género. Dança é para TODOS. Criar ambiente seguro sem julgamento.",
+      "estrategia_intervencao": [
+        "Movimentos Livres Primeiro: 'Move-te como quiseres' antes de coreografias",
+        "Em Grupo: Reduz exposição individual",
+        "Danças de Roda: Tradicionais portuguesas - menos exposição, mais estrutura",
+        "Vídeos de Bailarinos de Todos os Géneros: Quebrar estereótipos"
+      ],
+      "exercicio_pratico": [
+        "Estátua Musical: Congelar quando a música para",
+        "Espelho de Dança: Imitar movimentos do professor/colega",
+        "Dança de Roda Tradicional: Vira, Corridinho (estrutura clara, todos juntos)"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Movimentos livres; sem coreografia; no grupo sem destaque",
+        "nivel_2_padrao": "Coreografia simples; movimentos guiados; grupo",
+        "nivel_3_desafio": "Criar sequência própria; apresentar; liderar grupo"
+      },
+      "cidadania_integrada": {
+        "dominio": "Igualdade de Género",
+        "tema": "Dança sem Estereótipos",
+        "sugestao_contexto": "Dança é para todos - rapazes e raparigas. Explorar danças de diferentes culturas."
+      },
+      "metodologia_ativa": [
+        "Movimento Criativo",
+        "Danças Tradicionais"
+      ],
+      "criterios_evidencia": [
+        "O aluno participa nas atividades de dança?",
+        "O aluno move-se ao ritmo?",
+        "O aluno respeita os colegas (sem críticas)?"
+      ]
+    },
+    {
+      "id": "art-transversal-inclusao",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Inclusão nas Artes",
+      "subdominio": "Acessibilidade e Participação de Todos",
+      "conteudo_dge": "Adaptações para garantir participação de todos os alunos nas expressões artísticas.",
+      "tags_pesquisa": [
+        "inclusão",
+        "NEE",
+        "adaptação",
+        "todos podem",
+        "acessibilidade",
+        "participação"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "10-15% (alunos com NEE)",
+        "descricao": "Alunos com dificuldades motoras finas, deficiência visual/auditiva, PHDA, perturbações do espectro autista.",
+        "fonte": "DL 54/2018"
+      },
+      "alertas_iave": "NUNCA excluir aluno de atividades artísticas. Sempre há uma forma adaptada de participar.",
+      "estrategia_intervencao": [
+        "Artes Visuais Adaptadas: Texturas para cegos; cores contrastantes; pincéis adaptados",
+        "Música Adaptada: Instrumentos de fácil manuseio; sinais visuais para surdos",
+        "Drama Adaptado: Papéis que não exigem fala; mímica; participação no cenário",
+        "Participação Alternativa: Se não pintar, pode escolher cores; se não cantar, pode tocar ritmo"
+      ],
+      "exercicio_pratico": [
+        "Pintura Tátil: Texturas que se sentem (areia na tinta, relevo)",
+        "Música Visual: Associar cores a sons; partitura visual",
+        "Drama Sensorial: Cenário com texturas; adereços para todos tocarem"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Atividade totalmente adaptada; objetivos mínimos; participação garantida",
+        "nivel_2_padrao": "Pequenas adaptações; participação ativa com apoio",
+        "nivel_3_desafio": "Atividade padrão; aluno ajuda a adaptar para colegas"
+      },
+      "metodologia_ativa": [
+        "Design Universal",
+        "Participação Ativa de Todos"
+      ],
+      "criterios_evidencia": [
+        "Todos os alunos participam de alguma forma?",
+        "As adaptações permitem expressão real (não apenas observar)?",
+        "O ambiente é respeitador e inclusivo?"
+      ]
+    },
+    {
+      "id": "art-transversal-projeto",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Projeto Artístico Integrado",
+      "subdominio": "Integração de Linguagens",
+      "conteudo_dge": "Projetos que integram diferentes expressões artísticas: música, drama, artes visuais, dança.",
+      "tags_pesquisa": [
+        "projeto",
+        "musical",
+        "peça",
+        "espetáculo",
+        "integrado",
+        "arte interdisciplinar"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "N/A",
+        "descricao": "Projetos integrados requerem coordenação, trabalho em equipa e gestão de tempo.",
+        "fonte": "Boas práticas pedagógicas"
+      },
+      "estrategia_intervencao": [
+        "Divisão de Tarefas: Cada aluno contribui segundo os seus pontos fortes",
+        "Faseamento: Dividir projeto em etapas claras com objetivos",
+        "Ensaios Progressivos: Partes separadas → juntar tudo → ensaio geral",
+        "Diversidade de Papéis: Atores, cenógrafos, músicos, técnicos - todos participam"
+      ],
+      "exercicio_pratico": [
+        "Mini-Musical de Turma: Canção + dramatização + cenário",
+        "Exposição Temática: Cada aluno contribui com obra; organização coletiva",
+        "Vídeo de Turma: Combinar música, dança, drama numa produção simples"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Papel definido pelo professor; contribuição simples; apoio constante",
+        "nivel_2_padrao": "Escolha de papel; contribuição significativa; trabalho em grupo",
+        "nivel_3_desafio": "Coordenação de grupo; múltiplas responsabilidades; liderança"
+      },
+      "cidadania_integrada": {
+        "dominio": "Participação",
+        "tema": "Trabalho em Equipa",
+        "sugestao_contexto": "Projetos artísticos dependem de todos. Cada contribuição é importante."
+      },
+      "metodologia_ativa": [
+        "Aprendizagem Baseada em Projetos",
+        "Trabalho Colaborativo"
+      ],
+      "criterios_evidencia": [
+        "O aluno contribui para o projeto coletivo?",
+        "O aluno colabora com os colegas?",
+        "O projeto integra múltiplas linguagens artísticas?"
+      ]
+    },
+    {
+      "id": "art-vis-patrimonio-local",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Artes Visuais",
+      "subdominio": "Apropriação e Reflexão — Património e Linguagem Visual",
+      "competencia_especifica": "Observar e dialogar sobre obras de arte e património local/global mobilizando linguagem visual.",
+      "conteudo_dge": "Observação crítica de obras e artefactos (pintura, escultura, arquitetura, azulejaria, fotografia, design), mobilizando cor, linha, textura, padrão, proporção e luz.",
+      "fonte_dge": "AE Artes Visuais 1.º Ciclo - Apropriação e Reflexão / Interpretação e Comunicação",
+      "paseo": [
+        "Sensibilidade estética e artística",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "artes visuais",
+        "património",
+        "azulejo",
+        "cor",
+        "textura",
+        "padrão",
+        "obra de arte",
+        "patrimonio visual",
+        "apropriacao e reflexao"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "25%",
+        "descricao": "Descrição limitada a \"gosto / não gosto\" sem usar vocabulário visual (cor, forma, textura, ritmo).",
+        "fonte": "AE Artes Visuais 1.º Ciclo"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões de vocabulário visual (linhas retas/curvas, cores quentes/frias) para apontar na obra.",
+        "nivel_2_padrao": "Comparar duas obras ou padrões de azulejos portugueses identificando simetrias e texturas.",
+        "nivel_3_desafio": "Reinterpretar uma obra local (ex.: património algarvio/português) criando painel coletivo."
+      },
+      "pre_requisitos": [],
+      "palavras_gatilho": [
+        "patrimonio visual",
+        "apropriacao e reflexao",
+        "azulejo",
+        "obra de arte"
+      ]
+    },
+    {
+      "id": "art-danca-espaco-ritmo",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Dança",
+      "subdominio": "Corpo Expressivo, Espaço, Tempo e Dinâmica",
+      "competencia_especifica": "Explorar e criar sequências de movimento expressivo articulando corpo, espaço, tempo e dinâmica.",
+      "conteudo_dge": "Movimentos locomotores e não locomotores, trajetórias (retilíneas/curvilíneas), níveis (alto/médio/baixo), pulsação, dinâmica (forte/fraco, rápido/sustentado) e registo gráfico não convencional.",
+      "fonte_dge": "AE Dança 1.º Ciclo - Apropriação, Interpretação e Experimentação",
+      "paseo": [
+        "Consciência e domínio do corpo",
+        "Sensibilidade estética e artística"
+      ],
+      "tags_pesquisa": [
+        "dança",
+        "corpo expressivo",
+        "espaço",
+        "ritmo",
+        "dinâmica",
+        "coreografia",
+        "movimento",
+        "danca",
+        "niveis espaciais"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "20%",
+        "descricao": "Inibição corporal ou dificuldade em variar níveis espaciais e dinâmicas de movimento.",
+        "fonte": "AE Dança 1.º Ciclo"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Exploração em espelho a pares com estímulos visuais (lenços, fitas) e sem exposição individual forçada.",
+        "nivel_2_padrao": "Criar frase de movimento com início, meio e fim combinando 2 níveis e 2 dinâmicas.",
+        "nivel_3_desafio": "Desenhar partitura gráfica não convencional da coreografia para outro grupo interpretar."
+      },
+      "pre_requisitos": [],
+      "palavras_gatilho": [
+        "danca",
+        "corpo expressivo",
+        "coreografia",
+        "niveis espaciais"
+      ]
+    },
+    {
+      "id": "art-teatro-criacao-dramatica",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Teatro e Drama",
+      "subdominio": "Aproximação e Reflexão · Interpretação e Comunicação · Experimentação e Criação",
+      "competencia_especifica": "Apreciar experiências dramáticas, explorar corpo, voz, espaço e objetos na criação de cenas e comunicar intencionalmente em jogos dramáticos e encenações simples.",
+      "conteudo_dge": "AE Expressão Dramática/Teatro (Março 2026) nos três organizadores: Aproximação e reflexão (exprimir opiniões pessoais e relacionar situações dramáticas com a vida real); Interpretação e comunicação (identificar personagens, ação, diálogo/monólogo, cenas e didascálias); Experimentação e criação (explorar corpo e técnica vocal — respiração, articulação, dicção e projeção — transformando o espaço e objetos).",
+      "fonte_dge": "AE Expressão Dramática/Teatro 1.º Ciclo (DGE/EduQA, Março 2026)",
+      "paseo": [
+        "Sensibilidade estética e artística",
+        "Linguagens e textos",
+        "Relacionamento interpessoal"
+      ],
+      "tags_pesquisa": [
+        "teatro",
+        "expressão dramática",
+        "aproximação e reflexão",
+        "interpretação e comunicação",
+        "experimentação e criação",
+        "didascálias",
+        "dicção"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "30% (estimativa)",
+        "descricao": "Dificuldade em distinguir falas de didascálias no texto dramático e em projetar a voz com articulação clara sem inibição.",
+        "fonte": "AE Expressão Dramática/Teatro DGE Março 2026"
+      },
+      "alertas_iave": "Garantir clima de confiança em grande e pequeno grupo; distinguir claramente entre ler em voz alta e representar com intenção corporal e espacial.",
+      "estrategia_intervencao": [
+        "Leitura Encenada com Sublinhado Duplo: distinguir falas da personagem e didascálias (indicações de cena)",
+        "Aquecimento Vocal Lúdico: exercícios breves de respiração diafragmática, dicção com trava-línguas e projeção",
+        "Transformação de Objetos: usar objetos quotidianos (lenço, caixa, bastão) como adereços simbólicos em cenas curtas"
+      ],
+      "exercicio_pratico": [
+        "Cena Mínima em Trio: criar diálogo de 4 falas a partir de um tema de Estudo do Meio ou História",
+        "Banco de Didascálias: sortear emoções e ações para ler a mesma frase com diferentes intenções vocais",
+        "Círculo Crítico Respeitoso: identificar dois pontos fortes e uma sugestão construtiva após cada apresentação"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Participar com gestos, mímica ou cartão de emoções em papel pré-definido dentro de um grupo cooperativo",
+        "nivel_2_padrao": "Interpretar uma cena curta com falas simples, respeitando didascálias básicas e projetando a voz para a turma",
+        "nivel_3_desafio": "Escrever um pequeno quadro dramático com personagens, falas e didascálias, assumindo a coordenação cénica do grupo"
+      },
+      "cidadania_integrada": {
+        "dominio": "Direitos Humanos",
+        "tema": "Empatia e Escuta Ativa",
+        "sugestao_contexto": "Debater dilemas quotidianos através de jogos de papéis, explorando diferentes perspetivas sem discriminação."
+      },
+      "metodologia_ativa": [
+        "Jogos Dramáticos",
+        "Teatro em Sala de Aula",
+        "Feedback entre Pares"
+      ],
+      "criterios_evidencia": [
+        "O aluno explora corpo, voz e espaço para construir personagens simples?",
+        "O aluno distingue falas de didascálias e comunica com intenção dramática?",
+        "O aluno participa na apreciação construtiva das criações próprias e dos colegas?"
+      ]
+    }
+  ],
+  "data_atualizacao": "2026-12-25",
+  "avaliacao_marco_2026": {
+    "referencial": "Avaliação para a Aprendizagem — AE DGE/EduQA (Março 2026)",
+    "questoes_centrais": [
+      "Onde se encontram os alunos no seu percurso de aprendizagem?",
+      "Para onde devem progredir?",
+      "Que estratégias podem apoiar esse progresso?"
+    ],
+    "estrategias_chave": [
+      "Clarificar, compreender e partilhar os objetivos de aprendizagem e os critérios de sucesso (critérios de avaliação/verificação do sucesso).",
+      "Promover o diálogo, bem como realizar atividades e tarefas eficazes que permitam recolher informação sobre a aprendizagem.",
+      "Dar feedback que promova o desenvolvimento da aprendizagem.",
+      "Promover a aprendizagem entre pares.",
+      "Implicar os alunos como agentes da sua aprendizagem."
+    ]
+  }
+}

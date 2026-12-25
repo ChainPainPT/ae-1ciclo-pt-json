@@ -1,0 +1,1683 @@
+{
+  "disciplina": "Educação Física",
+  "ciclo": "1.º Ciclo",
+  "versao_documental": "AE Educação Física 1.º Ciclo (DGE/EduQA, Março 2026) + Anexo 1 + Pré-FITescola + ENEC 2025 + DL n.º 54/2018",
+  "itens": [
+    {
+      "id": "ef-1a-motor-basicas",
+      "titulo": "Deslocamentos e Equilíbrios (1.º e 2.º Anos)",
+      "ano": [
+        1,
+        2
+      ],
+      "dominio": "Atividades Físicas — Deslocamentos e Equilíbrios",
+      "subdominio": "Deslocamentos, Saltos, Rolamentos e Equilíbrios",
+      "competencia_especifica": "Realizar ações motoras básicas de deslocamento e equilíbrio, no solo e em aparelhos, segundo uma estrutura rítmica, encadeamento ou combinação de movimentos, aproveitando as qualidades motoras possibilitadas pela situação.",
+      "conteudo_dge": "Rastejar dorsal e ventral; rolar nos dois sentidos; cambalhota à frente engrupada em plano inclinado (1.º) e no colchão a pés juntos (2.º); cambalhota à retaguarda em plano inclinado com repulsão dos braços (2.º); saltar sobre obstáculos sucessivos e de/para plano superior (mesa/plinto) com receção equilibrada; cair voluntariamente rolando para amortecer sem travar com as mãos; saltos «de coelho»; subir/descer espaldar, banco sueco inclinado por tração e corda com nós; suspensão e deslocamento na barra; deslocamentos em superfícies reduzidas e elevadas.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base p. 5 & Anexo 1, pp. 3, 7–8 (Subdomínio Nuclear 1.º/2.º Anos)",
+      "paseo": [
+        "Consciência e domínio do corpo",
+        "Desenvolvimento pessoal e autonomia",
+        "Bem-estar, saúde e ambiente"
+      ],
+      "tags_pesquisa": [
+        "deslocamentos",
+        "equilíbrios",
+        "rastejar",
+        "rolar",
+        "cambalhota",
+        "espaldar",
+        "saltar",
+        "banco sueco",
+        "plinto",
+        "corda com nós",
+        "1.º ano",
+        "2.º ano"
+      ],
+      "inclusao_DL54": "Proporcionar planos inclinados de menor declive, apoios visuais e táteis para referência espacial, altura ajustada de obstáculos e auxílio físico progressivo nos enrolamentos ao abrigo das medidas universais (art.º 8.º do DL n.º 54/2018).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "18-25%",
+        "descricao": "Receio de perder o contacto visual com o solo nos rolamentos, avanço excessivo dos ombros nos saltos «de coelho» e desequilíbrio na receção após salto de plano superior.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Observação pedagógica",
+        "erro_tipico": "Apoiar a testa em vez da nuca na cambalhota à frente ou estender as mãos para trás nas quedas voluntárias."
+      },
+      "alertas_iave": "Segurança prioritária: nunca forçar o aluno nos enrolamentos ou em altura. Garantir colchões adequados, progressão em plano inclinado e proteção do pescoço (queixo ao peito) antes de evoluir para o plano horizontal.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Realiza deslocamentos simples com apoio ou hesitação; necessita de ajuda verbal/física frequente para manter o equilíbrio, fletir pernas na receção ou alinhar o enrolamento.",
+        "nivel_proficiente": "Realiza de forma adequada, consistente e segura os deslocamentos, saltos, equilíbrios em superfícies reduzidas, subidas no espaldar e cambalhotas definidos no Anexo 1 para o seu ano.",
+        "nivel_elevado_avancado": "Mobiliza com autonomia, fluidez e rigor rítmico todas as destrezas de Deslocamentos e Equilíbrios em percursos contínuos e domina, em simultâneo, Jogos ou Atividades na Natureza/Natação.",
+        "estatuto_ae2026": "Subdomínio Nuclear Obrigatório (conta para Nível Proficiente no 1.º e 2.º Anos)"
+      },
+      "estrategia_intervencao": [
+        "Progressão Segura em Plano Inclinado: Iniciar cambalhotas em cunha/colchão inclinado com foco no enrolamento redondo e alinhado.",
+        "Receção Elástica (Aterrar Suave): Treinar flexão dos joelhos e braços à frente na queda de pequena altura antes de subir ao plinto.",
+        "Percursos em Estações sem Fila: Montar circuitos contínuos para maximizar o tempo de prática motora e reduzir a exposição pública.",
+        "Tutoria entre Pares e Encorajamento: Pares de confiança apoiam na segurança e celebram progressos individuais face ao próprio desempenho."
+      ],
+      "exercicio_pratico": [
+        "Circuito da Floresta: rastejar ventral/dorsal por baixo de elásticos, transpor obstáculos variados e caminhar sobre banco sueco invertido em equilíbrio.",
+        "Rampa Mágica: cambalhota à frente engrupada no plano inclinado segurando um pequeno lenço sob o queixo para garantir o enrolamento pela nuca.",
+        "Queda Segura do Paraquedista: saltar de plano elevado baixo para colchão, com receção equilibrada a pés juntos e rolamento lateral de amortecimento."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Plano inclinado suave, obstáculos baixos, banco sueco no chão e ajuda física próxima do docente nos apoios e rolamentos.",
+        "nivel_2_padrao": "Percurso contínuo combinando rastejar, saltos a um e dois pés, equilíbrio em superfície elevada, espaldar e cambalhotas alinhadas.",
+        "nivel_3_desafio": "Percurso fluido com saltos «de coelho», figuras ou voltas em voo na saída do plinto, subida da corda com nós e cambalhota à retaguarda com repulsão."
+      },
+      "cidadania_integrada": {
+        "dominio": "Saúde / Risco e Segurança",
+        "tema": "Consciência corporal e prática segura (ENEC 2025)",
+        "sugestao_contexto": "Aprender a cair rolando sem magoar os pulsos, esperar pela vez no aparelho e cuidar dos colchões e bancos suecos promove autonomia e segurança pessoal."
+      },
+      "metodologia_ativa": [
+        "Aprendizagem em Circuito",
+        "Progressão Segura em Plano Inclinado",
+        "Tutoria entre Pares"
+      ],
+      "criterios_evidencia": [
+        "O aluno realiza cambalhota mantendo a direção e proteção cervical (queixo ao peito)?",
+        "O aluno efetua receções equilibradas após saltos de obstáculos ou plano superior?",
+        "O aluno desloca-se em equilíbrio sobre superfícies reduzidas e utiliza o espaldar alternando mãos e pés?"
+      ],
+      "pre_requisitos": [],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Insegurança Motora e Receio nos Rolamentos / Equilíbrios",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 25,
+          "recomendacao": "Reorganizar a aula em estações com plano inclinado, diminuir a altura dos obstáculos e reforçar jogos lúdicos de equilíbrio baixo e receção amortecida sem exposição individual.",
+          "urgencia": "alta",
+          "duracao_estimada": "2 semanas (4 aulas)",
+          "estrategias": [
+            "Colchão inclinado com marcação visual das mãos",
+            "Percursos curtos sem competição e com escolha de nível",
+            "Tutoria entre pares para confiança no equilíbrio"
+          ],
+          "agrupamento": "Estações heterogéneas sem filas de espera"
+        },
+        "trigger_risco": {
+          "nome": "Consolidação de Receções e Encadeamento",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Integrar saltos «de coelho», saída equilibrada da barra e percursos contínuos de 3 a 4 habilidades para ganhar fluidez rítmica.",
+          "urgencia": "media",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Desafios individuais de controlo na receção a pés juntos",
+            "Trabalho progressivo no espaldar e banco sueco inclinado"
+          ],
+          "agrupamento": "Pares e circuitos paralelos"
+        },
+        "trigger_ok": {
+          "nome": "Domínio Proficiente — Alargar para Combinações Avançadas",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Consolidar saltos em altura/comprimento, subida na corda com nós e encadeamentos contínuos sem paragens.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Percursos com múltiplas variações de ritmo e altura",
+            "Introdução lúdica a jogos infantis de agilidade"
+          ],
+          "agrupamento": "Turma inteira / mini-grupos"
+        }
+      }
+    },
+    {
+      "id": "ef-2a-motor-manipulacao",
+      "titulo": "Perícias e Manipulações (1.º e 2.º Anos)",
+      "ano": [
+        1,
+        2
+      ],
+      "dominio": "Atividades Físicas — Perícias e Manipulações",
+      "subdominio": "Lançar, Receber, Driblar, Pontapear, Arcos, Raquete e Corda",
+      "competencia_especifica": "Realizar ações motoras básicas com aparelhos portáteis (bola, balão, arco, raquete e corda), segundo uma estrutura rítmica, encadeamento ou combinação de movimentos, conjugando a ação própria ao efeito pretendido.",
+      "conteudo_dge": "Lançar bola em precisão (alvo fixo 1.º, alvo móvel 2.º) e em distância; lançar na vertical e receber acima da cabeça e perto do solo; receber após lançamento à parede; passe de peito, picado e a «pingar» (parado e em deslocamento); driblar com ambas as mãos («alto e baixo» 2.º); pontapear em precisão/distância e conduzir a bola próximo dos pés (2.º); rolar a bola sobre segmentos corporais; toques de sustentação com balão, cabeça, antebraços e raquete (bola de espuma com/sem ressalto); bater bola acima da cabeça; rodar e lançar arcos; passar por dentro do arco; saltar à corda no lugar e em progressão.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base p. 5 & Anexo 1, pp. 2, 4–6 (Subdomínio Nuclear 1.º/2.º Anos)",
+      "paseo": [
+        "Consciência e domínio do corpo",
+        "Raciocínio e resolução de problemas",
+        "Relacionamento interpessoal"
+      ],
+      "tags_pesquisa": [
+        "perícias",
+        "manipulações",
+        "lançar",
+        "receber",
+        "driblar",
+        "pontapear",
+        "condução de bola",
+        "arco",
+        "corda",
+        "raquete",
+        "1.º ano",
+        "2.º ano"
+      ],
+      "inclusao_DL54": "Disponibilizar bolas de espuma, balões ou bolas maiores e mais leves (menor velocidade de voo), ajustar distâncias aos alvos e permitir utilização de raquetes de face larga ao abrigo do DL n.º 54/2018.",
+      "dificuldade_iave": {
+        "percentagem_alunos": "20-28%",
+        "descricao": "Descoordenação óculo-manual e óculo-podal na receção (medo de impacto da bola), perda de controlo no drible «alto e baixo» e dificuldade na sincronização rítmica ao saltar à corda.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Observação pedagógica",
+        "erro_tipico": "Desviar o olhar/rosto na receção com as mãos, olhar exclusivamente para a bola durante o drible ou pontapear com a biqueira sem colocar o pé de apoio."
+      },
+      "alertas_iave": "Alunos que falham sucessivamente ao agarrar ou pontapear tendem a afastar-se de atividades com bola. Começar sempre com balões, bolas de espuma ou bolas leves, aumentando gradualmente a distância e reduzindo o tamanho do alvo.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Lança e pontapeia com trajetória irregular; deixa cair frequentemente a bola na receção após ressalto na parede ou com o par; ainda não coordena o salto à corda ou a rotação de arcos.",
+        "nivel_proficiente": "Executa com consistência e controlo lançamentos de precisão, receções com ambas as mãos, drible com cada mão, condução/passe com os pés, manipulação de arcos, toques de raquete e salto à corda (2.º Ano).",
+        "nivel_elevado_avancado": "Encadeia manipulações com precisão, ritmo e fluidez (parado e em deslocamento) e articula-as com eficácia num subdomínio adicional (Jogos, Atividades na Natureza ou Natação).",
+        "estatuto_ae2026": "Subdomínio Nuclear Obrigatório (conta para Nível Proficiente no 1.º e 2.º Anos)"
+      },
+      "estrategia_intervencao": [
+        "Escalamento de Aparelhos: Começar com balão → bola de espuma → bola de praia/borracha leve → bola de jogo.",
+        "Prática Individual e a Pares antes de Grupo: Lançamento à parede e receção a pares a curta distância reduzem a ansiedade de falhar.",
+        "Foco no Gesto Técnico (Feedback Substantivo): «Mãos em concha e olhos na bola», «Pé de apoio ao lado da bola», «Rodar só os pulsos na corda».",
+        "Autoescolha de Distância (DUA): Marcar linhas coloridas a 1 m, 2 m e 3 m do alvo para cada aluno se desafiar ao seu ritmo."
+      ],
+      "exercicio_pratico": [
+        "Paredão Amigo: lançar a bola à parede por baixo/cima e receber com as duas mãos sem tocar noutra parte do corpo (com ressalto inicial antes de receção direta).",
+        "Circuito das Raquetes e Arcos: manter bola de espuma no ar (com e sem ressalto) usando ambas as faces da raquete; rodar o arco e saltar para dentro antes de cair.",
+        "Ritmando na Corda e na Bola: sequências a pares de passe picado/de peito e condução controlada de bola com a parte interna dos pés entre cones."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Balão ou bola grande de espuma; alvo amplo a curta distância; saltar corda estendida no chão ou passada com um colega antes de rodar individualmente.",
+        "nivel_2_padrao": "Bola leve normal a distância média; passe e receção a pares; drible controlado em deslocamento; toques de sustentação com raquete e salto à corda no lugar.",
+        "nivel_3_desafio": "Alvo móvel; drible «alto e baixo» alternando mão esquerda/direita em percurso; salto à corda em progressão e toques de sustentação contínuos a pares."
+      },
+      "cidadania_integrada": {
+        "dominio": "Direitos Humanos / Saúde",
+        "tema": "Igualdade de oportunidades e cooperação (ENEC 2025)",
+        "sugestao_contexto": "Garantir que meninos e meninas manipulam todos os aparelhos (bolas, arcos, cordas e raquetes) com igual acesso e espírito de entreajuda a pares."
+      },
+      "metodologia_ativa": [
+        "Prática em Estações Variadas",
+        "Autoregulação por Níveis de Distância",
+        "Ensino Recíproco a Pares"
+      ],
+      "criterios_evidencia": [
+        "O aluno lança em precisão (alvo fixo/móvel) e recebe com ambas as mãos sem apoiar a bola no corpo?",
+        "O aluno dribla com cada mão e conduz/passa a bola com ambos os pés mantendo o controlo?",
+        "O aluno executa manipulações com arco, raquete (bola de espuma) e salto à corda (2.º Ano) com estrutura rítmica?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "ef-1a-motor-basicas",
+          "competencia": "Equilíbrio dinâmico em deslocamento e perceção espacial para posicionamento no ponto de queda",
+          "sinal_falha": "Desequilibra-se ao tentar receber uma bola em movimento ou ao pontapear em corrida.",
+          "atividade_recuperacao": "Jogos estáticos de posicionamento no ponto de queda com balões e paragens controladas antes de introduzir bolas rápidas."
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Aversão ou Dificuldade Acentuada na Receção e Controlo de Aparelhos",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 25,
+          "recomendacao": "Substituir temporariamente bolas duras por balões e bolas de espuma; trabalhar receção após um ressalto no chão e alvos próximos a pares sem competição.",
+          "urgencia": "alta",
+          "duracao_estimada": "2 semanas (4 aulas)",
+          "estrategias": [
+            "Balões e bolas leves para ganhar confiança no ponto de queda",
+            "Três distâncias de escolha autónoma ao alvo",
+            "Decomposição do gesto de passar e receber"
+          ],
+          "agrupamento": "Individual (parede) e pares por afinidade"
+        },
+        "trigger_risco": {
+          "nome": "Consolidação Bilateral e Ritmo (Drible, Pés e Corda)",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Praticar alternância esquerda/direita no drible e no pontapé, toques com ambas as faces da raquete e progressão rítmica na corda.",
+          "urgencia": "media",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Estafetas cooperativas de controlo sem eliminação",
+            "Desafios individuais de superação de toques seguidos"
+          ],
+          "agrupamento": "Pares e trios em estações"
+        },
+        "trigger_ok": {
+          "nome": "Competência Proficiente — Transição para Jogos Infantis",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Transferir lançamentos, pontapés e passes para jogos infantis e atividades cooperativas a pares ou pequenos grupos.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Combinações dinâmicas em movimento",
+            "Jogos de alvos móveis e cooperação a pares"
+          ],
+          "agrupamento": "Pequenos grupos"
+        }
+      }
+    },
+    {
+      "id": "ef-1a2a-jogos-infantis",
+      "titulo": "Jogos Infantis (1.º e 2.º Anos)",
+      "ano": [
+        1,
+        2
+      ],
+      "dominio": "Atividades Físicas — Jogos",
+      "subdominio": "Jogos Infantis, Fintas, Equilíbrio e Regras",
+      "competencia_especifica": "Participar em jogos infantis ajustando a iniciativa própria e as qualidades motoras às possibilidades oferecidas pela situação de jogo e ao seu objetivo, cumprindo regras e realizando habilidades básicas com oportunidade e correção.",
+      "conteudo_dge": "Praticar jogos infantis tradicionais e de perseguição/cooperação aplicando com intencionalidade: posições de equilíbrio; deslocamentos em corrida com «fintas» e mudanças de direção e velocidade; combinações de apoios variados com corrida, marcha e voltas; lançamentos e pontapés de precisão e à distância.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base p. 12 & Anexo 1, p. 9 (Subdomínio Adicional p/ Nível Elevado no 1.º/2.º Anos)",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Consciência e domínio do corpo",
+        "Raciocínio e resolução de problemas"
+      ],
+      "tags_pesquisa": [
+        "jogos infantis",
+        "fintas",
+        "mudança de direção",
+        "perseguição",
+        "jogos tradicionais",
+        "regras",
+        "1.º ano",
+        "2.º ano"
+      ],
+      "inclusao_DL54": "Evitar jogos de eliminação permanente (usar «congelar/descongelar» ou «ilhas seguras»), permitir papéis rotativos e simplificar sinais visuais/auditivos ao abrigo do DL n.º 54/2018.",
+      "dificuldade_iave": {
+        "percentagem_alunos": "20-25%",
+        "descricao": "Colisões frequentes por falta de controlo na mudança de direção, dificuldade em aceitar ser apanhado/tocado e quebra das regras combinadas quando o ritmo acelera.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Observação pedagógica",
+        "erro_tipico": "Correr apenas em linha reta sem fintas nem leitura dos espaços livres ou discutir regras em vez de retomar o jogo."
+      },
+      "alertas_iave": "Nos 1.º e 2.º anos, os Jogos são um subdomínio adicional que promove o Nível Elevado sem perder o foco lúdico do Brincar (AE Base p. 16). Priorizar jogos cooperativos e sem eliminação.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Participa nos jogos com dificuldade em travar ou mudar de direção em segurança, ou necessita de apoio constante do professor para cumprir as regras combinadas.",
+        "nivel_proficiente": "Participa ativamente nos jogos infantis cumprindo regras, equilibrando-se nas paragens e executando mudanças de direção/velocidade e lançamentos simples.",
+        "nivel_elevado_avancado": "Demonstra intencionalidade tática simples (fintas, escolha do momento de lançamento/pontapé e cooperação espontânea), consolidando o Nível Elevado em simultâneo com os subdomínios nucleares.",
+        "estatuto_ae2026": "Subdomínio Adicional (distingue o Nível Elevado no 1.º/2.º Anos quando combinado com os subdomínios nucleares, de acordo com os critérios de avaliação de escola)"
+      },
+      "estrategia_intervencao": [
+        "Jogos Sem Eliminação: Quem é apanhado realiza uma tarefa motora rápida (ex.: 3 saltos «de coelho» ou equilibrar num pé 5 s) ou espera toque de colega para regressar.",
+        "Leitura do Espaço Livre: Sinalizar «zonas seguras» (arcos/tapetes) com limite de tempo (3 s) para incentivar fintas e mudanças de direção.",
+        "Micro-Pausas Reflexivas (ENEC): Parar 30 segundos para perguntar à turma «Que estratégia funcionou melhor para ajudar a equipa e respeitar o colega?».",
+        "Variação de Apoios e Papéis: Alternar jogos de perseguição, estafetas cooperativas e alvos com bola."
+      ],
+      "exercicio_pratico": [
+        "Jogo da Rede e dos Peixinhos: atravessar o campo com fintas e mudanças de ritmo sem sair dos limites, cooperando para «libertar» colegas com passe ou toque.",
+        "Estátuas em Movimento: corrida em zig-zag com sinal visual/sonoro para imobilização imediata em posição de equilíbrio combinada (1 pé, avião baixo, agachamento).",
+        "Alvos Cooperativos em Equipa: estafeta lúdica com corrida, volta e lançamento ou pontapé de precisão a cones para pontuar coletivamente."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Área ampla com menos jogadores por grupo, deslocamento em marcha rápida antes da corrida e regras visuais com apenas 1 objetivo.",
+        "nivel_2_padrao": "Jogos infantis completos com mudanças de direção/velocidade, fintas simples, posições de equilíbrio e lançamentos/pontapés de precisão.",
+        "nivel_3_desafio": "Introdução de duplo estímulo (perseguidores + salvadores), alvos à distância em movimento e papel de mediador de regras."
+      },
+      "cidadania_integrada": {
+        "dominio": "Direitos Humanos / Educação para a Cidadania",
+        "tema": "Convivência democrática, inclusão e respeito pelas regras (ENEC 2025)",
+        "sugestao_contexto": "Compreender que jogar com cordialidade, aceitar as decisões e garantir que todos tocam na bola e participam torna o jogo mais justo e divertido."
+      },
+      "metodologia_ativa": [
+        "Aprendizagem pelo Brincar Orientado",
+        "Jogos Cooperativos sem Eliminação",
+        "Reflexão Lúdica de Grupo"
+      ],
+      "criterios_evidencia": [
+        "O aluno altera a direção, velocidade e realiza fintas controladas sem colidir com os colegas?",
+        "O aluno combina posições de equilíbrio e apoios variados com oportunidade no jogo?",
+        "O aluno cumpre as regras combinadas e trata colegas e adversários com cordialidade?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "ef-1a-motor-basicas",
+          "competencia": "Corrida controlada, paragem em equilíbrio e noção de espaço pessoal",
+          "sinal_falha": "Choques frequentes ou quedas ao tentar mudar de direção rapidamente.",
+          "atividade_recuperacao": "Jogos de deslocamento lento com paragem a sinal sonoro antes de introduzir perseguição."
+        },
+        {
+          "id": "ef-2a-motor-manipulacao",
+          "competencia": "Lançamento e pontapé de precisão básicos",
+          "sinal_falha": "Desvia excessivamente o lançamento/pontapé impedindo a continuidade do jogo.",
+          "atividade_recuperacao": "Mini-jogos de alvo fixo a pares a curta distância."
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Conflitos de Regras e Descontrolo Espacial em Jogo",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 25,
+          "recomendacao": "Reduzir a velocidade (marcha rápida antes de corrida), dividir o espaço em dois campos paralelos e substituir jogos competitivos por jogos cooperativos sem eliminação.",
+          "urgencia": "alta",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Redefinir 3 regras simples combinadas com a turma antes de começar",
+            "Zonas de proteção e tarefas de retorno rápido",
+            "Supervisão ativa nas transições"
+          ],
+          "agrupamento": "Dois mini-grupos independentes"
+        },
+        "trigger_risco": {
+          "nome": "Desenvolvimento de Fintas e Intencionalidade",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Introduzir obstáculos visuais (cones) para estimular fintas e variar os jogos entre perseguição e precisão de lançamento/pontapé.",
+          "urgencia": "media",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Jogos de 1 contra 1 lúdico em corredores curtos",
+            "Alternância entre mãos e pés na precisão"
+          ],
+          "agrupamento": "Grupos de 4 a 6 alunos"
+        },
+        "trigger_ok": {
+          "nome": "Nível Elevado — Jogos com Intencionalidade e Fair Play",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Desafiar os alunos a adaptar variantes seguras dos jogos infantis tradicionais e a preparar a transição para jogos pré-desportivos do 3.º Ano.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Combinação de várias habilidades num mesmo jogo",
+            "Autogestão de regras com mediação pontual"
+          ],
+          "agrupamento": "Equipas equilibradas"
+        }
+      }
+    },
+    {
+      "id": "ef-transversal-ginastica",
+      "titulo": "Ginástica no Solo e em Aparelhos (3.º e 4.º Anos)",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Atividades Físicas — Ginástica",
+      "subdominio": "Solo, Aparelhos (Plinto, Barra, Espaldar, Trave) e Flexibilidade",
+      "competencia_especifica": "Realizar habilidades gímnicas básicas em esquemas ou sequências no solo e em aparelhos, encadeando e ou combinando as ações com fluidez e harmonia de movimento.",
+      "conteudo_dge": "3.º Ano: cambalhota à retaguarda com repulsão (pernas afastadas em extensão); subir para pino em plano vertical (olhar para as mãos) e regressar; saltar ao eixo sobre colega; combinar equilíbrios estáticos com marcha lateral/atrás/frente e meias-voltas; lançar/receber arco e salto sobre arco. 3.º e 4.º Anos: cambalhota à frente em plano inclinado (afastadas extensão); salto de coelho + eixo no plinto longitudinal; salto de barreira no plinto baixo; roda na «cabeça» do plinto transversal; rolamento à retaguarda e balanços (fecho/abertura) na barra; espaldar e corda sem nós; saltar à corda (individual e grupo). 4.º Ano: cambalhota à retaguarda terminando pés juntos; subida para pino seguida de cambalhota à frente; salto para espaldar com saída em meia-volta; sequência na trave baixa/banco sueco; posições de flexibilidade («mata-borrão», afastamento lateral/frontal).",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base p. 5 & Anexo 1, pp. 10, 13–15 (Subdomínio Nuclear 3.º/4.º Anos)",
+      "paseo": [
+        "Consciência e domínio do corpo",
+        "Desenvolvimento pessoal e autonomia",
+        "Sensibilidade estética e artística"
+      ],
+      "tags_pesquisa": [
+        "ginástica",
+        "pino",
+        "cambalhota",
+        "rolamento",
+        "salto ao eixo",
+        "roda",
+        "plinto",
+        "barra",
+        "trave",
+        "espaldar",
+        "flexibilidade",
+        "3.º ano",
+        "4.º ano"
+      ],
+      "inclusao_DL54": "Garantir ajudas manuais seguras do docente ou par treinado, colchões suplementares junto ao plinto/barra, utilização de plano inclinado para rolamentos e alturas adaptadas de trave/plinto (DL n.º 54/2018).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "25-32%",
+        "descricao": "Falta de força nos membros superiores na subida para pino e na repulsão da cambalhota à retaguarda; hesitação no salto ao eixo ou na passagem das pernas na roda no plinto.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Observação pedagógica",
+        "erro_tipico": "Fletir os cotovelos no apoio das mãos (pino/roda/coelho), olhar para o colchão em vez das mãos na descida do pino ou não afastar os membros inferiores no salto ao eixo."
+      },
+      "alertas_iave": "Controlo rigoroso das condições de segurança: nunca realizar saltos no plinto ou pino sem tapetes firmes, instrução clara das ajudas e aquecimento específico de pulsos, ombros e coluna vertebral.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Executa os elementos gímnicos de forma fragmentada, com apoio intenso ou insegurança nos aparelhos; não controla ainda o alinhamento corporal nos apoios invertidos ou saltos.",
+        "nivel_proficiente": "Realiza com adequação, consistência e segurança as habilidades gímnicas nucleares do Anexo 1 do seu ano (cambalhotas frente/retaguarda, subida para pino, saltos em plinto, roda, barra/espaldar e equilíbrios).",
+        "nivel_elevado_avancado": "Encadeia sequências gímnicas completas (ex.: pino + cambalhota à frente no 4.º Ano) com fluidez, extensão e harmonia, dominando também subdomínios adicionais/opcionais.",
+        "estatuto_ae2026": "Subdomínio Nuclear Obrigatório (conta para Nível Proficiente no 3.º e 4.º Anos)"
+      },
+      "estrategia_intervencao": [
+        "Desmontagem Segura do Pino e Roda: Treinar apoio de mãos com «braços trancados» e subida gradual dos pés na parede/espaldar antes de avançar para o pino + cambalhota à frente.",
+        "Plinto por Níveis (DUA): Começar salto de coelho + eixo e roda no plinto baixo/banco sueco antes da «cabeça» do plinto completo.",
+        "Ajuda Entre Pares Responsável: Ensinar os colegas a apoiar lateralmente o banco/trave ou o companheiro no salto ao eixo.",
+        "Esquema Gímnico Modular: Permitir ao aluno escolher a ordem de 4 habilidades (ex.: equilíbrio + flexibilidade + salto + rolamento) com transições suaves."
+      ],
+      "exercicio_pratico": [
+        "Estação da Parede Vertical: subir gradualmente os pés num plano vertical com olhar dirigido para as mãos e regressar em controlo (3.º) ou encadear com cambalhota à frente (4.º).",
+        "Circuito Plinto e Barra: salto de barreira dir./esq. → salto de coelho + eixo no plinto longitudinal → balanços na barra com fecho e abertura.",
+        "Sequência Harmoniosa na Trave Baixa: combinar equilíbrio estático («avião» ou em 1 pé), marcha lateral e para trás, meia-volta e salto simples com receção equilibrada."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Plano inclinado para cambalhotas, trave no solo ou banco sueco baixo, salto de coelho sem eixo e subida parcial de pés na parede com ajuda física próxima.",
+        "nivel_2_padrao": "Execução completa e segura dos elementos nucleares do 3.º/4.º Ano em percursos diversificados, mantendo postura e receções equilibradas.",
+        "nivel_3_desafio": "Sequência gímnica contínua (subida para pino + cambalhota à frente, roda alta na «cabeça» do plinto, salto ao espaldar com meia-volta) com amplitude e fluidez estética."
+      },
+      "cidadania_integrada": {
+        "dominio": "Saúde / Segurança",
+        "tema": "Autocontrolo, risco controlado e ajuda responsável (ENEC 2025)",
+        "sugestao_contexto": "Avaliar o risco antes de executar um salto, aguardar que o colchão fique livre e colaborar nas ajudas e montagem dos aparelhos com responsabilidade."
+      },
+      "metodologia_ativa": [
+        "Estações Progressivas com Autoescolha",
+        "Ensino Recíproco e Ajuda Segura",
+        "Composição de Mini-Sequências"
+      ],
+      "criterios_evidencia": [
+        "O aluno realiza a subida para pino mantendo os braços em extensão e o olhar dirigido para as mãos?",
+        "O aluno executa cambalhotas e saltos em plinto/espaldar com receção equilibrada e em segurança?",
+        "O aluno combina habilidades no solo e aparelhos com fluidez e respeito pelas posições de flexibilidade?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "ef-1a-motor-basicas",
+          "competencia": "Cambalhota à frente/retaguarda em plano inclinado, salto «de coelho» e receção equilibrada",
+          "sinal_falha": "Desequilíbrio na receção de saltos ou falta de força/coordenação na repulsão dos braços.",
+          "atividade_recuperacao": "Retomar plano inclinado e exercícios de suporte em prancha/saltos de coelho em colchão antes do plinto e barra."
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Insegurança em Apoios Invertidos e Aparelhos",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 25,
+          "recomendacao": "Reduzir a altura dos aparelhos, reforçar o trabalho preparatório de força de braços (pranchas, trações e saltos «de coelho») e usar planos inclinados com ajuda próxima.",
+          "urgencia": "alta",
+          "duracao_estimada": "2 semanas (4 aulas)",
+          "estrategias": [
+            "Reforço lúdico de apoio facial em prancha e «carro de mão»",
+            "Plinto baixo e banco sueco para roda e saltos",
+            "Proteção ativa com ajuda lateral constante"
+          ],
+          "agrupamento": "Estações de 4 a 5 alunos com supervisão focada"
+        },
+        "trigger_risco": {
+          "nome": "Aperfeiçoamento Técnico e Transições",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Focar os critérios de êxito do Anexo 1 (pés juntos vs. afastados no fim dos rolamentos, receção equilibrada após barreira e roda) em percursos de 3 estações.",
+          "urgencia": "media",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Fichas visuais de critérios de êxito por estação",
+            "Autoavaliação por pares com checklist simples"
+          ],
+          "agrupamento": "Pares e trios por aparelho"
+        },
+        "trigger_ok": {
+          "nome": "Domínio Proficiente — Encadeamentos e Sequências Completas",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Desafiar os alunos a construir sequências fluidas (pino + cambalhota, saltos no plinto longitudinal, barra e flexibilidade) avaliando a harmonia do conjunto.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Criação autónoma de esquemas de 4 a 5 habilidades",
+            "Exploração avançada de arco e corda combinados"
+          ],
+          "agrupamento": "Individual e pares"
+        }
+      }
+    },
+    {
+      "id": "ef-3a-jogos-coletivos",
+      "titulo": "Jogos Coletivos, Pré-Desportivos, Perseguição, Oposição e Raquete (3.º e 4.º Anos)",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Atividades Físicas — Jogos",
+      "subdominio": "Jogos Pré-Desportivos, Coletivos, Perseguição, Oposição e Raquete",
+      "competencia_especifica": "Participar em jogos ajustando a iniciativa própria e as qualidades motoras às possibilidades oferecidas pela situação de jogo e ao seu objetivo, realizando ações técnico-táticas fundamentais com oportunidade, correção e cordialidade.",
+      "conteudo_dge": "3.º Ano: jogos coletivos (Rabia, Jogo de Passes, Bola ao Poste, Bola ao Capitão, Bola no Fundo — passe a colega liberto e receção ativa); Futebol (condução com parte interna/externa, passe e remate contra guarda-redes); raquete contra parede após ressalto e toques de sustentação (Voleibol). 3.º e 4.º Anos: Jogo do Mata (passar, fintar, linhas de passe, interceção e esquiva); Jogo da Rolha (perseguição/fuga e coordenação 2×1); «Puxa-Empurra» (oposição segura); Futebol (pontapé alto/comprido, toques de sustentação e cabeceamento com a testa); raquete a pares e pré-Voleibol. 4.º Ano: Futebol 4×4 e 3×1 / 5×2 (decisão rematar/passar/conduzir, desmarcação, aclaração e marcação defensiva, guarda-redes e arbitragem); «Bitoque» Raguebi (progredir, passar antes/após toque nas coxas/cintura, linhas de apoio e interceção); batimento tenso acima da cabeça com raquete e pré-Voleibol 2×2 com limite de toques.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base p. 5 & Anexo 1, pp. 11–12, 15–19 (Subdomínio Nuclear 3.º/4.º Anos)",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Raciocínio e resolução de problemas",
+        "Consciência e domínio do corpo"
+      ],
+      "tags_pesquisa": [
+        "jogos coletivos",
+        "futebol 4x4",
+        "bitoque raguebi",
+        "rabia",
+        "bola ao capitão",
+        "mata",
+        "jogo da rolha",
+        "puxa-empurra",
+        "raquete",
+        "pré-voleibol",
+        "desmarcação",
+        "passe",
+        "3.º ano",
+        "4.º ano"
+      ],
+      "inclusao_DL54": "Formar equipas equilibradas com funções rotativas (incluindo guarda-redes e árbitro/a), usar bolas mais macias no Mata e no cabeamento, limitar o contacto no «Bitoque» e ajustar dimensões do campo (DL n.º 54/2018).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "28-35%",
+        "descricao": "Aglomeração em bloco em torno da bola («efeito enxame»), dificuldade na desmarcação/aclaramento do espaço (4.º Ano), passes precipitados e conflitos na aceitação da arbitragem.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Observação pedagógica",
+        "erro_tipico": "Passar para colegas marcados ou sem se enquadrar ofensivamente; no «Bitoque» Raguebi, passar para a frente em violação da regra ou usar contacto brusco em vez de toque nas coxas/cintura."
+      },
+      "alertas_iave": "Privilegiar a cooperação, criação de linhas de passe e equidade de participação sobre a vitória. Em todos os jogos de oposição («Puxa-Empurra», Mata e «Bitoque» Raguebi), garantir respeito absoluto pela integridade física mesmo à custa da própria vantagem.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Corre atrás da bola sem criar linhas de passe; remata ou passa sem ler a posição de colegas e adversários; apresenta dificuldades na receção controlada ou na aceitação das regras.",
+        "nivel_proficiente": "Enquadra-se ofensivamente, passa a colegas desmarcados, cria linhas de passe, cumpre funções defensivas (marcação/interceção) e aplica com correção técnica ações no Futebol 4×4, «Bitoque», Mata, Rolha e Raquete/Pré-Voleibol.",
+        "nivel_elevado_avancado": "Toma decisões técnico-táticas rápidas e eficazes (aclarar espaço de penetração, superioridade 3×1 / 2×1, fintas oportunas e liderança positiva), dominando também subdomínios adicionais/opcionais.",
+        "estatuto_ae2026": "Subdomínio Nuclear Obrigatório (conta para Nível Proficiente no 3.º e 4.º Anos)"
+      },
+      "estrategia_intervencao": [
+        "Superioridade Numérica Pedagógica (3×1 / 5×2): Treinar decisão entre passar, conduzir ou rematar sem pressão imediata antes do 4×4 equilibrado.",
+        "Regra da Participação Equitativa e Aclaração: Pontuar a equipa por passes bem-sucedidos que envolvam diferentes jogadores e premiar quem liberta o corredor de penetração.",
+        "Rotação de Papéis (Jogador, Guarda-Redes, Árbitro): Fomenta respeito pelas decisões de arbitragem e compreensão integral das regras (Anexo 1, p. 18).",
+        "Progressão no Raguebi «Bitoque» e Pré-Voleibol: Começar com toques de sustentação e jogo 2×2 antes de limitar o número de toques sucessivos."
+      ],
+      "exercicio_pratico": [
+        "Jogo da Rabia / Bola ao Capitão (3.º) e Futebol 4×4 com Guarda-Redes (4.º): campos paralelos com regras progressivas de linhas de passe e aclaração do espaço.",
+        "«Bitoque» Raguebi Adaptado: equipas de 4×4; ao sofrer toque nas coxas/cintura, o portador passa em 3 segundos a um colega atrás/ao lado ou pousa a bola na vertical.",
+        "Festival Multi-Jogos (Rolha, Mata, Puxa-Empurra e Raquete/Pré-Voleibol 2×2): estações rotativas com foco técnico-tático e cordialidade."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Jogos 3×1 ou 2×2 em espaço reduzido com zona neutra de receção livre, bola de espuma para Mata/Voleibol e tempo alargado para decisão.",
+        "nivel_2_padrao": "Jogos coletivos (Rabia, Bola ao Capitão, Futebol 4×4, Bitoque Raguebi), Rolha, Mata, Puxa-Empurra e Raquete/Pré-Voleibol segundo o Anexo 1.",
+        "nivel_3_desafio": "Leitura rápida de superioridade/igualdade numérica (4×4 dinâmico), aclaração consciente do espaço de ataque, batimentos tensos com raquete e arbitragem autónoma."
+      },
+      "cidadania_integrada": {
+        "dominio": "Direitos Humanos / Democracia",
+        "tema": "Fair play, respeito pela arbitragem e cordialidade (ENEC 2025)",
+        "sugestao_contexto": "Aceitar as decisões de arbitragem, cumprimentar adversários no início e fim do jogo e respeitar a integridade física no «Puxa-Empurra» e «Bitoque» Raguebi."
+      },
+      "metodologia_ativa": [
+        "Ensino dos Jogos para a Compreensão (TGfU)",
+        "Superioridade Numérica Progressiva",
+        "Arbitragem e Autoavaliação Rotativa"
+      ],
+      "criterios_evidencia": [
+        "O aluno enquadra-se e decide oportunamente entre passar, conduzir ou rematar/finalizar?",
+        "O aluno cria linhas de passe ofensivas e colabora na marcação/interceção defensiva?",
+        "O aluno trata colegas, adversários e árbitros com cordialidade, cumprindo regras de segurança e jogo limpo?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "ef-1a2a-jogos-infantis",
+          "competencia": "Corrida com fintas, mudanças de direção/velocidade e respeito por regras em jogo lúdico",
+          "sinal_falha": "Descoordenação nos deslocamentos de perseguição/fuga ou dificuldade em aceitar limites e regras de grupo.",
+          "atividade_recuperacao": "Jogos de perseguição em espaços demarcados («Rolha» simplificado e estafetas com fintas em cones)."
+        },
+        {
+          "id": "ef-2a-motor-manipulacao",
+          "competencia": "Controlo básico de passe/receção (mãos e pés), condução e batimentos de sustentação",
+          "sinal_falha": "Perde a bola em receção simples ou não consegue dirigir o passe para o companheiro.",
+          "atividade_recuperacao": "Estações curtas de passe/receção sem oposição antes de entrar em jogos 3×1 ou 4×4."
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Aglomeração em Bloco e Quebra de Cooperação",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 25,
+          "recomendacao": "Substituir o jogo formal 4×4 por exercícios 3×1 ou «Bola ao Capitão / Rabia» com zonas demarcadas para forçar abertura de linhas de passe e inclusão de todos.",
+          "urgencia": "alta",
+          "duracao_estimada": "2 semanas (4 aulas)",
+          "estrategias": [
+            "Jogos de passes 3×1 com zona de apoio segura",
+            "Regra de 3 toques ou passe obrigatório por colega diferente",
+            "Revisão combinada de fair play e limites no Mata / Puxa-Empurra"
+          ],
+          "agrupamento": "Grupos de 4 a 5 equilibrados pelo docente"
+        },
+        "trigger_risco": {
+          "nome": "Refinamento Técnico-Tático e Decisão",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Trabalhar o enquadramento ofensivo («olhar para o alvo/colegas antes de passar»), a aclaração do espaço e o posicionamento nos jogos de raquete e pré-Voleibol.",
+          "urgencia": "media",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Feedback tático em micro-pausas (20 s) durante o jogo",
+            "Alternância entre Futebol 4×4, Bitoque Raguebi e Pré-Voleibol 2×2"
+          ],
+          "agrupamento": "Equipas rotativas de 4 alunos"
+        },
+        "trigger_ok": {
+          "nome": "Domínio Proficiente — Autonomia Tática e Torneios Cooperativos",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Organizar minitorneios de Futebol 4×4, «Bitoque» Raguebi e Pré-Voleibol 2×2 com arbitragem assegurada pelos próprios alunos e avaliação por pares.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Desafios táticos de ataque vs. defesa organizada",
+            "Integração de batimentos tensos com raquete"
+          ],
+          "agrupamento": "Torneio rotativo por equipas"
+        }
+      }
+    },
+    {
+      "id": "ef-4a-atletismo",
+      "titulo": "Saltos em Comprimento/Altura, Lançamento Tipo Ténis e Estafetas (3.º e 4.º Anos)",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Atividades Físicas — Jogos",
+      "subdominio": "Concursos Atléticos Integrados (Saltos, Lançamentos e Estafetas)",
+      "competencia_especifica": "Executar com coordenação, velocidade e controlo postural saltos em comprimento e altura («tesoura»), lançamentos à distância (tipo ténis) e corridas de estafetas, procurando superar os seus registos pessoais em cooperação.",
+      "conteudo_dge": "Enquadrado no Subdomínio 4 — Jogos (Anexo 1, p. 17): em concurso individual, saltar em comprimento após corrida de balanço e chamada a um pé numa zona com receção a dois pés (caixa de saltos/colchão fixo); saltar em altura após curta corrida de balanço e chamada a um pé passando o elástico com salto de «tesoura» e receção equilibrada; lançar bola (tipo ténis) em distância com corrida de balanço e braço «armado» em extensão à retaguarda; em corrida de estafetas, entregar e receber o testemunho em movimento e com segurança.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Anexo 1, p. 17 (Subdomínio Jogos — Concursos Individuais e Estafetas)",
+      "paseo": [
+        "Consciência e domínio do corpo",
+        "Desenvolvimento pessoal e autonomia",
+        "Relacionamento interpessoal"
+      ],
+      "tags_pesquisa": [
+        "atletismo",
+        "salto em comprimento",
+        "salto em altura",
+        "tesoura",
+        "elástico",
+        "lançamento ténis",
+        "estafetas",
+        "testemunho",
+        "3.º ano",
+        "4.º ano"
+      ],
+      "inclusao_DL54": "Utilizar sempre elástico flexível (nunca fasquia rígida) no salto em altura, marcar múltiplas zonas de chamada adaptadas à amplitude da passada e focar a evolução pessoal sem rankings públicos (DL n.º 54/2018).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "20-26%",
+        "descricao": "Desaceleração antes da tábua/zona de chamada no comprimento, receção a um pé ou desequilibrada na «tesoura» e perda ou paragem completa na entrega do testemunho nas estafetas.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Observação pedagógica",
+        "erro_tipico": "Tentar saltar «para cima» com ambos os pés na chamada do comprimento, olhar para o chão ao lançar ou rodar o corpo de frente bloqueando a passagem em movimento do testemunho."
+      },
+      "alertas_iave": "Nota curricular 2026: estas ações integram o Subdomínio 4 — Jogos (não constituem subdomínio autónomo de Atletismo no 1.º Ciclo). Evitar comparações classificativas públicas; promover recordes pessoais e equipas cooperativas.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Trava ou troca o apoio na zona de chamada, ainda não realiza a rotação «armada» do braço no lançamento ou imobiliza-se totalmente para passar o testemunho.",
+        "nivel_proficiente": "Executa chamada a um pé com receção equilibrada (a dois pés no comprimento e em «tesoura» sobre elástico), lança com braço armado após balanço e entrega/recebe o testemunho em segurança.",
+        "nivel_elevado_avancado": "Mantém velocidade e fluidez na ligação corrida-chamada e passagem de testemunho em movimento, registando os seus avanços num espírito de autossuperação e apoio à equipa.",
+        "estatuto_ae2026": "Integrado no Subdomínio Nuclear Jogos (Anexo 1, p. 17)"
+      },
+      "estrategia_intervencao": [
+        "Zonas Coloridas de Superação Pessoal: Usar marcas no colchão/caixa e 3 alturas inclinadas de elástico para o aluno escolher onde se desafiar.",
+        "Ritmo de Passadas antes da Chamada: Estabelecer corrida curta (5 a 7 passadas regulares) sem foco inicial no tempo.",
+        "Técnica do Braço «Armado» no Lançamento: Treinar o apoio lateral e extensão à retaguarda antes de introduzir as últimas passadas de balanço.",
+        "Passagem em Zona de Balanço nas Estafetas: Praticar a entrega do testemunho em trote lento («mão atrás em V, aviso sonoro 'já!'») antes da velocidade máxima."
+      ],
+      "exercicio_pratico": [
+        "Zona de Chamada do Comprimento: corrida curta + chamada a um pé num arco/tapete raso e queda equilibrada a dois pés no colchão com marcação pessoal.",
+        "Elástico em Tesoura Progressiva: elástico inclinado (permite altura baixa e média ao mesmo tempo) com passagem alternada das pernas estendidas e receção de frente equilibrada.",
+        "Estafeta Cooperativa em Pista Circular: cada trio realiza passagem de testemunho em movimento dentro de um corredor marcado por dois cones."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Corrida reduzida (3–4 passadas), elástico baixo, entrega do testemunho em marcha rápida e zona de chamada ampla sem penalização de pisar linha.",
+        "nivel_2_padrao": "Corrida de balanço curta, chamada a um pé, salto de «tesoura» em elástico médio, lançamento tipo ténis com braço armado e entrega do testemunho em corrida moderada.",
+        "nivel_3_desafio": "Ligação fluida corrida-salto buscando amplitude, lançamento com coordenação de balanço e tronco, e troca rápida de testemunho em velocidade com antecipação."
+      },
+      "cidadania_integrada": {
+        "dominio": "Saúde / Desenvolvimento Pessoal",
+        "tema": "Autossuperação, cooperação em estafetas e espírito desportivo (ENEC 2025)",
+        "sugestao_contexto": "Registar a evolução pessoal (sem comparar com colegas) e valorizar o esforço coletivo numa corrida de estafetas."
+      },
+      "metodologia_ativa": [
+        "Superação de Registos Pessoais",
+        "Estações Técnicas em Rotação",
+        "Visualização de Dados (Gráfico de Evolução Pessoal)"
+      ],
+      "criterios_evidencia": [
+        "O aluno faz chamada a um pé após corrida de balanço e cai equilibrado a dois pés no colchão (comprimento)?",
+        "O aluno transpõe o elástico em salto de «tesoura» com receção equilibrada e lança bola tipo ténis com braço armado à retaguarda?",
+        "O aluno entrega e recebe o testemunho em movimento com segurança numa estafeta?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "ef-1a-motor-basicas",
+          "competencia": "Corrida fluida e receção equilibrada após salto em altura/comprimento de 1.º/2.º Ano",
+          "sinal_falha": "Desequilíbrio na queda após chamada a um pé ou falta de coordenação corrida-salto.",
+          "atividade_recuperacao": "Saltos sucessivos de pequenos obstáculos com chamada a um pé e paragem estável."
+        },
+        {
+          "id": "ef-2a-motor-manipulacao",
+          "competencia": "Lançamento em distância com o braço dominante",
+          "sinal_falha": "Lançamento rígido sem transferência do peso do corpo nem rotação do tronco.",
+          "atividade_recuperacao": "Lançamento parado de lado para o alvo enfatizando a rotação dos ombros e extensão do braço."
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Descoordenação na Chamada / Troca de Testemunho",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 25,
+          "recomendacao": "Reduzir a velocidade da corrida de balanço, trabalhar chamadas rítmicas em arcos no solo e treinar a entrega do testemunho a andar/trotar antes do jogo de estafeta.",
+          "urgencia": "media",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Passos rítmicos marcados com arcos rasos antes do colchão",
+            "Elástico inclinado sem rigor de altura fixa",
+            "Entrega de testemunho com sinal verbal em corredor curto"
+          ],
+          "agrupamento": "4 estações em rotação"
+        },
+        "trigger_risco": {
+          "nome": "Consolidação Técnica de Lançamento e Tesoura",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Focar a preparação do braço armado no lançamento e a coordenação perna de ataque / perna de impulsão na «tesoura».",
+          "urgencia": "baixa",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Lançar para zonas de pontuação crescentes (alvos no solo)",
+            "Registo individual de distância alcançada para autossuperação"
+          ],
+          "agrupamento": "Pares e grupos de 4"
+        },
+        "trigger_ok": {
+          "nome": "Domínio Proficiente — Superação Pessoal e Cooperação",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Propor desafios cooperativos de distância/altura somada pela equipa e estafetas com passagem de testemunho contínua.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Registo em gráfico simples da evolução entre tentativas",
+            "Estafetas com mudanças de direção"
+          ],
+          "agrupamento": "Equipas equilibradas"
+        }
+      }
+    },
+    {
+      "id": "ef-transversal-danca",
+      "titulo": "Atividades Rítmicas Expressivas (3.º e 4.º Anos)",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Atividades Físicas — Atividades Rítmicas Expressivas",
+      "subdominio": "Exploração Rítmica, Movimento a Pares e Criação Coreográfica",
+      "competencia_especifica": "Combinar deslocamentos, movimentos não locomotores e equilíbrios adequados à expressão de motivos ou temas combinados com os colegas e professor, de acordo com a estrutura rítmica e melodia de composições musicais.",
+      "conteudo_dge": "3.º e 4.º Anos: deslocar-se em toda a área nas diferentes formas de locomoção no ritmo dos compassos simples (binário, ternário e quaternário), combinando «lento-rápido», «forte-fraco» e «pausa-contínuo»; saltos de pequena amplitude variando apoios (2-2, 1-2, 2-1, 1-mesmo, 1-outro); equilíbrios em «figura livre» nas pausas; acentuar estímulos musicais dissociando partes do corpo; evoluções de grupo em rodas, linhas, espirais, ziguezague, estrela e quadrado por zonas e níveis do espaço. 4.º Ano: exploração a pares com contacto («conduzir», «facilitar» e «esperar» pelo parceiro) e imitação síncrona; aperfeiçoar frases de movimento em sintonia com a música; criar e apresentar pequenas sequências expressivas individuais, a pares ou grupo com ambiente musical escolhido.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base p. 5 & Anexo 1, pp. 21–23 (Subdomínio Opcional p/ Nível Elevado no 3.º/4.º Anos)",
+      "paseo": [
+        "Sensibilidade estética e artística",
+        "Consciência e domínio do corpo",
+        "Relacionamento interpessoal"
+      ],
+      "tags_pesquisa": [
+        "atividades rítmicas",
+        "dança",
+        "ritmo",
+        "compassos",
+        "expressão corporal",
+        "sequências",
+        "pares",
+        "música",
+        "3.º ano",
+        "4.º ano"
+      ],
+      "inclusao_DL54": "Criar clima seguro sem risos nem críticas, oferecer alternativas de expressão corporal em diversos níveis espaciais (incl. sentado/baixo) e iniciar com tarefas de grupo antes de atuações a pares (DL n.º 54/2018).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "22-28%",
+        "descricao": "Inibição social e estereótipos de género face à dança e expressão corporal; dificuldade em ajustar o ritmo das passadas às mudanças de compasso (ternário/quaternário) e pausas musicais.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Observação pedagógica",
+        "erro_tipico": "Correr fora da pulsação rítmica sem distinguir lento/rápido ou forte/fraco, e evitar o contacto colaborativo («conduzir/esperar») a pares."
+      },
+      "alertas_iave": "Quebrar estereótipos de género e trabalhar o respeito mútuo (ENEC 2025). Embora conste como subdomínio opcional no referencial nacional (elevando para Nível Elevado/Avançado no 3.º/4.º Ano), ganha peso formativo e avaliativo sempre que integrado no plano anual da turma.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Mostra forte inibição ou não acompanha a marcação rítmica básica; tem dificuldade em ajustar formações em grupo ou executar pausas em equilíbrio.",
+        "nivel_proficiente": "Desloca-se com ritmo nos compassos simples, responde a pausas com «figura livre», evolui coordenadamente em formações de grupo e coopera em tarefas a pares.",
+        "nivel_elevado_avancado": "Conduz e adapta o movimento ao parceiro com fluidez, aperfeiçoa frases de movimento em sintonia musical e cria sequências originais expressivas, alcançando o Nível Elevado.",
+        "estatuto_ae2026": "Subdomínio Adicional/Opcional p/ Nível Elevado no 3.º e 4.º Anos (ponderado segundo os critérios de avaliação de escola quando lecionado)"
+      },
+      "estrategia_intervencao": [
+        "Do Coletivo para os Pares: Começar com movimentos livres de toda a turma em simultâneo para diluir a exposição individual.",
+        "Exploração Guiada de Níveis e Qualidades: Trabalhar contrastes («lento-rápido», «forte-fraco», nível baixo/médio/alto) com imagens ou histórias.",
+        "Formações Geométricas Visuais: Marcar rodas, espirais e ziguezagues no chão ou com elásticos/fitas para facilitar as mudanças de formação em grupo.",
+        "Contacto Seguro «Conduzir e Esperar» (4.º Ano): Iniciar com contacto pelas palmas das mãos abertas ou costas com costas com música calma."
+      ],
+      "exercicio_pratico": [
+        "Esculturas nos Compassos: alternar deslocamentos em compassos 2/4, 3/4 e 4/4 (andar, saltitar, deslizar) congelando numa «figura livre» em equilíbrio a cada pausa.",
+        "Espelho Vivo e Marionetas a Pares (4.º Ano): um aluno «conduz» e «facilita» movimentos locomotores e não locomotores enquanto o parceiro segue com as mesmas qualidades.",
+        "Mini-Coreografia Temática em Quarteto: combinar 3 formas de deslocamento, 1 formação (estrela/espiral) e 2 equilíbrios para apresentar ao ritmo de uma música escolhida."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Participação integrada em grande grupo com marcação rítmica vocal/percussão clara, passos simples em compasso binário e criação sem apresentação isolada.",
+        "nivel_2_padrao": "Deslocamentos nos compassos simples com apoios variados, formações de grupo e sequências guiadas a pares com música.",
+        "nivel_3_desafio": "Criação original de sequência expressiva em pequeno grupo integrando condução a pares, mudanças de formação e apresentação à turma."
+      },
+      "cidadania_integrada": {
+        "dominio": "Direitos Humanos / Pluralismo e Diversidade Cultural",
+        "tema": "Igualdade de género e respeito pela expressão cultural (ENEC 2025)",
+        "sugestao_contexto": "Valorizar formas expressivas e danças tradicionais de diferentes culturas (AE Base p. 17) e desconstruir preconceitos de género através da participação igualitária."
+      },
+      "metodologia_ativa": [
+        "Expressão Corporal Guiada",
+        "Trabalho em Espelho e Condução a Pares",
+        "Criação Coreográfica Colaborativa"
+      ],
+      "criterios_evidencia": [
+        "O aluno ajusta os apoios e a velocidade de deslocamento aos compassos simples (binário, ternário, quaternário) e às pausas musicais?",
+        "O aluno coopera com o par («conduzir», «facilitar», «esperar») e nas formações em grupo?",
+        "O aluno cria e executa sequências expressivas com fluidez, respeitando o trabalho dos colegas?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "ef-1a-motor-basicas",
+          "competencia": "Equilíbrio corporal básico e formas elementares de locomoção",
+          "sinal_falha": "Desequilíbrio ao parar numa pausa ou ao combinar saltos de pequena amplitude.",
+          "atividade_recuperacao": "Jogos simples de «estátua» com paragens suaves em equilíbrio estático."
+        },
+        {
+          "id": "ef-transversal-bem-estar",
+          "competencia": "Consciência dos segmentos corporais, respiração e postura",
+          "sinal_falha": "Movimentos rígidos ou incapacidade de dissociar movimentos de braços e pernas.",
+          "atividade_recuperacao": "Aquecimento de tomada de consciência segmentar com música instrumental calma."
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Inibição Elevada ou Desrespeito pelo Ambiente Expressivo",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Trabalhar exclusivamente em grande grupo e danças de roda tradicionais antes de pedir exploração em pequenos grupos; reforçar regras de respeito e valorização mútua.",
+          "urgencia": "media",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Jogos rítmicos coletivos de «estátua» e percussão corporal",
+            "Temas narrativos lúdicos (animais, elementos da natureza)",
+            "Proibição explícita de troça ou comentários depreciativos"
+          ],
+          "agrupamento": "Turma inteira sem destaques individuais"
+        },
+        "trigger_risco": {
+          "nome": "Ajuste aos Compassos e Trabalho a Pares",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Usar marcação clara (tamborim/palmas) para treinar «lento-rápido» e variações de apoios (um-dois, dois-dois) antes de passar à criação de sequências.",
+          "urgencia": "baixa",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Prática prévia com batimento rítmico vocalizado",
+            "Guiões visuais com cartas de formações e equilíbrios"
+          ],
+          "agrupamento": "Pares e quartetos"
+        },
+        "trigger_ok": {
+          "nome": "Nível Elevado — Criação e Apresentação Coreográfica",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Orientar grupos na escolha de músicas, composição de frases de movimento com formas culturais diversas e partilha positiva na turma.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Projeto interdisciplinar com Educação Artística (Dança/Música)",
+            "Feedback construtivo entre grupos"
+          ],
+          "agrupamento": "Pequenos grupos de 4 a 6 alunos"
+        }
+      }
+    },
+    {
+      "id": "ef-3a4a-patinagem",
+      "titulo": "Patinagem e Deslize em Skate (1.º ao 4.º Anos)",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Atividades Físicas — Patinagem",
+      "subdominio": "Equilíbrio, Deslize, Curvas, Travagens e Skate",
+      "competencia_especifica": "Patinar com equilíbrio e segurança, ajustando as ações corporais para orientar o deslocamento com intencionalidade e oportunidade na realização de percursos variados e no deslize sobre «skate».",
+      "conteudo_dge": "1.º e 2.º Anos (Deslocamentos e Equilíbrios): marchar sobre patins; recuperar equilíbrio ou «fechar» para sentar/rolar sem apoiar mãos; deslizar de cócoras elevando-se; deslizar num patim e com impulso alternado; curvar pés paralelos; travar em «T» (2.º); deslizar sentado, ventral ou em pé sobre «skate». 3.º e 4.º Anos (Subdomínio Opcional Patinagem): arrancar para a frente, esquerda e direita com inclinação coordenada; deslizar sobre um apoio («Quatro»); deslizar para trás com patins paralelos e desenhando círculos (afastar/juntar pontas e calcanhares); curvar com cruzamento de pernas; travar de lado (patins paralelos) ou após deslize para trás usando o travão; realizar «meia-volta» em movimento; deslizar sobre «skate» com mudanças de direção e curvas.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base p. 5 & Anexo 1, pp. 6–8, 20–21 (Subdomínio Opcional p/ Nível Elevado no 3.º/4.º Anos)",
+      "paseo": [
+        "Consciência e domínio do corpo",
+        "Desenvolvimento pessoal e autonomia",
+        "Bem-estar, saúde e ambiente"
+      ],
+      "tags_pesquisa": [
+        "patinagem",
+        "patins",
+        "skate",
+        "travar em T",
+        "deslizar",
+        "cruzamento de pernas",
+        "meia-volta",
+        "equilíbrio",
+        "segurança"
+      ],
+      "inclusao_DL54": "Exigir capacete e proteções de pulsos/joelhos/cotovelos, iniciar sobre relva sintética ou tapetes de proteção para reduzir o deslize inicial, e fornecer apoio móvel ou parede segura (DL n.º 54/2018).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "25-35%",
+        "descricao": "Tendência a estender os braços para trás ao desequilibrar-se e tentar travar com as mãos no chão; receio no deslize para trás e na inclinação lateral da travagem de lado ou cruzamento.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Observação pedagógica",
+        "erro_tipico": "Patinar com os joelhos rígidos e tronco inclinado à retaguarda ou colocar as mãos abertas no solo durante quedas."
+      },
+      "alertas_iave": "Segurança absoluta obrigatória: antes do primeiro deslize, ensinar a cair com segurança («agachar, fechar e sentar de lado sem esticar os braços») e verificar o ajuste do capacete e travões.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Mantém-se em pé com apoio próximo; desloca-se apenas por marcha hesitante sem deslizar em equilíbrio nem dominar a travagem controlada.",
+        "nivel_proficiente": "Arranca, desliza para a frente em equilíbrio (cócoras e um apoio), realiza curvas seguras e executa travagem controlada (em «T» ou com travão) cumprindo regras de segurança.",
+        "nivel_elevado_avancado": "Domina deslizes para trás, «Quatro», curvas com cruzamento de pernas, travagem de lado e «meia-volta» em percurso fluido (e deslize com curvas em skate), elevando o desempenho global para Nível Avançado.",
+        "estatuto_ae2026": "Destrezas de patins/skate no 1.º/2.º Anos (Anexo 1 pp. 6–8); Subdomínio Opcional para Nível Elevado no 3.º/4.º Anos (pp. 20–21)"
+      },
+      "estrategia_intervencao": [
+        "Aula Zero em Tapetes / Relvado: Vestir patins, treinar posição base («joelhos fletidos, mãos à frente dos joelhos») e quedas seguras sem deslize descontrolado.",
+        "Progressão do Apoio Único: Deslizar de cócoras após pequeno impulso → elevar-se mantendo patins paralelos → experimentar figura «Quatro» por 2 segundos.",
+        "Percursos com Sinais Visuais de Travagem: Marcar zonas vermelhas no chão para praticar travagem em «T», uso do travão ou travagem de lado em espaço controlado.",
+        "Estação Complementar de Skate Seguro: Iniciar sentado/deitado ventral em prancha (1.º/2.º) antes de passar à posição bípede com mudanças de direção (3.º/4.º)."
+      ],
+      "exercicio_pratico": [
+        "Posição do Pequeno Esquilo e Queda Segura: marchar no lugar fletindo joelhos; ao sinal, baixar a bacia, «fechar» o corpo e sentar suavemente nos colchões sem apoiar mãos.",
+        "Circuito dos Cones e Túnel: arrancar em «V»/lateral, deslizar em «Quatro» entre duas linhas, contornar 4 cones em curva paralela (ou cruzamento) e travar no retângulo final.",
+        "Slalom em Skate Seguro: deslizar sentado ou em pé após pequeno impulso entre cones amplos mantendo o equilíbrio."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Treino sobre passadeiras antiderrapantes ou junto a corrimão/parede acolchoada; marcha controlada e deslize de cócoras com apoio de par ou cone de treino.",
+        "nivel_2_padrao": "Arranque e deslize alternado, curvas com patins paralelos, travagem em «T» ou travão em espaço definido e deslize reto em skate.",
+        "nivel_3_desafio": "Deslize para trás em círculos, figura «Quatro» prolongada, cruzamento de pernas em curva, «meia-volta» em movimento, travagem de lado e percurso sinuoso em skate."
+      },
+      "cidadania_integrada": {
+        "dominio": "Risco e Segurança Rodoviária",
+        "tema": "Prevenção de acidentes, uso de equipamento de proteção e respeito pelos limites do espaço (ENEC 2025)",
+        "sugestao_contexto": "Valorizar a utilização obrigatória de capacete e proteções e antecipar trajetórias dos colegas para evitar colisões."
+      },
+      "metodologia_ativa": [
+        "Progressão em Superfícies Graduadas",
+        "Circuitos de Destrezas Seguras",
+        "Modelagem de Quedas e Equilíbrio"
+      ],
+      "criterios_evidencia": [
+        "O aluno utiliza equipamento de proteção corretamente e recupera o equilíbrio fletindo os joelhos (ou cai sem apoiar as mãos)?",
+        "O aluno desliza sobre um apoio («Quatro» / alternado) e realiza curvas sem perder o controlo?",
+        "O aluno trava de forma intencional e segura dentro do espaço definido?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "ef-1a-motor-basicas",
+          "competencia": "Equilíbrio dinâmico e quedas voluntárias amortecidas sem apoiar as mãos",
+          "sinal_falha": "Quedas descontroladas para trás ou reflexo rígido de estender os punhos ao cair.",
+          "atividade_recuperacao": "Prática sem patins de agachamento profundo e rolamentos de amortecimento em colchão."
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Instabilidade Constante e Medo de Cair nos Patins",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 25,
+          "recomendacao": "Regressar à zona de tapetes/relvado sem atrito baixo, treinar posição base de cócoras com mãos nos joelhos e repetir o exercício de queda controlada lateral.",
+          "urgencia": "alta",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Deslize assistido em pares (um aluno sem patins puxa suavemente pelos cotovelos)",
+            "Uso obrigatório de todas as proteções verificadas pelo docente",
+            "Passagem prévia por skate sentado/ventral para confiança"
+          ],
+          "agrupamento": "Pares com apoio ou circuito em área fechada"
+        },
+        "trigger_risco": {
+          "nome": "Consolidação de Travagens e Curvas",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Dedicar 15 minutos da aula a travagens em «T» e de lado com metas de paragem suaves antes dos jogos de perseguição em patins.",
+          "urgencia": "media",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Estações de travagem progressiva com velocidade baixa",
+            "Prática guiada de cruzamento de pernas em curva ampla"
+          ],
+          "agrupamento": "Grupos por nível de fluidez"
+        },
+        "trigger_ok": {
+          "nome": "Nível Elevado — Percursos Dinâmicos e Jogos em Patins",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Integrar «meia-volta», deslize para trás e estafetas cooperativas em patins ou percursos técnicos em skate.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Circuitos mistos combinando curvas, travagens e transporte de objetos",
+            "Jogos de perseguição controlados com regras estritas de velocidade"
+          ],
+          "agrupamento": "Turma organizada em corredores seguros"
+        }
+      }
+    },
+    {
+      "id": "ef-1c-natureza-ciclismo",
+      "titulo": "Atividades na Natureza e Ciclismo (1.º ao 4.º Anos)",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Atividades Físicas — Atividades na Natureza",
+      "subdominio": "Ciclismo, Mobilidade Ativa, Segurança Rodoviária e Percursos na Natureza",
+      "competencia_especifica": "Escolher e realizar habilidades apropriadas em percursos na natureza ou ciclismo, de acordo com as características do terreno e os sinais de orientação e trânsito, colaborando com os colegas e respeitando segurança e ambiente.",
+      "conteudo_dge": "Ciclismo (1.º–4.º Anos): transportar e estacionar bicicleta protegendo a corrente; ajustar altura do selim/quadro à estatura; verificar capacete ajustado, pressão de pneus, travões e luzes/refletores (3.º/4.º); comportamentos de defesa (avisar sonoro/visualmente abrandar/parar/virar/ultrapassar, verificar esquerda e retaguarda, 3 pontos de contacto e posicionamento na via). Destrezas em percurso: montar/desmontar em segurança; arrancar em linha reta num corredor de 25 cm (2 m); slalom em 5 cones (1,5 m); pedalar retirando alternadamente uma mão do guiador (1.º/2.º); passar sob fasquia (1 m / 1,10 m); olhar para trás identificando sinais (3.º/4.º); transportar bidão a 30 cm (3.º/4.º); curva apertada em círculo de 2,5 m; travagem no retângulo 2×1 m. Percursos na Natureza (3.º/4.º Anos): interpretar sinais no percurso e no mapa em mata/bosque/parque colaborando em equipa.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base p. 5, ENEC p. 21 & Anexo 1, pp. 24–27 (Subdomínio Opcional p/ Nível Elevado)",
+      "paseo": [
+        "Bem-estar, saúde e ambiente",
+        "Desenvolvimento pessoal e autonomia",
+        "Saber científico, técnico e tecnológico"
+      ],
+      "tags_pesquisa": [
+        "ciclismo",
+        "bicicleta",
+        "mobilidade ativa",
+        "segurança rodoviária",
+        "capacete",
+        "slalom",
+        "percursos na natureza",
+        "orientação",
+        "mapa",
+        "sustentabilidade"
+      ],
+      "inclusao_DL54": "Dispor de bicicletas sem pedais (equilíbrio) ou de apoio adaptado para alunos em iniciação, garantir espaço plano e seco delimitado, e organizar equipas cooperativas nos percursos de orientação (DL n.º 54/2018).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "20-30%",
+        "descricao": "Oscilações laterais acentuadas ao arrancar ou retirar uma mão para sinalizar manobra, esquecimento de observar a retaguarda antes do arranque e travagem brusca apenas com o travão dianteiro.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Programa Mobilidade Ciclável",
+        "erro_tipico": "Sair da fila ou parar abruptamente no meio da pista sem avisar atrás, ou tentar travar com o pé no chão em vez de acionar ambos os travões progressivamente."
+      },
+      "alertas_iave": "Controlo prévio obrigatório («Regra M» ou verificação de segurança antes de montar: capacete apertado, travões afinados, pneus cheios e altura correta do selim). Garantir perímetro vedado livre de veículos.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Ainda necessita de apoio para arrancar em equilíbrio ou sai com frequência do corredor/slalom colocando o pé no solo; esquece verificação de segurança e sinais manuais.",
+        "nivel_proficiente": "Prepara bicicleta e capacete com segurança, arranca e trava no retângulo 2×1 m, cumpre o slalom e percursos simples mantendo contacto em 3 pontos e respeitando sinais/colegas.",
+        "nivel_elevado_avancado": "Domina com segurança e reduzidas oscilações destrezas técnicas avançadas (olhar pelo lado esquerdo para trás mantendo trajetória, transporte de bidão, círculo 2,5 m) ou lidera a leitura de mapa/sinais em percurso na natureza.",
+        "estatuto_ae2026": "Subdomínio Adicional (conta para Nível Elevado no 1.º/2.º Anos em alternativa a Jogos, e Subdomínio Opcional p/ Nível Elevado no 3.º/4.º Anos)"
+      },
+      "estrategia_intervencao": [
+        "Checklist de Segurança Antes de Pedalar: Ensinar cada aluno a verificar o «V» das correias do capacete, dois dedos entre a testa e a aba, pressão dos pneus e teste dos travões.",
+        "Progressão do Corredor Reto e Olhar Lateral: Começar no corredor largo antes de passar ao corredor de 25 cm e ao exercício «quantos dedos levanta o professor?» (3.º/4.º Anos).",
+        "Circuitos com Distância de 5 Metros entre Estações: Respeitar rigorosamente o espaçamento do Anexo 1 (pp. 25–26) para garantir tempo de reação entre destrezas.",
+        "Orientação Cooperativa no Recreio / Parque: Iniciar leitura simples de símbolos e pontos cardeais no pátio da escola antes de sair para mata ou parque natural."
+      ],
+      "exercicio_pratico": [
+        "Estação Oficina Segura e Arranque 2h: regular selim, estacionar pela roda/encosto (corrente para cima no chão), colocar pedal às 2 horas, verificar esquerda/retaguarda e arrancar em linha reta.",
+        "Circuito Técnico do Anexo 1: corredor 25 cm → slalom 5 cones (1,5 m) → passar sob fasquia (1,00–1,10 m) ou pegar/pousar bidão a 30 cm → travagem exata no retângulo 2×1 m.",
+        "Caça aos Marcos na Natureza (3.º/4.º Anos): em equipas de 3, seguir mapa simples da escola/parque interpretando sinais informativos, mantendo direção de regresso e preservação ambiental."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Bicicleta de equilíbrio (sem pedais) ou selim baixo (pés tocam no chão), corredor largo (50 cm), slalom espaçado e percurso de orientação acompanhado por mapa pictográfico.",
+        "nivel_2_padrao": "Percurso completo do ano respetivo em espaço plano e seco cumprindo verificação de segurança, sinais manuais/sonoros, slalom e travagem controlada no retângulo 2×1 m.",
+        "nivel_3_desafio": "Percurso contínuo 3.º/4.º com curva apertada (2,5 m), olhar pelo ombro esquerdo identificando sinais, transporte de bidão a 30 cm e orientação autónoma por pontos de referência."
+      },
+      "cidadania_integrada": {
+        "dominio": "Risco e Segurança Rodoviária / Desenvolvimento Sustentável",
+        "tema": "Mobilidade ciclável ativa, prevenção rodoviária e respeito ambiental (ENEC 2025, p. 21)",
+        "sugestao_contexto": "Identificar sinais de trânsito e pictogramas de segurança, compreender a bicicleta como transporte sustentável e deixar o percurso natural limpo sem resíduos."
+      },
+      "metodologia_ativa": [
+        "Simulação Rodoviária Segura em Circuito",
+        "Aprendizagem Cooperativa na Natureza",
+        "Checklist Autónoma de Segurança"
+      ],
+      "criterios_evidencia": [
+        "O aluno ajusta e verifica corretamente o capacete, travões, selim e adota comportamentos defensivos antes e durante o percurso?",
+        "O aluno mantém estabilidade no corredor, slalom, curva, sinalização manual/olhar à retaguarda e trava dentro do retângulo 2×1 m?",
+        "O aluno interpreta sinais simples num percurso na natureza respeitando a equipa e a preservação do ambiente?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "ef-1a-motor-basicas",
+          "competencia": "Equilíbrio postural básico, coordenação motora global e orientação espacial",
+          "sinal_falha": "Incapacidade de manter o alinhamento do tronco ou distinguir esquerda/direita em movimento.",
+          "atividade_recuperacao": "Prática prévia em bicicleta de equilíbrio sem pedais e jogos de orientação esquerda/direita parados."
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Falta de Controlo da Bicicleta ou Desrespeito por Segurança",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Pausar o circuito completo; trabalhar equilíbrio e travagem progressiva (travão traseiro + dianteiro) em corredor largo com bicicleta de selim baixo ou sem pedais.",
+          "urgencia": "alta",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Revisão individual do ajuste do capacete e altura do selim",
+            "Treino específico de arranque com pé às 2h e desmontagem controlada",
+            "Proibição temporária de ultrapassagens em pista"
+          ],
+          "agrupamento": "Grupos reduzidos com partida cronometrada por intervalo seguro"
+        },
+        "trigger_risco": {
+          "nome": "Estabilização na Sinalização e Curvas Apertadas",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Treinar manter trajetória reta durante 2–3 metros ao retirar uma mão ou olhar pelo ombro esquerdo antes de unir todas as estações num circuito.",
+          "urgencia": "media",
+          "duracao_estimada": "2 aulas",
+          "estrategias": [
+            "Exercício parado e depois em trote suave de olhar pelo ombro esquerdo",
+            "Curvas em 8 largas antes do círculo de 2,5 m"
+          ],
+          "agrupamento": "Estações espaçadas a ≥ 5 metros"
+        },
+        "trigger_ok": {
+          "nome": "Nível Elevado — Literacia Ciclável e Orientação na Natureza",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Dinamizar simulações de cruzamentos/sinais de trânsito no recreio e percursos de equipa na natureza interpretando mapas e normas ecológicas.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Circuitos completos com sinais de trânsito e prioridades",
+            "Saída pedagógica orientada com mapa da área local"
+          ],
+          "agrupamento": "Equipas cooperativas de 3 a 4 alunos"
+        }
+      }
+    },
+    {
+      "id": "ef-2a4a-natacao",
+      "titulo": "Natação e Literacia Aquática — Programa «À prova de Água» (2.º ao 4.º Anos)",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Atividades Físicas — Natação",
+      "subdominio": "Adaptação Lúdica ao Meio Aquático, Respiração, Flutuação e Quedas Acidentais",
+      "competencia_especifica": "Deslocar-se com confiança, prazer e segurança no meio aquático (piscina com pé), coordenando a respiração com a flutuação, imersão com olhos abertos, ações propulsivas e resposta segura a quedas acidentais.",
+      "conteudo_dge": "2.º, 3.º e 4.º Anos (em piscina com pé, situação de exercício/jogo com objetos flutuantes e submersos): coordenar inspiração curta e expiração completa ativa/prolongada só pela boca, só pelo nariz e por ambas as vias (com e sem apoios); flutuar em equilíbrio vertical e horizontal (facial e dorsal) combinando sequências com movimentos da cabeça e respiração; mergulhar abrindo os olhos para tarefas simples a várias profundidades; deslocar-se em flutuação coordenando pernas, braços e respiração (transportar/passar objetos); saltar para a piscina de posições variadas, apanhar objeto no fundo e voltar à flutuação; simulação de quedas acidentais (Nível 1 do Programa «À prova de Água»).",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base pp. 6, 13, ENEC p. 21 & Anexo 1, p. 28 (Subdomínio Opcional 2.º–4.º Anos)",
+      "paseo": [
+        "Consciência e domínio do corpo",
+        "Bem-estar, saúde e ambiente",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "tags_pesquisa": [
+        "natação",
+        "meio aquático",
+        "literacia aquática",
+        "à prova de água",
+        "respiração aquática",
+        "flutuação",
+        "mergulho",
+        "quedas acidentais",
+        "segurança na água"
+      ],
+      "inclusao_DL54": "Respeitar o ritmo individual de imersão facial (nunca submergir à força), usar flutuadores progressivos apenas como andaime temporário, garantir óculos de natação ajustados se necessário e apoio próximo do docente em piscina com pé (DL n.º 54/2018).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "20-30%",
+        "descricao": "Apneia bloqueada (prender a respiração em vez de expirar ativamente na água), fechar os olhos e limpar o rosto de imediato após imersão, ou rigidez cervical na flutuação dorsal.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Programa «À prova de Água»",
+        "erro_tipico": "Levantar a cabeça bruscamente tentando respirar antes de expirar dentro de água, ou entrar em pânico ao perder temporariamente o contacto dos pés no fundo."
+      },
+      "alertas_iave": "Prioridade absoluta na segurança aquática (piscina sempre com pé nesta etapa, regras de entrada/borda e supervisão dupla). Valorizar a literacia aquática como competência de cidadania e sobrevivência (ENEC 2025, p. 21).",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Mostra receio em molhar o rosto ou expirar na água; depende permanentemente da borda ou de flutuadores para manter a flutuação horizontal.",
+        "nivel_proficiente": "Coordena inspiração curta e expiração prolongada (boca/nariz), flutua autonomamente em posições vertical e horizontal (facial/dorsal) e desloca-se em piscina com pé apanhando objetos.",
+        "nivel_elevado_avancado": "Combina transições fluidas entre flutuação vertical-horizontal e facial-dorsal, abre os olhos em imersão, salta de apoios variados e executa com serenidade a simulação de queda acidental (Nível 1 «À prova de Água»).",
+        "estatuto_ae2026": "Subdomínio Opcional (conta para Nível Elevado no 2.º, 3.º e 4.º Anos em escolas com acesso a piscina)"
+      },
+      "estrategia_intervencao": [
+        "Jogos Lúdicos de Expiração Progressiva: «Fazer bolhinhas» com boca à superfície → nariz na água → imersão completa abrindo os olhos para contar dedos submersos.",
+        "Descobrir o Equilíbrio Dorsal e Facial («Estrela do Mar»): Aprender a relaxar a cabeça e orelhas na água para sentir a sustentação antes de acrescentar batimento de pernas.",
+        "Transições de Eixos Corporais: Treinar rotação calma de dorsal → facial → vertical («colocar os pés em segurança no fundo») antes dos saltos.",
+        "Simulação Contextualizada «À prova de Água» (Nível 1): Trabalhar queda lateral controlada, recuperação à superfície, flutuação calma e orientação até à borda."
+      ],
+      "exercicio_pratico": [
+        "Caça ao Tesouro Submerso: em piscina com pé, expirar pelo nariz e boca enquanto abre os olhos para identificar e apanhar argolas coloridas no fundo.",
+        "Sequência Estrela Giratória: partir de apoio na borda para flutuação facial → rodar para dorsal → voltar à vertical e recuperar o apoio no fundo em equilíbrio.",
+        "Simulação de Queda Segura (Nível 1): entrar na água de forma inesperada (sentado ou de lado em zona segura), orientar-se visualmente, flutuar e deslocar-se com calma até à escada/borda."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Zona mais rasa junto à borda/escada, jogos de expiração à superfície com esponjas/copos e flutuação horizontal com apoio leve nas mãos do professor ou placa.",
+        "nivel_2_padrao": "Expiração completa boca/nariz, flutuação facial e dorsal autónoma, imersão com olhos abertos e deslocamentos simples com objetos flutuantes.",
+        "nivel_3_desafio": "Sequências completas vertical-horizontal e facial-dorsal coordenadas com a respiração, saltos de posições variadas apanhando objeto no fundo e resposta serena de queda acidental."
+      },
+      "cidadania_integrada": {
+        "dominio": "Risco e Segurança / Saúde",
+        "tema": "Literacia aquática e prevenção de afogamento (ENEC 2025, p. 21)",
+        "sugestao_contexto": "Reconhecer comportamentos seguros em piscinas/praias (não correr na borda, não mergulhar sem verificar profundidade) e saber reagir com calma perante uma queda acidental na água."
+      },
+      "metodologia_ativa": [
+        "Adaptação Lúdica Progressiva",
+        "Aprendizagem por Descoberta da Flutuação",
+        "Simulação de Segurança Aquática"
+      ],
+      "criterios_evidencia": [
+        "O aluno coordena inspiração curta e expiração prolongada pela boca e nariz em situações simples?",
+        "O aluno flutua em equilíbrio vertical e horizontal (facial e dorsal) e abre os olhos em imersão para apanhar objetos?",
+        "O aluno responde com segurança e calma na simulação de queda acidental (Nível 1 «À prova de Água»)?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "ef-transversal-bem-estar",
+          "competencia": "Controlo voluntário da respiração (inspiração/expiração) e capacidade de relaxamento corporal",
+          "sinal_falha": "Respiração acelerada por ansiedade ou rigidez muscular severa ao entrar na água.",
+          "atividade_recuperacao": "Exercícios respiratórios de inspiração curta e sopro prolongado fora e à borda da água antes da imersão."
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Receio de Imersão Facial e Bloqueio Respiratório",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Trabalhar exclusivamente em piscina com pé junto à borda com jogos lúdicos de sopro à superfície («soprar a bola de ping-pong») sem forçar a entrada da cabeça.",
+          "urgencia": "alta",
+          "duracao_estimada": "2 a 3 sessões",
+          "estrategias": [
+            "Jogos de molhar queixo, boca e bochechas progressivamente",
+            "Óculos de natação como elemento de segurança para abrir os olhos",
+            "Recuperação repetida da posição horizontal para pé no fundo"
+          ],
+          "agrupamento": "Subgrupo em zona rasa (máx. 6 alunos)"
+        },
+        "trigger_risco": {
+          "nome": "Coordenação Respiração-Propulsão e Sequências de Flutuação",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Praticar transições lentas vertical-horizontal-dorsal e deslocamentos com transporte de objetos flutuantes ritmando a expiração subaquática.",
+          "urgencia": "media",
+          "duracao_estimada": "2 sessões",
+          "estrategias": [
+            "Deslocamentos curtos alternando rotação respiratória",
+            "Uso de prancha apenas como apoio intermitente"
+          ],
+          "agrupamento": "Grupos de nível homogéneo na piscina"
+        },
+        "trigger_ok": {
+          "nome": "Nível Elevado — Autonomia Aquática e «À prova de Água»",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Consolidar saltos de diferentes apoios com recuperação de objeto no fundo e cenários variados de queda acidental em segurança.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Circuitos aquáticos combinando mergulho, transporte e flutuação",
+            "Autoproteção aquática (Nível 1 completo)"
+          ],
+          "agrupamento": "Piscina com pé / circuito de habilidades"
+        }
+      }
+    },
+    {
+      "id": "ef-transversal-bem-estar",
+      "titulo": "Aptidão Física (Pré-FITescola), Saúde e Regulação Emocional (1.º ao 4.º Anos)",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Aptidão Física, Pré-FITescola e Bem-Estar",
+      "subdominio": "Capacidades Condicionais/Coordenativas, Hábitos Saudáveis e Retorno à Calma",
+      "competencia_especifica": "Elevar o nível funcional das capacidades condicionais e coordenativas monitorizadas no programa Pré-FITescola, regular emoções e postura pelo movimento e compreender a importância da atividade física e alimentação para a saúde.",
+      "conteudo_dge": "Objetivos comuns e bateria oficial PREFITescola (FMH / DGE & AE Base p. 6): desenvolver a resistência geral, velocidade, flexibilidade, controlo de postura, equilíbrio dinâmico, orientação espacial, ritmo e agilidade, monitorizados através dos 5 testes práticos — Vaivém 20 m (aptidão aeróbia, 1 tentativa), Vaivém 4×10 m (agilidade/velocidade em segundos, melhor de 2 tentativas), Transferências Laterais (equilíbrio postural em 20 s, melhor de 2 tentativas), Saltos Laterais a pés juntos (coordenação em 15 s, melhor de 2 tentativas) e Impulsão Horizontal (força explosiva em cm, melhor tentativa). Em articulação com a Saúde (ENEC pp. 20–21): atividade física regular, alimentação saudável e retorno à calma.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base pp. 6, 17–21 — PREFITescola (FMH/DGE) & ENEC 2025",
+      "paseo": [
+        "Bem-estar, saúde e ambiente",
+        "Consciência e domínio do corpo",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "tags_pesquisa": [
+        "pré-fitescola",
+        "prefitescola",
+        "vaivém",
+        "4x10m",
+        "transferências laterais",
+        "saltos laterais",
+        "impulsão horizontal",
+        "aptidão física",
+        "resistência",
+        "velocidade",
+        "flexibilidade",
+        "postura",
+        "agilidade",
+        "saúde",
+        "bem-estar",
+        "retorno à calma",
+        "respiração"
+      ],
+      "inclusao_DL54": "Utilizar o PREFITescola estritamente como monitorização formativa do progresso pessoal (nunca como nota sumativa ou comparação pública, mantendo composição corporal/IMC apenas no portal oficial por prudência RGPD), adaptando distâncias e ritmos (DL n.º 54/2018).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "20-25%",
+        "descricao": "Cansaço precoce por falta de gestão de ritmo na resistência, rigidez postural/flexibilidade reduzida e dificuldade em abrandar o nível de ativação ou ansiedade no regresso à sala de aula.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026) & Estudos de Saúde Escolar",
+        "erro_tipico": "Arrancar em velocidade máxima na corrida de resistência esgotando em 30 segundos, ou prender a respiração durante alongamentos e exercícios de força postural."
+      },
+      "alertas_iave": "O registo no Pré-FITescola serve para diagnosticar (Outubro) e acompanhar evolução (Maio) das 8 capacidades oficiais, devendo sempre ser acompanhado por feedback positivo, nunca por exposição punitiva.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Encontra-se abaixo da zona saudável em várias capacidades condicionais/coordenativas ou apresenta elevada agitação e dificuldade em regular postura e respiração no retorno à calma.",
+        "nivel_proficiente": "Mantém nível funcional adequado nas 8 capacidades do Pré-FITescola, gere o esforço com ritmo regular e participa com autonomia nos exercícios de postura, flexibilidade e relaxamento.",
+        "nivel_elevado_avancado": "Demonstra elevada evolução pessoal entre o diagnóstico inicial e final nas capacidades motoras, aplica estratégias autónomas de regulação emocional e promove hábitos saudáveis na turma.",
+        "estatuto_ae2026": "Objetivos Comuns Transversais a Todas as Áreas — Monitorização Formativa Pré-FITescola (Base, p. 6)"
+      },
+      "estrategia_intervencao": [
+        "Monitorização Formativa Outubro → Maio (PREFITescola FMH/DGE): Registar os 5 testes oficiais (Vaivém 20 m em percursos, 4×10 m em segundos, Transferências Laterais 20 s, Saltos Laterais 15 s e Impulsão Horizontal em cm) em folha formativa separada da nota sumativa.",
+        "Ritmo Constante vs. Velocidade Máxima: Ensinar a «corrida em conversa» (correr ao ritmo em que ainda se consegue dizer uma frase curta) preparando progressivamente o Vaivém 20 m.",
+        "Rotinas de Retorno à Calma (3–5 minutos finais): Combinar respiração diafragmática, posturas suaves de alongamento («estrela no colchão») e reflexão breve («Como está o teu batimento agora?»).",
+        "Articulação com Saúde e Alimentação (ENEC): Relacionar hidratação (água vs. refrigerantes) e lanches equilibrados com a energia para brincar e praticar desporto."
+      ],
+      "exercicio_pratico": [
+        "Circuito PREFITescola em Estações (Protocolo Oficial): Transferências Laterais sobre 2 placas em 20 s (melhor de 2 tentativas); Saltos Laterais a pés juntos durante 15 s (melhor de 2); Impulsão Horizontal parada em cm; Vaivém 4×10 m em segundos (melhor de 2).",
+        "Vaivém 20 m Lúdico e Progressivo: corrida contínua em 20 m ao ritmo dos sinais sonoros (1 tentativa oficial após aquecimento e familiarização) comparando cada aluno apenas consigo próprio.",
+        "Retorno à Calma — Respiração da Abelha e Soltar o Corpo: agitar suavemente braços e pernas durante 15 s para libertar tensão seguido de 4 ciclos lentos de inspiração nasal e expiração sonora suave."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Alternar corrida suave com marcha (ex.: 30 s corrida / 30 s marcha) sem cronómetro público; posições de flexibilidade sentadas e retorno à calma guiado verbalmente.",
+        "nivel_2_padrao": "Cumprimento das estações do Pré-FITescola com ritmo autogerido, posturas alinhadas e participação nas rotinas de respiração e alongamento.",
+        "nivel_3_desafio": "Autorregulação precisa de ritmo por patamares, autoavaliação em gráfico da própria evolução Outubro-Maio e condução de 2 minutos de alongamentos para a turma."
+      },
+      "cidadania_integrada": {
+        "dominio": "Saúde",
+        "tema": "Estilo de vida ativo, bem-estar emocional e alimentação saudável (ENEC 2025, pp. 20–21)",
+        "sugestao_contexto": "Compreender como o movimento regular fortalece o coração, melhora o humor, ajuda a acalmar a ansiedade e se articula com sono e alimentação saudável."
+      },
+      "metodologia_ativa": [
+        "Monitorização Formativa Individualizada (Pré-FITescola)",
+        "Regulação Corporal e Respiratória",
+        "Diálogo Reflexivo sobre Saúde"
+      ],
+      "criterios_evidencia": [
+        "O aluno gere o próprio ritmo em tarefas de resistência e mostra evolução ou empenho nas capacidades do Pré-FITescola?",
+        "O aluno adota posturas seguras e consegue baixar a agitação nas rotinas de respiração e retorno à calma?",
+        "O aluno reconhece a relação entre atividade física regular, hidratação, alimentação saudável e bem-estar?"
+      ],
+      "pre_requisitos": [],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Baixa Tolerância ao Esforço ou Desregulação Emocional Pós-Aula",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Incluir micro-pausas de hidratação e respiração controlada a meio da aula, usar intervalos curtos de esforço contínuo lúdico e consolidar os 4 minutos finais de retorno à calma.",
+          "urgencia": "media",
+          "duracao_estimada": "Contínuo (todas as aulas)",
+          "estrategias": [
+            "Alternância corrida/marcha sem comparação entre pares",
+            "Cartões visuais de autorregulação de batimento cardíaco e respiração",
+            "Alongamentos lúdicos em grupo no colchão"
+          ],
+          "agrupamento": "Turma inteira / acompanhamento individual pontual"
+        },
+        "trigger_risco": {
+          "nome": "Desenvolvimento Coordenativo e Postural (Pré-FITescola)",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Integrar nos 10 minutos de ativação geral jogos rápidos de agilidade, reação a cores/apitos, equilíbrio dinâmico e mobilidade articular.",
+          "urgencia": "baixa",
+          "duracao_estimada": "3 semanas (aquecimentos)",
+          "estrategias": [
+            "Aquecimentos temáticos focados em agilidade e orientação espacial",
+            "Auto-registo visual simples de evolução entre momentos"
+          ],
+          "agrupamento": "Estações de aquecimento"
+        },
+        "trigger_ok": {
+          "nome": "Zona Saudável — Hábitos Ativos Sustentados",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Manter monitorização comparativa Outubro-Maio no Pré-FITescola e desafiar a turma a planear pausas ativas breves para os intervalos e sala de aula.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Gráfico anónimo de turma de % em Zona Saudável",
+            "Ligação interdisciplinar com Estudo do Meio (Sistemas do Corpo e Saúde)"
+          ],
+          "agrupamento": "Turma inteira"
+        }
+      }
+    },
+    {
+      "id": "ef-transversal-inclusao",
+      "titulo": "Educação Inclusiva e Adaptação Curricular em EF (DL n.º 54/2018)",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Inclusão e Diferenciação Pedagógica (DL n.º 54/2018)",
+      "subdominio": "Medidas Universais, Seletivas e Adicionais de Participação Ativa",
+      "competencia_especifica": "Garantir o acesso efetivo e a participação ativa, segura e significativa de todos os alunos nas aulas de Educação Física através do Desenho Universal para a Aprendizagem (DUA) e das medidas do Decreto-Lei n.º 54/2018.",
+      "conteudo_dge": "Princípios da Educação Inclusiva e Especificidade/Diferenciação Pedagógica (AE Base pp. 2, 7–8, 17–18): usar múltiplos meios de apresentação (pistas visuais, demonstração, sinais táteis/auditivos), ajustar espaços, materiais e regras para alunos com dificuldades motoras, sensoriais, cognitivas, PHDA, asma ou mobilidade reduzida, e aplicar o estilo de ensino recíproco envolvendo colegas com diferentes níveis de aprendizagem.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base pp. 2, 7–8, 17–18 & Decreto-Lei n.º 54/2018",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Consciência e domínio do corpo"
+      ],
+      "tags_pesquisa": [
+        "inclusão",
+        "dl 54/2018",
+        "dua",
+        "adaptação",
+        "participação",
+        "medidas universais",
+        "medidas seletivas",
+        "mobilidade reduzida",
+        "ensino recíproco"
+      ],
+      "inclusao_DL54": "Aplica diretamente o art.º 8.º (acomodações no espaço, tempo e material), art.º 9.º (percursos adaptados e apoio tutorial) e art.º 10.º (adaptações significativas e PEI) do DL n.º 54/2018 — nenhum aluno deve ficar reduzido a mero espectador.",
+      "dificuldade_iave": {
+        "percentagem_alunos": "10-15% (alunos com medidas de suporte ou limitações temporárias)",
+        "descricao": "Risco de marginalização passiva («ficar sentado no banco a ver ou a apanhar bolas») em aulas com tarefas únicas, instruções exclusivamente verbais ou equipas desequilibradas.",
+        "fonte": "Decreto-Lei n.º 54/2018 & AE EF (Março 2026)",
+        "erro_tipico": "Substituir a participação adaptada do aluno com limitação temporária ou deficiência por inatividade ou por tarefas punitivas."
+      },
+      "alertas_iave": "Nunca excluir nenhum aluno da prática ou da dinâmica da turma. Ajustar primeiro a tarefa e o material (DUA) antes de atribuir funções complementares (árbitro/a, cronometrista, orientador/a tático/a).",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "As barreiras da tarefa ou do material ainda impedem o aluno de participar ativamente com os pares, gerando isolamento ou frustração.",
+        "nivel_proficiente": "O aluno participa ativamente com adaptações razoáveis (materiais, distâncias, pistas visuais), progredindo face aos seus objetivos personalizados.",
+        "nivel_elevado_avancado": "Além da plena participação pessoal, os colegas colaboram espontaneamente através do ensino recíproco e adaptam jogos e estafetas para que toda a turma participe com sucesso.",
+        "estatuto_ae2026": "Princípio Orientador Obrigatório — Educação Inclusiva e Diferenciação (AE Base, pp. 2, 7–8)"
+      },
+      "estrategia_intervencao": [
+        "Adaptação STEP (Espaço, Tarefa, Equipamento, Pessoas): Ajustar dimensões do campo, permitir receção a dois tempos, trocar bolas rápidas por bolas sonoras/leves e formar pares inclusivos.",
+        "Instrução Multimodal: Acompanhar sempre a explicação oral com demonstração física lenta e cartões visuais de estação (beneficia PHDA, PLNM e deficiência auditiva).",
+        "Papéis Ativos em Limitações Temporárias (ex.: gesso num braço/pé): Atividades de perna/braço saudável em segurança, arbitragem colaborativa, registo de equipa ou estafeta adaptada.",
+        "Ensino Recíproco entre Pares (AE Base p. 18): Pares heterogéneos dão feedback construtivo e celebram progressos individuais."
+      ],
+      "exercicio_pratico": [
+        "Boccia ou Alvos Sentados: toda a turma experimenta lançamentos de precisão sentada ou com bola sonora/tátil para vivenciar igualdade de condições.",
+        "Estafeta Inclusiva «Passo a Passo»: cada elemento da equipa escolhe entre 3 percursos paralelos (fácil, intermédio, avançado) que somam pontos iguais para o grupo.",
+        "Estações com Guião Visual: placas ilustradas com 3 critérios simples por estação permitindo autonomia a alunos com dificuldade de atenção ou compreensão verbal."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Tarefa completamente adaptada às capacidades do aluno (bola sonora, sinais visuais luminosos, rampas, objetivos personalizados de autonomia); participação garantida.",
+        "nivel_2_padrao": "Atividade comum com pequenas acomodações de distância, tempo ou equipamento que mantêm o mesmo desafio curricular central.",
+        "nivel_3_desafio": "Atividade padrão enriquecida com o desafio ético-social de conceber regras ou adaptações para incluir todos os colegas numa estafeta ou jogo."
+      },
+      "cidadania_integrada": {
+        "dominio": "Direitos Humanos",
+        "tema": "Inclusão, empatia e equidade de oportunidades (ENEC 2025, p. 21)",
+        "sugestao_contexto": "Compreender que a igualdade de oportunidades exige adaptar regras e materiais para que todos, com diferentes corpos e ritmos, desfrutem do jogo em conjunto."
+      },
+      "metodologia_ativa": [
+        "Desenho Universal para a Aprendizagem (DUA)",
+        "Ensino Recíproco entre Pares",
+        "Jogos Adaptados (STEP)"
+      ],
+      "criterios_evidencia": [
+        "As adaptações implementadas permitem participação motor-cognitiva real de todos os alunos na aula?",
+        "A instrução recorre a demonstração visual e passos claros acessíveis a diferentes perfis de aprendizagem?",
+        "O grupo aceita as adaptações com naturalidade, respeito e espírito inclusivo?"
+      ],
+      "pre_requisitos": [],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Barreira de Participação ou Exclusão Indireta na Aula",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 10,
+          "recomendacao": "Rever imediatamente a atividade pelo modelo STEP (reduzir distância, usar equipamento sonoro/leve ou criar função tática ativa) em articulação com o docente de Educação Especial se houver medidas seletivas/adicionais.",
+          "urgencia": "alta",
+          "duracao_estimada": "Imediato (próxima aula)",
+          "estrategias": [
+            "Eliminar tempos de inatividade no banco",
+            "Introduzir escolha de 3 níveis de desafio na mesma estação",
+            "Emparelhamento intencional com colega-tutor empático"
+          ],
+          "agrupamento": "Pares inclusivos ou estações adaptadas"
+        },
+        "trigger_risco": {
+          "nome": "Necessidade de Andaimes Visuais e Instrução Fragmentada",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 15,
+          "recomendacao": "Preparar cartões ilustrados para cada estação, limitar instruções orais a 2 passos curtos e verificar compreensão antes de dar início à atividade.",
+          "urgencia": "media",
+          "duracao_estimada": "1 semana",
+          "estrategias": [
+            "Demonstração visual antes do sinal de arranque",
+            "Pistas espaciais com cones e fita colorida no solo"
+          ],
+          "agrupamento": "Pequenos grupos estáveis"
+        },
+        "trigger_ok": {
+          "nome": "Cultura de Turma Inclusiva e Colaborativa",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Envolver os alunos no desenho de adaptações justas nos jogos da turma (ensino recíproco) e reforçar feedback positivo pelos comportamentos inclusivos.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Jogos cooperativos concebidos pelos alunos",
+            "Articulação com medidas DL 54 registadas no Inovar"
+          ],
+          "agrupamento": "Turma inteira"
+        }
+      }
+    },
+    {
+      "id": "ef-1c-seguranca-jogos-regras",
+      "titulo": "Cidadania, Cooperação, Regras e Segurança em EF (ENEC 2025)",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Cidadania em Educação Física (ENEC 2025)",
+      "subdominio": "Cooperação, Desportivismo, Regras, Material e Segurança",
+      "competencia_especifica": "Cooperar com os companheiros nos jogos e exercícios, compreender e aplicar as regras combinadas com cordialidade e respeito, preservar materiais e ambiente, e assumir responsabilidade pela segurança própria e coletiva.",
+      "conteudo_dge": "Atitudes e Cidadania transversais (AE Base pp. 4, 7, 19–21 & Critérios p. 4): cooperação efetiva e solidariedade; aceitação de regras e decisões com desportivismo; igualdade entre meninos e meninas em todas as práticas; cuidado no uso e arrumação de materiais (reduzir faltas de equipamento e respeitar aparelhos); consciência dos riscos, segurança pessoal/coletiva e preservação ambiental; hábitos de higiene e vida saudável.",
+      "fonte_dge": "AE Educação Física DGE/EduQA (Março 2026), Base pp. 4, 7, 19–21 (ENEC 2025)",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Desenvolvimento pessoal e autonomia",
+        "Bem-estar, saúde e ambiente"
+      ],
+      "tags_pesquisa": [
+        "educação física",
+        "cidadania",
+        "enec 2025",
+        "atitudes e valores",
+        "cooperação",
+        "fair play",
+        "desportivismo",
+        "regras",
+        "segurança",
+        "material",
+        "higiene",
+        "equipamento"
+      ],
+      "inclusao_DL54": "Definir claramente apenas 3 a 4 regras visuais combinadas com a turma no início do período, reforçar positivamente o esforço cívico e apoiar a autorregulação emocional de alunos impulsivos durante conflitos de jogo (DL n.º 54/2018).",
+      "dificuldade_iave": {
+        "percentagem_alunos": "20-25%",
+        "descricao": "Conflitos na aceitação da derrota ou decisões arbitrais em jogos competitivos, descuido com o equipamento desportivo (faltas de material) e imprudência na transição entre espaços/aparelhos.",
+        "fonte": "AE EF 1.º Ciclo (Março 2026 — ENEC 2025) & Observação pedagógica",
+        "erro_tipico": "Discutir pontos perdidos culpando colegas da mesma equipa ou correr de forma desordenada junto a aparelhos/borda sem esperar pelo sinal do docente."
+      },
+      "alertas_iave": "Os comportamentos de cooperação, responsabilidade, autonomia e participação integram a avaliação formativa e sumativa em Educação Física (domínio de Atitudes e Valores) e ligam-se diretamente aos eixos de Cidadania e Desenvolvimento da ENEC 2025.",
+      "rubrica_avaliacao": {
+        "em_aquisicao": "Resiste ao cumprimento das regras combinadas, descuida frequentemente o material ou equipamento, ou tem conflitos recorrentes com colegas nos jogos.",
+        "nivel_proficiente": "Coopera positivamente, cumpre as regras combinadas e normas de segurança, traz o equipamento adequado e trata colegas e professores com cordialidade.",
+        "nivel_elevado_avancado": "Demonstra elevado espírito cívico, media pacificamente desacordos em jogo, inclui todos os colegas sem discriminação e assume iniciativa na arrumação de materiais e cuidados ambientais.",
+        "estatuto_ae2026": "Articulação Obrigatória ENEC 2025 (pp. 19–21) + Domínio de Atitudes e Valores"
+      },
+      "estrategia_intervencao": [
+        "Contrato Pedagógico Visual da Aula: Construir com os alunos 4 combinados positivos («Equipamento e água prontos», «Ouvir ao apito», «Mãos seguras e palavras amigas», «Arrumar juntos»).",
+        "Cartão Verde do Desportivismo: Reconhecer no final de cada aula gestos reais de cooperação, inclusão ou aceitação exemplar de decisões.",
+        "Gestão Construtiva de Conflitos («Parar – Respirar – Decidir»): Quando surge dúvida numa regra, o par em causa decide por acordo rápido ou pedra-papel-tesoura sem parar a turma toda.",
+        "Registo Formativo de Equipamento e Higiene: Antecipar lembrete à família a partir de 2 faltas de material e integrar lavagem de mãos/rosto no fecho da aula."
+      ],
+      "exercicio_pratico": [
+        "Roda Inicial de Combinação de Regras (2 min iniciais): recordar foco atitudinal da semana (ex.: passar a bola a quem ainda não tocou ou zelar pelos colchões).",
+        "Estafeta da Responsabilidade: grupos cooperam para transportar, montar e arrumar cones, arcos e colchões em segurança no final das estações.",
+        "Assembleia Curta de Encerramento (2 min): cada equipa partilha 1 exemplo positivo de cooperação ou desportivismo observado num colega."
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Metas comportamentais muito concretas e observáveis por aula (ex.: cumprir 1 combinado específico), lembrete visual no saco de EF e mediação calma do docente nos momentos competitivos.",
+        "nivel_2_padrao": "Aplicação autónoma das regras de jogo e segurança, respeito pelos materiais e colegas e autoavaliação honesta no fecho da aula.",
+        "nivel_3_desafio": "Assumir funções rotativas de capitão inclusivo, responsável pelo material ou árbitro dialogante ajudando a turma a gerir regras com equidade."
+      },
+      "cidadania_integrada": {
+        "dominio": "Direitos Humanos / Saúde / Desenvolvimento Sustentável",
+        "tema": "Convivência democrática, higiene e responsabilidade coletiva (ENEC 2025, pp. 19–21)",
+        "sugestao_contexto": "Viver a aula de EF como laboratório prático de cidadania ativa: igualdade de oportunidades, respeito pela diversidade, segurança própria/coletiva e cuidado pelo ambiente escolar."
+      },
+      "metodologia_ativa": [
+        "Assembleia Breve Pós-Jogo",
+        "Reforço Positivo de Desportivismo (Cartão Verde)",
+        "Autorregulação Comportamental"
+      ],
+      "criterios_evidencia": [
+        "O aluno respeita as regras combinadas e aceita decisões arbitrais sem conflito?",
+        "O aluno coopera de forma inclusiva com todos os colegas independentemente de género ou aptidão?",
+        "O aluno cuida do equipamento pessoal e dos materiais coletivos respeitando normas de segurança e higiene?"
+      ],
+      "pre_requisitos": [
+        {
+          "id": "ef-1a-motor-basicas",
+          "competencia": "Controlo espacial e paragem segura ao sinal sonoro/visual",
+          "sinal_falha": "Incapacidade de imobilizar-se ou largar materiais ao sinal do professor gerando situações inseguras.",
+          "atividade_recuperacao": "Jogos breves de controlo ao sinal («Congela e escuta») no início das sessões."
+        },
+        {
+          "id": "ef-transversal-inclusao",
+          "competencia": "Disponibilidade para aceitar adaptações e papéis diferentes dos colegas",
+          "sinal_falha": "Comentários negativos perante colegas com menor desempenho motor.",
+          "atividade_recuperacao": "Atividades cooperativas onde o sucesso depende obrigatoriamente de toda a equipa."
+        }
+      ],
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "Conflitos Frequentes, Desrespeito por Regras ou Risco de Segurança",
+          "threshold": "< 50%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Pausar jogos competitivos abertos; retomar jogos estritamente cooperativos, recontratualizar regras com a turma e aplicar mediação imediata com diálogo curto.",
+          "urgencia": "alta",
+          "duracao_estimada": "1 a 2 semanas",
+          "estrategias": [
+            "Jogos cooperativos sem vencedores individuais",
+            "Pontuação atribuída por fair play e arrumação de material",
+            "Contacto preventivo com Encarregados de Educação se FM >= 2"
+          ],
+          "agrupamento": "Grupos pequenos supervisionados"
+        },
+        "trigger_risco": {
+          "nome": "Consolidação de Autonomia e Cuidado com Equipamento",
+          "threshold": "50-69%",
+          "percentagem_alunos_minima": 20,
+          "recomendacao": "Atribuir responsabilidades rotativas de gestão de material e sinalização de campo, reforçando a autoavaliação diária na coluna A&V.",
+          "urgencia": "media",
+          "duracao_estimada": "2 semanas",
+          "estrategias": [
+            "Chefes de equipa rotativos para verificação do material",
+            "Feedback rápido individual na saída de aula"
+          ],
+          "agrupamento": "Turma organizada por equipas fixas semanais"
+        },
+        "trigger_ok": {
+          "nome": "Clima Cívico Exemplar — Liderança Positiva e Autonomia",
+          "threshold": ">= 70%",
+          "percentagem_alunos_minima": 0,
+          "recomendacao": "Promover organização autónoma de torneios de recreio/aula pelos alunos com mediação própria de regras e cuidado exemplar dos espaços.",
+          "urgencia": "baixa",
+          "duracao_estimada": "Contínuo",
+          "estrategias": [
+            "Autoarbitragem guiada nos jogos de 3.º/4.º Ano",
+            "Articulação direta com sínteses A&V do Inovar (ENEC 2025)"
+          ],
+          "agrupamento": "Turma autónoma"
+        }
+      }
+    }
+  ],
+  "data_atualizacao": "2026-12-25",
+  "avaliacao_marco_2026": {
+    "referencial": "Avaliação para a Aprendizagem — AE DGE/EduQA (Março 2026)",
+    "questoes_centrais": [
+      "Onde se encontram os alunos no seu percurso de aprendizagem?",
+      "Para onde devem progredir?",
+      "Que estratégias podem apoiar esse progresso?"
+    ],
+    "estrategias_chave": [
+      "Clarificar, compreender e partilhar os objetivos de aprendizagem e os critérios de sucesso (critérios de avaliação/verificação do sucesso).",
+      "Promover o diálogo, bem como realizar atividades e tarefas eficazes que permitam recolher informação sobre a aprendizagem.",
+      "Dar feedback que promova o desenvolvimento da aprendizagem.",
+      "Promover a aprendizagem entre pares.",
+      "Implicar os alunos como agentes da sua aprendizagem."
+    ]
+  }
+}

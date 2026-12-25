@@ -1,0 +1,727 @@
+{
+  "disciplina": "Inglês",
+  "ciclo": "1.º Ciclo do Ensino Básico (3.º e 4.º Anos)",
+  "versao_documental": "AE Inglês 1.º Ciclo (3.º e 4.º Anos · DGE/EduQA, Março 2026) + QECR/VC (Pré-A1, A1.1, A1.2) + Mediação",
+  "itens": [
+    {
+      "id": "in-3a-interacao-greetings",
+      "ano": [
+        3
+      ],
+      "dominio": "Interação Oral",
+      "subdominio": "Saudações e Apresentação",
+      "competencia_especifica": "Cumprimentar e Identificar-se",
+      "conteudo_dge": "Cumprimentar (Hello, Good Morning), despedir-se (Goodbye) e apresentar-se (My name is...) utilizando expressões simples.",
+      "fonte_dge": "AE Inglês 3.º Ano",
+      "paseo": [
+        "Informação e comunicação",
+        "Relacionamento interpessoal"
+      ],
+      "tags_pesquisa": [
+        "hello",
+        "saudações",
+        "apresentar",
+        "nome inglês",
+        "my name is"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "60% (Interferência L1)",
+        "descricao": "Confusão entre 'I am' (predicativo) e 'My name is' (identificação). Pronúncia incorreta do H em 'Hello'.",
+        "fonte": "Observação pedagógica - Interferência L1"
+      },
+      "alertas_iave": "Gramática/Oralidade: Confusão frequente entre 'I am' (Eu sou) e 'My name is' (O meu nome é). Atenção à pronúncia fechada do 'H' em 'Hello'.",
+      "estrategia_intervencao": [
+        "Contrastive Grammar: Lado-a-lado 'I am (profissão/adjetivo)' vs 'My name is (nome)'",
+        "Role-Play Estruturado: Dialogue cards com padrão fixo para praticar",
+        "Pronúncia Isolada: 'Hello' em isolamento (foco no H); depois em frases",
+        "Antecipação de Erro: Corrigir 'I am João' → 'My name is João' imediatamente"
+      ],
+      "exercicio_pratico": [
+        "Ball Toss Greetings: Atirar bola, cumprimenta e apresenta-se; passa",
+        "Dialogue Memorization: Memorizar diálogo simples; role-play em pares",
+        "Video Presentation: Gravar vídeo de apresentação pessoal (2-3 frases)"
+      ],
+      "metodologia_ativa": [
+        "Role-Play",
+        "Gamificação (Ball Toss)",
+        "Peer Practice"
+      ],
+      "cidadania_integrada": {
+        "dominio": "Interculturalidade",
+        "tema": "Diversidade Linguística",
+        "sugestao_contexto": "Descobrir como se diz 'Olá' nas línguas maternas de todos os alunos da turma."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões de comunicação com imagem e palavra; repetição",
+        "nivel_2_padrao": "Roleplay simples em pares",
+        "nivel_3_desafio": "Gravar vídeo de apresentação ('vlog') para amigo imaginário"
+      },
+      "variacoes_exercicios": [
+        "Hello Song: Cantar a canção de bom dia em roda.",
+        "Ball Toss: Atirar a bola e perguntar 'What is your name?'.",
+        "Puppet Show: Usar fantoches para simular diálogo."
+      ],
+      "recurso_visual": "Diagrama de diálogo com balões de fala exemplificando saudações e respostas",
+      "criterios_evidencia": [
+        "O aluno cumprimenta em inglês (Hello, Good Morning)?",
+        "O aluno apresenta-se corretamente (My name is...)?",
+        "O aluno participa em diálogos simples?"
+      ],
+      "conexao_iave": "QECR A1 - Produção Oral"
+    },
+    {
+      "id": "in-3a-voc-cores-numeros",
+      "ano": [
+        3
+      ],
+      "dominio": "Léxico e Gramática",
+      "subdominio": "Vocabulário do Quotidiano",
+      "competencia_especifica": "Cores, Números (1-20) e Escola",
+      "conteudo_dge": "Usar vocabulário sobre cores, formas geométricas, estações do ano, meses, tempo atmosférico, países e bandeiras, animais e numerais cardinais até 50 (articulação de numeracia com Matemática; AE 3.º Ano Pré-A1/A1.1).",
+      "fonte_dge": "AE Inglês 3.º Ano (DGE/EduQA, Março 2026) — Pré-A1 / A1.1",
+      "paseo": [
+        "Linguagens e textos"
+      ],
+      "tags_pesquisa": [
+        "cores inglês",
+        "numbers",
+        "números",
+        "dias semana",
+        "material escolar",
+        "numerais até 50",
+        "numeracia",
+        "bandeiras",
+        "estações"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "73% (Fonética TH)",
+        "descricao": "Dificuldade crítica no som 'th'. Confusão auditiva entre 'Three' (3) e 'Tree' (árvore).",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Fonética: Dificuldade crítica no som 'th'. Confusão auditiva comum entre 'Three' (3) e 'Tree' (árvore) ou 'Mouth' (boca) e 'Mouse' (rato).",
+      "estrategia_intervencao": [
+        "Espelho para Língua: Mostrar posição da língua para TH (entre os dentes)",
+        "Pares Mínimos: Three/Tree, Mouth/Mouse - distinguir auditivamente",
+        "Repetição Intensiva: Praticar TH em isolamento; depois em palavras",
+        "Cantigas Numéricas: Música para memorizar números (ritmo ajuda)"
+      ],
+      "exercicio_pratico": [
+        "I Spy: Descobrir objetos pela cor ('I spy something Red')",
+        "Simon Says: Tocar em algo da cor mencionada",
+        "Number Jump: Saltar tantas vezes quanto o número dito",
+        "Show & Tell: apresentar um objeto ou bandeira favorita à turma em frases curtas",
+        "Mini-podcast da turma: gravar episódios curtos (30 s) sobre o número favorito ou o estado do tempo"
+      ],
+      "metodologia_ativa": [
+        "TPR (Total Physical Response)",
+        "Gamificação",
+        "Música"
+      ],
+      "cidadania_integrada": {
+        "dominio": "Interculturalidade",
+        "tema": "Símbolos Nacionais",
+        "sugestao_contexto": "Analisar bandeiras de países de língua inglesa e identificar cores."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Bingo de Cores: colocar peça na cor que ouve",
+        "nivel_2_padrao": "Simon Says com cores e números",
+        "nivel_3_desafio": "Math in English: somas orais ('Ten plus five is...')"
+      },
+      "variacoes_exercicios": [
+        "I Spy: Descobrir objetos na sala pela cor.",
+        "Number Jump: Saltar tantas vezes quantas o número.",
+        "Color Mixing: Misturar tintas e dizer (Blue + Yellow = Green)."
+      ],
+      "recurso_visual": "Grelha de cores com nome em inglês e bandeiras de países anglófonos",
+      "criterios_evidencia": [
+        "O aluno identifica cores e números até 20?",
+        "O aluno pronuncia corretamente o som 'th'?",
+        "O aluno nomeia material escolar?"
+      ],
+      "conexao_iave": "QECR A1 - Vocabulário"
+    },
+    {
+      "id": "in-4a-voc-family",
+      "ano": [
+        4
+      ],
+      "dominio": "Léxico e Gramática",
+      "subdominio": "Família",
+      "competencia_especifica": "Vocabulário Familiar e Possessivos",
+      "conteudo_dge": "Identificar membros da família (Mother, Father, Brother, Sister) e usar o caso possessivo ('s).",
+      "fonte_dge": "AE Inglês 4.º Ano",
+      "paseo": [
+        "Relacionamento interpessoal"
+      ],
+      "tags_pesquisa": [
+        "família inglês",
+        "family",
+        "mother father",
+        "brother sister",
+        "possessivo"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "55%",
+        "descricao": "Confusão nas relações inversas: 'brother/sister' vs 'son/daughter'. Erro no possessivo 's.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Léxico: Confusão comum na relação inversa - confundem 'brother/sister' (irmãos) com 'son/daughter' (filhos).",
+      "estrategia_intervencao": [
+        "Árvore Genealógica Visual: Ver relações espacialmente",
+        "Perspetiva: 'Do ponto de vista de quem?' - mudar perspetiva",
+        "Possessivo Contextualizado: 'Ana's mother' vs 'The mother of Ana' - mesmo significado",
+        "Personagens Conhecidos: Usar família d'Os Simpsons ou similar"
+      ],
+      "exercicio_pratico": [
+        "Family Tree: Construir árvore da própria família",
+        "Who is Who?: Descrever ('He is Bart's father') e adivinhar",
+        "Family Photo: Trazer foto de família e descrever em inglês"
+      ],
+      "metodologia_ativa": [
+        "Referências Pop Culture",
+        "Hands-on (árvore própria)"
+      ],
+      "cidadania_integrada": {
+        "dominio": "Interculturalidade",
+        "tema": "Diversidade Familiar",
+        "sugestao_contexto": "Reconhecer diferentes tipos de famílias em diferentes culturas."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Preencher árvore genealógica com etiquetas pré-escritas",
+        "nivel_2_padrao": "Desenhar família e apresentar: 'This is my mother'",
+        "nivel_3_desafio": "Descrever família de personagem famosa"
+      },
+      "variacoes_exercicios": [
+        "Family Tree: Construir a árvore da família.",
+        "Who is Who?: Adivinhar pela descrição.",
+        "Family Photo: Descrever quem está na foto."
+      ],
+      "recurso_visual": "Árvore genealógica ilustrada com vocabulário de família",
+      "criterios_evidencia": [
+        "O aluno identifica membros da família?",
+        "O aluno usa o caso possessivo ('s)?",
+        "O aluno descreve a sua família oralmente?"
+      ],
+      "conexao_iave": "QECR A1 - Léxico"
+    },
+    {
+      "id": "in-4a-voc-animals",
+      "ano": [
+        4
+      ],
+      "dominio": "Léxico e Gramática",
+      "subdominio": "Animais",
+      "competencia_especifica": "Animais Selvagens e Domésticos",
+      "conteudo_dge": "Identificar animais e descrever características simples (Big, Small, Fast).",
+      "fonte_dge": "AE Inglês 4.º Ano",
+      "paseo": [
+        "Saber científico, técnico e tecnológico",
+        "Bem-estar, saúde e ambiente"
+      ],
+      "tags_pesquisa": [
+        "animais inglês",
+        "animals",
+        "dog cat",
+        "selvagens",
+        "wild pets"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "62%",
+        "descricao": "Erros nos plurais irregulares: 'mouses' em vez de 'mice', 'sheeps' em vez de 'sheep'.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Gramática: Erros nos plurais irregulares. Alunos tendem a dizer 'mouses' (errado) em vez de 'mice' ou 'sheeps' em vez de 'sheep'.",
+      "estrategia_intervencao": [
+        "Lista Visual: Plurais irregulares num cartaz (mouse→mice, sheep→sheep)",
+        "Repetição em Contexto: Frases com plurais irregulares",
+        "Categorização: Farm/Wild/Pets ajuda a organizar vocabulário",
+        "Descrição com Adjetivos: Big, small, fast, slow - construir frases"
+      ],
+      "exercicio_pratico": [
+        "Animal Charades: Mímica do animal para turma adivinhar",
+        "Riddles: 'I am big and grey. I have a trunk. Who am I?'",
+        "Design a Pet: Criar animal imaginário e descrever em inglês"
+      ],
+      "metodologia_ativa": [
+        "Dramatização",
+        "Riddles",
+        "Criatividade"
+      ],
+      "cidadania_integrada": {
+        "dominio": "Educação Ambiental",
+        "tema": "Proteção Animal",
+        "sugestao_contexto": "Identificar animais em vias de extinção (Endangered Animals)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Flashcards com som do animal para associação",
+        "nivel_2_padrao": "Categorizar animais: Farm/Wild/Pets",
+        "nivel_3_desafio": "Escrever 'My Favourite Animal': 3 frases descritivas"
+      },
+      "variacoes_exercicios": [
+        "Animal Charades: Mímica do animal.",
+        "Riddles: Adivinhas sobre animais.",
+        "Design a Pet: Criar animal imaginário."
+      ],
+      "recurso_visual": "Tabela de animais organizada por categorias com plurais regulares e irregulares",
+      "criterios_evidencia": [
+        "O aluno identifica animais em inglês?",
+        "O aluno usa plurais irregulares corretamente?",
+        "O aluno descreve animais (big, small, fast)?"
+      ],
+      "conexao_iave": "QECR A1 - Léxico"
+    },
+    {
+      "id": "in-4a-oral-rotinas",
+      "ano": [
+        4
+      ],
+      "dominio": "Ouvir e Falar",
+      "subdominio": "Rotinas Diárias",
+      "competencia_especifica": "Descrever o Dia-a-Dia e Horas",
+      "conteudo_dge": "Falar sobre rotinas (Wake up, Go to school) e dizer as horas simples.",
+      "fonte_dge": "AE Inglês 4.º Ano",
+      "paseo": [
+        "Autonomia e desenvolvimento pessoal"
+      ],
+      "tags_pesquisa": [
+        "rotinas inglês",
+        "daily routine",
+        "horas",
+        "time",
+        "wake up"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "68% (Interferência L1)",
+        "descricao": "Tradução literal do português: 'I have hunger' em vez de 'I am hungry'.",
+        "fonte": "Observação pedagógica - Interferência L1"
+      },
+      "alertas_iave": "Interferência L1 (Português): Alunos traduzem à letra. Dizem 'I have hunger' (Tenho fome) em vez da forma correta 'I am hungry'.",
+      "estrategia_intervencao": [
+        "Contrastivo BE vs HAVE: Tabela 'Em português TENHO, em inglês SOU' (hungry, thirsty, cold)",
+        "Chunks/Expressões Fixas: Memorizar 'I am hungry' como bloco único",
+        "Prática Intensiva: Dramatizar estados físicos (hungry, tired, cold)",
+        "Correção Imediata Suave: Recast - professor diz forma correta sem criticar"
+      ],
+      "exercicio_pratico": [
+        "Daily Comic Strip: Desenhar rotina do dia em BD com legendas inglês",
+        "Human Clock: Braços para marcar horas que professor diz",
+        "My Perfect Sunday: Descrever dia ideal sem escola"
+      ],
+      "metodologia_ativa": [
+        "TPR",
+        "Dramatização",
+        "Storytelling Visual"
+      ],
+      "cidadania_integrada": {
+        "dominio": "Saúde",
+        "tema": "Hábitos de Vida Saudável",
+        "sugestao_contexto": "Criar rotina diária saudável: 'I eat fruit', 'I play sports'."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Ordenar cartões cronológicos (imagens)",
+        "nivel_2_padrao": "Preencher lacunas: 'At 8 o'clock I ________'",
+        "nivel_3_desafio": "Entrevista: Perguntar colega 'What time do you wake up?'"
+      },
+      "variacoes_exercicios": [
+        "Daily Comic Strip: Desenhar BD do seu dia.",
+        "Human Clock: Usar braços para marcar horas.",
+        "My Perfect Sunday: Descrever dia ideal."
+      ],
+      "recurso_visual": "Linha cronológica ilustrada de rotina diária com relógios",
+      "criterios_evidencia": [
+        "O aluno descreve rotinas diárias?",
+        "O aluno diz horas simples?",
+        "O aluno evita traduções literais (I am hungry, não I have hunger)?"
+      ],
+      "conexao_iave": "QECR A1 - Produção Oral",
+      "pre_requisitos": [
+        {
+          "id": "in-3a-interacao-greetings",
+          "competencia": "Estruturas orais simples de apresentação e compreensão de comandos curtos",
+          "sinal_falha": "Bloqueia na resposta oral por não dominar vocabulário base de ações diárias.",
+          "atividade_recuperacao": "Rotina visual com 6 flashcards (wake up, brush teeth, go to school) em jogo TPR (Total Physical Response: ouvir e mimar)."
+        }
+      ]
+    },
+    {
+      "id": "in-4a-lexico-clothes",
+      "ano": [
+        4
+      ],
+      "dominio": "Léxico e Gramática",
+      "subdominio": "Vocabulário",
+      "competencia_especifica": "Vestuário e Cores",
+      "conteudo_dge": "Identificar peças de vestuário e descrever o que alguém tem vestido.",
+      "fonte_dge": "AE Inglês 4.º Ano",
+      "tags_pesquisa": [
+        "roupa inglês",
+        "clothes",
+        "vestuário",
+        "t-shirt",
+        "wearing"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "58% (Interferência L1)",
+        "descricao": "Erro na posição do adjetivo: 'shoes blue' em vez de 'blue shoes'.",
+        "fonte": "Observação pedagógica - Interferência L1"
+      },
+      "alertas_iave": "Sintaxe: Erro na posição do adjetivo (ex: dizem 'shoes blue' em vez de 'blue shoes').",
+      "estrategia_intervencao": [
+        "Regra Visual: ADJETIVO + NOME sempre (cartaz com exemplos)",
+        "Contraste PT-EN: 'sapatos azuis' vs 'blue shoes' - ordem oposta",
+        "Prática Oral Intensiva: Descrever roupa real da turma",
+        "Correção Imediata: Recast suave quando erro ocorre"
+      ],
+      "exercicio_pratico": [
+        "Fashion Show: Descrever roupa de colega que desfila",
+        "Paper Dolls: Vestir bonecos de papel e nomear peças",
+        "Guess Who: Descrição de roupa para adivinhar quem é"
+      ],
+      "metodologia_ativa": [
+        "Fashion Show",
+        "Gamificação (Guess Who)"
+      ],
+      "cidadania_integrada": {
+        "dominio": "Igualdade de Género",
+        "tema": "Estereótipos",
+        "sugestao_contexto": "As cores têm género? Descrever roupa sem preconceitos."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Vestir bonecos de papel e nomear peças",
+        "nivel_2_padrao": "Colorir desenhos segundo instruções orais",
+        "nivel_3_desafio": "Desfile de Moda: descrever roupa de colega"
+      },
+      "variacoes_exercicios": [
+        "Fashion Show: Desfile com descrição.",
+        "Simon Says: 'Touch your shoes'.",
+        "Quem é quem? Descrição de roupa."
+      ],
+      "recurso_visual": "Ilustração de roupa de inverno e verão legendada",
+      "criterios_evidencia": [
+        "O aluno coloca adjetivo ANTES do nome?",
+        "O aluno identifica 5+ peças de roupa?",
+        "O aluno usa 'He/She is wearing' corretamente?"
+      ],
+      "conexao_iave": "QECR A1 - Léxico e Gramática"
+    },
+    {
+      "id": "in-3a-compreensao-auditiva",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Compreensão Oral",
+      "subdominio": "Compreensão Oral e Audiovisual",
+      "competencia_especifica": "Compreender Mensagens Simples",
+      "conteudo_dge": "Compreender instruções, rimas, lengalengas, canções e pequenas histórias em gravações audiovisuais de diferentes variantes de Inglês, usando gestos, imagens e repetições para mediar a compreensão (Pré-A1 / A1.1 / A1.2).",
+      "fonte_dge": "AE Inglês 3.º e 4.º Anos (DGE/EduQA, Março 2026)",
+      "paseo": [
+        "Informação e comunicação"
+      ],
+      "tags_pesquisa": [
+        "listening",
+        "ouvir inglês",
+        "compreensão",
+        "áudio",
+        "vídeo"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "70%",
+        "descricao": "Dificuldade em compreender inglês falado a velocidade natural. Dependência de texto escrito.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Compreensão: Alunos compreendem melhor quando veem texto; dificuldade com áudio puro. Precisam ouvir múltiplas vezes.",
+      "estrategia_intervencao": [
+        "Exposição Regular: Áudio diário (song, rhyme, story) mesmo que curto",
+        "Tarefa Antes de Ouvir: Dar objetivo ('Count how many animals you hear')",
+        "Múltiplas Audições: Primeira vez geral; segunda vez detalhe",
+        "Suporte Visual: Imagens que acompanham áudio (não texto)"
+      ],
+      "exercicio_pratico": [
+        "Listen and Point: Ouvir palavra; apontar para imagem correta",
+        "Song Gap Fill: Preencher palavras que faltam em canção",
+        "Story Sequence: Ordenar imagens segundo história ouvida"
+      ],
+      "metodologia_ativa": [
+        "Listening Tasks",
+        "Music-Based Learning"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Listen and Point com imagens grandes; velocidade lenta",
+        "nivel_2_padrao": "Compreender história curta; responder perguntas simples",
+        "nivel_3_desafio": "Compreender diálogo; extrair informação específica"
+      },
+      "criterios_evidencia": [
+        "O aluno compreende instruções orais simples?",
+        "O aluno identifica palavras-chave em áudio?",
+        "O aluno responde a perguntas sobre o que ouviu?"
+      ],
+      "conexao_iave": "QECR A1 - Compreensão Oral"
+    },
+    {
+      "id": "in-4a-leitura-escrita",
+      "ano": [
+        4
+      ],
+      "dominio": "Leitura e Escrita",
+      "subdominio": "Reading and Writing",
+      "competencia_especifica": "Ler e Escrever Frases Simples",
+      "conteudo_dge": "Ler textos muito simples e escrever frases e pequenos textos sobre temas familiares.",
+      "fonte_dge": "AE Inglês 4.º Ano",
+      "paseo": [
+        "Linguagens e textos"
+      ],
+      "tags_pesquisa": [
+        "reading",
+        "writing",
+        "ler inglês",
+        "escrever inglês",
+        "textos"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "65% (Provas ModA 2025/2026)",
+        "descricao": "Fragilidades na compreensão de sequências temporais de acontecimentos, em enunciados com maior densidade lexical, na ordenação sintática de constituintes da frase (SVO / Adjetivo+Nome) e na produção autónoma de enunciados simples.",
+        "fonte": "Relatório Nacional das Provas ModA 2025/2026 (EduQA/IAVE)"
+      },
+      "alertas_iave": "ModA Inglês 4.º Ano: Apesar da média global positiva (61,0 pts), os alunos falham na ordenação cronológica de eventos em textos mais densos, na ordem das palavras na frase e na escrita fonética ('ai' por 'I', 'iu' por 'you').",
+      "estrategia_intervencao": [
+        "Story Sequencing Cards: Ordenar 4 passos temporais (First, Then, Next, Finally) antes de responder",
+        "Sentence Trains (SVO + Adjective-Noun): Cartões com código de cores para ordenar constituintes da frase",
+        "Spelling Patterns & High-Frequency Words: Padrões visuais (ea=/i:/, oo=/u:/) e Word Walls",
+        "Guided Writing Frames: Modelos estruturados para produção de pequenos textos de 3 a 5 frases"
+      ],
+      "exercicio_pratico": [
+        "Fill the Gaps: Completar texto simples com palavras dadas",
+        "Sentence Building: Ordenar palavras para formar frase",
+        "About Me: Escrever 3-5 frases sobre si próprio"
+      ],
+      "metodologia_ativa": [
+        "Scaffolded Writing",
+        "Word Walls"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Copiar modelo; completar com palavras dadas",
+        "nivel_2_padrao": "Escrever frases simples sobre tema dado",
+        "nivel_3_desafio": "Escrever pequeno texto (5+ frases); alguma liberdade criativa"
+      },
+      "criterios_evidencia": [
+        "O aluno lê textos simples com compreensão?",
+        "O aluno escreve frases gramaticalmente corretas?",
+        "O aluno usa vocabulário aprendido na escrita?"
+      ],
+      "conexao_iave": "QECR A1 - Leitura e Escrita",
+      "pre_requisitos": [
+        {
+          "id": "in-3a-voc-cores-numeros",
+          "competencia": "Reconhecimento visual e escrita de léxico familiar (cores, números, objetos da sala)",
+          "sinal_falha": "Escreve palavras em inglês aplicando fonética portuguesa.",
+          "atividade_recuperacao": "Associação imagem–palavra em cartões de pares e cópia guiada em frases-modelo curtas (\"I have ___\")."
+        }
+      ]
+    },
+    {
+      "id": "in-3a-leitura-escrita-guiada",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Leitura e Escrita (Nível A1)",
+      "subdominio": "Alfabeto, Chunks of Language e Interação Escrita",
+      "competencia_especifica": "Ler vocabulário familiar com apoio visual e preencher formulários ou mensagens simples em Inglês.",
+      "conteudo_dge": "Alfabeto em Inglês, leitura de chunks of language conhecidos, ordenação de palavras em frases simples, preenchimento de formulário pessoal (name, age, country) e resposta a email/mensagem muito simples.",
+      "fonte_dge": "AE Inglês 3.º e 4.º Anos - Compreensão e Produção Escrita",
+      "paseo": [
+        "Linguagens e textos",
+        "Informação e comunicação"
+      ],
+      "tags_pesquisa": [
+        "inglês",
+        "alfabeto",
+        "reading",
+        "writing",
+        "formulário",
+        "chunks",
+        "a1",
+        "3 ano",
+        "alfabeto ingles",
+        "formulario ingles",
+        "leitura escrita ingles"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "45% (Observação QECR A1)",
+        "descricao": "Interferência fonética do Português na leitura de palavras em Inglês (ex.: ler \"name\" ou \"school\" letra a letra).",
+        "fonte": "AE Inglês 1.º Ciclo"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Banco de palavras com imagens para legendar e ordenar sílabas/letras.",
+        "nivel_2_padrao": "Preencher cartão de identificação pessoal e responder a 3 perguntas curtas sobre gostos.",
+        "nivel_3_desafio": "Escrever um pequeno postal ou email (4 frases) a apresentar-se a um colega de outra escola."
+      },
+      "pre_requisitos": [
+        {
+          "id": "in-3a-interacao-greetings",
+          "competencia": "Saudações e identificação pessoal oral",
+          "sinal_falha": "Não reconhece oralmente as expressões antes de as ler/escrever",
+          "atividade_recuperacao": "Jogos orais de repetição em coro e associação áudio-imagem."
+        }
+      ],
+      "palavras_gatilho": [
+        "alfabeto ingles",
+        "formulario ingles",
+        "leitura escrita ingles"
+      ]
+    },
+    {
+      "id": "in-4a-gramatica-svo-adjetivos",
+      "ano": [
+        4
+      ],
+      "dominio": "Competência Comunicativa e Intercultural",
+      "subdominio": "Estruturas A1 (Adjetivo + Nome, Can/Can't, Horas e Festividades)",
+      "competencia_especifica": "Aplicar estruturas elementares (ordem adjetivo+nome, can/can't, horas) e reconhecer festividades interculturais.",
+      "conteudo_dge": "Ordem adjetivo + nome (a blue T-shirt), expressão de capacidades (I can / I can't), horas, numerais até 100, dias/meses/estações e comparação de festividades em diferentes culturas. [AE 4.º Ano Março 2026 — A1.1/A1.2: numerais cardinais até 100, numerais ordinais nas datas, horas e os cinco sentidos (five senses).]",
+      "fonte_dge": "AE Inglês 4.º Ano (DGE/EduQA, Março 2026) — A1.1 / A1.2",
+      "paseo": [
+        "Linguagens e textos",
+        "Relacionamento interpessoal"
+      ],
+      "tags_pesquisa": [
+        "can",
+        "adjetivos inglês",
+        "horas inglês",
+        "festividades",
+        "intercultural",
+        "4 ano",
+        "a1",
+        "numerais até 100",
+        "ordinais nas datas",
+        "cinco sentidos",
+        "A1.2",
+        "can cant",
+        "adjetivo antes do nome",
+        "horas ingles",
+        "show and tell"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "52% (Interferência L1)",
+        "descricao": "Colocação do adjetivo depois do nome por transferência do Português (\"a car red\" em vez de \"a red car\").",
+        "fonte": "AE Inglês 4.º Ano"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões de cor (adjetivo) + objeto (nome) com setas de ordem fixa.",
+        "nivel_2_padrao": "Construir frases com \"I can / I can't\" e descrever imagens usando cor + objeto.",
+        "nivel_3_desafio": "Mini-apresentação Show & Tell escrita e oral comparando uma festividade portuguesa e anglo-saxónica."
+      },
+      "pre_requisitos": [
+        {
+          "id": "in-3a-voc-cores-numeros",
+          "competencia": "Vocabulário base de cores e números",
+          "sinal_falha": "Não recorda as cores ou números até 20",
+          "atividade_recuperacao": "Bingo visual de cores e números em pares."
+        }
+      ],
+      "palavras_gatilho": [
+        "can cant",
+        "adjetivo antes do nome",
+        "horas ingles",
+        "show and tell"
+      ]
+    },
+    {
+      "id": "in-34-mediacao-audiovisual",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Mediação e Competência Plurilingue",
+      "subdominio": "Compreensão Audiovisual e Mediação (Textos e Conceitos)",
+      "competencia_especifica": "Mediar textos simples, álbuns ilustrados (picturebooks) e conteúdos audiovisuais, facilitando a compreensão entre pares e valorizando a diversidade linguística e cultural (Pré-A1, A1.1 e A1.2).",
+      "conteudo_dge": "Mediar um texto e mediar conceitos em contexto escolar familiar: recontar com palavras simples a ideia essencial de uma história ilustrada, vídeo curto ou áudio em variantes de Inglês; apoiar colegas na compreensão de instruções e tarefas colaborativas (Show & Tell, gravação de breve podcast da turma).",
+      "fonte_dge": "AE Inglês 3.º e 4.º Anos (DGE/EduQA, Março 2026) + QECR Volume Complementar (Mediação Pré-A1 / A1.1 / A1.2)",
+      "paseo": [
+        "Linguagens e textos",
+        "Relacionamento interpessoal",
+        "Sensibilidade estética e artística"
+      ],
+      "tags_pesquisa": [
+        "mediação",
+        "audiovisual",
+        "picturebooks",
+        "podcast",
+        "Show & Tell",
+        "plurilingue",
+        "Pré-A1",
+        "A1.1",
+        "A1.2"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "44% (Compreensão inferencial e síntese)",
+        "descricao": "Alunos compreendem palavras soltas em vídeos ou áudios, mas sentem dificuldade em mediar e recontar a mensagem principal a um colega.",
+        "fonte": "AE Inglês DGE Março 2026 + Observação QECR VC"
+      },
+      "alertas_iave": "Não exigir tradução palavra por palavra: valorizar o apoio de gestos, imagens, quadros de pistas e reformulação simples para o colega compreender a ideia-chave.",
+      "estrategia_intervencao": [
+        "Picturebook & Pausa Guiada: parar o álbum ilustrado ou vídeo em 3 cenas e pedir uma palavra-chave ou gesto de mediação",
+        "Cartões de Pistas Audiovisuais: ligar quem fala, onde está e o que acontece com ícones visuais",
+        "Parceiro Mediador: explicar ao colega em frases muito simples o passo seguinte da tarefa"
+      ],
+      "exercicio_pratico": [
+        "Show & Tell Mediado: apresentar um objeto da cultura ou família em 3 frases simples e responder a 1 pergunta do par",
+        "Mini-Podcast de 30 Segundos: gravar em pares a síntese audiovisual de uma história curta ou boletim meteorológico",
+        "Detetive de Pistas Audiovisuais: ver vídeo curto sem som ou com som e preencher tabela visual de inferências"
+      ],
+      "metodologia_ativa": [
+        "Mediação entre Pares",
+        "Storytelling com Picturebooks",
+        "Podcast Educativo"
+      ],
+      "cidadania_integrada": {
+        "dominio": "Pluralismo e Diversidade Cultural",
+        "tema": "Consciência Plurilingue e Pluricultural",
+        "sugestao_contexto": "Comparar saudações, variantes de Inglês e expressões das línguas presentes na turma com respeito e curiosidade."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Associar 3 imagens de um vídeo ou história ilustrada à sequência correta e apontar palavras-chave dadas num banco visual",
+        "nivel_2_padrao": "Explicar ao par, com frases curtas guiadas, a ideia principal de um áudio ou história e participar num Show & Tell simples",
+        "nivel_3_desafio": "Conceber e gravar um breve episódio de podcast em pares, mediando informação de uma história para colegas de outro ano"
+      },
+      "variacoes_exercicios": [
+        "Bingo Audiovisual de Variantes de Inglês",
+        "Reconto em 3 Quadros com Legendagem Simples"
+      ],
+      "recurso_visual": "Quadro de inferências 3 colunas e grelha de pistas audiovisuais A4 P&B",
+      "criterios_evidencia": [
+        "O aluno identifica a ideia principal de um suporte audiovisual com apoio de gestos e imagens?",
+        "O aluno ajuda um colega a compreender instruções ou conceitos simples da tarefa?",
+        "O aluno participa em atividades de Show & Tell ou áudio gravado com respeito pluricultural?"
+      ],
+      "conexao_iave": "QECR VC (Pré-A1 / A1.1 / A1.2) — Mediação e Compreensão Audiovisual"
+    }
+  ],
+  "data_atualizacao": "2026-12-25",
+  "niveis_qecr_vc": {
+    "3_ano": "Pré-A1 a A1.1",
+    "4_ano": "A1.1 a A1.2",
+    "modos_comunicacao": [
+      "Receção (Compreensão oral e audiovisual; Compreensão escrita)",
+      "Produção (Oral e Escrita)",
+      "Interação (Oral e Escrita/Online)",
+      "Mediação (Mediar um texto; Mediar conceitos)"
+    ]
+  },
+  "avaliacao_marco_2026": {
+    "referencial": "Avaliação para a Aprendizagem — AE DGE/EduQA (Março 2026)",
+    "questoes_centrais": [
+      "Onde se encontram os alunos no seu percurso de aprendizagem?",
+      "Para onde devem progredir?",
+      "Que estratégias podem apoiar esse progresso?"
+    ],
+    "estrategias_chave": [
+      "Clarificar, compreender e partilhar os objetivos de aprendizagem e os critérios de sucesso (critérios de avaliação/verificação do sucesso).",
+      "Promover o diálogo, bem como realizar atividades e tarefas eficazes que permitam recolher informação sobre a aprendizagem.",
+      "Dar feedback que promova o desenvolvimento da aprendizagem.",
+      "Promover a aprendizagem entre pares.",
+      "Implicar os alunos como agentes da sua aprendizagem."
+    ]
+  }
+}

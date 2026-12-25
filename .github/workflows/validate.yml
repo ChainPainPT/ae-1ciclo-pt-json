@@ -1,0 +1,17 @@
+name: Validate AE 1.º Ciclo JSON
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate schema, PT-PT, graph & Zero-PII
+        run: node validate.mjs

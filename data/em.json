@@ -1,0 +1,2331 @@
+{
+  "disciplina": "Estudo do Meio",
+  "ciclo": "1.º Ciclo",
+  "versao_documental": "AE Estudo do Meio 1.º Ciclo (1.º-4.º Ano · DGE/EduQA, Março 2026) + TIMSS 2023 + PA/ModA",
+  "versao_metodologica": "IBSE (Modelo 5E) + Glossário Analógico + Interseção Geometria/Espaço",
+  "metodologias_chave": [
+    "IBSE (Inquiry-Based Science Education)",
+    "Modelo 5E",
+    "Glossário Analógico"
+  ],
+  "data_atualizacao": "2026-12-25",
+  "meta_dados": {
+    "fontes": [
+      "TIMSS 2019",
+      "TIMSS 2023",
+      "PA 2022",
+      "PA 2024",
+      "PIRLS 2021"
+    ],
+    "foco_recuperacao": [
+      "Processos Causais",
+      "Vocabulário Geográfico/Científico",
+      "Abstração Espacial"
+    ]
+  },
+  "modulos": [
+    {
+      "id": "em_ciencias_fisicas_mudanca_estado",
+      "titulo": "Investigação: Para onde foi a água?",
+      "anos": [
+        3,
+        4
+      ],
+      "dominio": "Ciências Físicas / Natureza",
+      "dificuldade_iave": {
+        "taxa_erro": "Alta em Raciocínio (12.3% sucesso)",
+        "descricao": "Dificuldade em explicar fenómenos (ex: condensação) cientificamente. Memorização sem compreensão.",
+        "fonte": "TIMSS 2019 / PA 2024"
+      },
+      "metodologia_ativa": {
+        "nome": "Modelo 5E",
+        "fases": [
+          "Engage",
+          "Explore",
+          "Explain",
+          "Elaborate",
+          "Evaluate"
+        ]
+      },
+      "prompt_instruction": "Gera um guião experimental. Fase Engage: Começa com uma pergunta disparadora ('Porque é que o espelho da casa de banho fica embaciado?'). Fase Explore: Experiência prática com água quente e um vidro frio. Só na fase Explain deves fornecer o vocabulário 'Condensação'.",
+      "recursos_digitais": "Sugerir simulador PhET: States of Matter."
+    },
+    {
+      "id": "em_historia_tempo",
+      "titulo": "Linha do Tempo Comparativa",
+      "anos": [
+        3,
+        4
+      ],
+      "dominio": "Sociedade / História",
+      "dificuldade_iave": {
+        "descricao": "Abstração temporal (séculos, milénios). Confusão entre o tempo vivido (avós) e tempo histórico (D. Afonso Henriques).",
+        "fonte": "Estudos Nacionais"
+      },
+      "metodologia_ativa": {
+        "nome": "História Concreta",
+        "recurso": "Linha do Tempo Visual"
+      },
+      "prompt_instruction": "Cria instrução para construir uma fita do tempo na sala. 1 cm = 1 ano. Marca: Nascimento do Aluno, Nascimento dos Pais, 25 de Abril, Implantação da República. Objetivo: Visualizar a distância física entre os eventos."
+    },
+    {
+      "id": "em_anti_decoreba_visual",
+      "titulo": "Estudo do Meio Anti-Decoreba (Causa-Efeito & Tempo Vivido)",
+      "anos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Sociedade, Natureza e Ciência Experimental",
+      "dificuldade_iave": {
+        "taxa_erro": "Elevada (memorização mnemónica e dupla penalização leitora)",
+        "descricao": "Sobrecarga de listas decoradas na véspera dos testes (dinastias, datas, órgãos) e penalização de alunos com leitura lenta em questionários extensos.",
+        "fonte": "Estudos 1.º CEB / Comunidades Docentes"
+      },
+      "prompt_instruction": "Substitui questionários extensos de memorização por tabelas de causa-consequência, legendagem visual, linha do tempo vivida e resposta guiada."
+    },
+    {
+      "id": "em_arquitetura_hibrida_grr",
+      "titulo": "Cruzamento Instrução Explícita + Descoberta Guiada (GRR 3-Passos & Séculos)",
+      "anos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Natureza, Sociedade e Investigação Científica (CTSA)",
+      "dificuldade_iave": {
+        "taxa_erro": "Descoberta pura não assistida é prejudicial (d = -0,38, Alfieri et al. 2011); falhas graves na conversão de séculos (1143 -> Séc. XII)",
+        "descricao": "Pedir a alunos de 6-10 anos que descubram vocabulário científico arbitrário ou algoritmos temporais sem instrução explícita prévia consolida conceções erróneas.",
+        "fonte": "Alfieri et al. (2011, d = 0,50) · Klahr (2009) · Relatório ModA 2025"
+      },
+      "metodologia_ativa": {
+        "nome": "Libertação Gradual de Responsabilidade (GRR: Eu Faço -> Nós Fazemos -> Tu Fazes)",
+        "sequencia": "1. Instrução Explícita de Vocabulário/Regra ('Eu Faço') -> 2. Experiência/Descoberta Guiada com Perguntas Socráticas ('Nós Fazemos') -> 3. Síntese Causa-Efeito Autónoma ('Tu Fazes')"
+      },
+      "prompt_instruction": "Nunca inicies pela descoberta pura sem modelo. Fase 1 ('Eu Faço'): ensina explicitamente o vocabulário arbitrário (ex.: evaporação/condensação ou regra dos séculos 1143 -> 11+1 = Séc. XII). Fase 2 ('Nós Fazemos'): investigação guiada com perguntas socráticas e tabela de Teste Justo. Fase 3 ('Tu Fazes'): síntese causa-efeito com fading de andaimes no Nível 3."
+    }
+  ],
+  "itens": [
+    {
+      "id": "em-1a-soc-corpo",
+      "ano": [
+        1
+      ],
+      "dominio": "Natureza",
+      "subdominio": "O Seu Corpo",
+      "conteudo_dge": "Higiene do corpo, saúde oral e alimentação.",
+      "tags_pesquisa": [
+        "corpo",
+        "higiene",
+        "dentes",
+        "saúde",
+        "lavar mãos"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Higiene Corporal (%) ou Score (1-5)",
+        "mapeamento_score": {
+          "0-40": "Crítico",
+          "40-60": "Risco",
+          "60-80": "OK",
+          "80-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100,
+          "tipo": "percentagem"
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Aluno pratica higiene diária?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        },
+        {
+          "criterio": "Conhece passos corretos (6 passos lavar mãos)?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        }
+      ],
+      "estrutura_cra": {
+        "concreto": "Demonstração prática: lavar mãos com água e sabão visível",
+        "representacao": "Cartaz sequência 6 passos ilustrados",
+        "abstrato": "Regra geral: 'Germes causam doenças; higiene previne doenças'"
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "higiene_critica",
+          "threshold": "< 40%",
+          "recomendacao": "Rotina Visual Higiene",
+          "urgencia": "critica",
+          "duracao_estimada": "2 semanas",
+          "recursos": [
+            "cartaz_higiene",
+            "guia_passos_maos"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "cartaz_higiene": {
+          "id": "cartaz_h",
+          "titulo": "Cartaz: 6 Passos Lavar Mãos",
+          "tipo": "imagem",
+          "download_url": "s3://em/higiene/cartaz.pdf"
+        },
+        "guia_passos_maos": {
+          "id": "guia_m",
+          "titulo": "Guia: Passos Corretos",
+          "tipo": "guia",
+          "download_url": "s3://em/higiene/passos.pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Rotina Visual: cartaz com passos de higiene",
+        "Dramatização: demonstrar lavagem de mãos correta"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Sequência de imagens; demonstração guiada",
+        "nivel_2_padrao": "Lista escrita de passos; prática autónoma",
+        "nivel_3_desafio": "Explicar porque cada passo é importante; ensinar a colegas"
+      }
+    },
+    {
+      "id": "em-2a-tec-flutuacao",
+      "ano": [
+        2
+      ],
+      "dominio": "Pensamento Científico",
+      "subdominio": "Metodologia Experimental",
+      "conteudo_dge": "Experiências sobre flutuação e densidade de materiais.",
+      "tags_pesquisa": [
+        "flutuação",
+        "experiências",
+        "densidade",
+        "materiais",
+        "flutua",
+        "afunda",
+        "água salgada",
+        "impulsão",
+        "ovo",
+        "teste justo"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Metodologia Científica (%) ou Compreensão Densidade",
+        "mapeamento_score": {
+          "0-25": "Crítico",
+          "25-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Aluno faz previsão antes de testar?",
+          "escala": [
+            "Não",
+            "Sim"
+          ],
+          "peso": 0.33
+        },
+        {
+          "criterio": "Regista resultado corretamente?",
+          "escala": [
+            "Não",
+            "Sim"
+          ],
+          "peso": 0.33
+        },
+        {
+          "criterio": "Explica causa (densidade)?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.34
+        }
+      ],
+      "estrutura_cra": {
+        "concreto": "Mergulhar objetos reais (cortiça, pedra, plástico) na água",
+        "representacao": "Tabela previsão (Verde=flutua, Vermelho=afunda) vs resultado real",
+        "abstrato": "Regra: 'Materiais menos densos flutuam; mais densos afundam'"
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "40-50%",
+        "descricao": "Descrição sem explicação. Alunos descrevem ('cortiça flutua') mas não explicam causa ('porque é leve').",
+        "fonte": "Provas de Aferição 2024"
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "flutuacao_critica",
+          "threshold": "< 50%",
+          "recomendacao": "Método Científico Estruturado: Previsão-Teste-Conclusão",
+          "urgencia": "critica",
+          "duracao_estimada": "3 semanas",
+          "recursos": [
+            "template_previsao_teste",
+            "guia_explicacao_causal"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "template_previsao_teste": {
+          "id": "template_ft",
+          "titulo": "Template: Tabela Previsão-Teste",
+          "tipo": "template",
+          "download_url": "s3://em/flutuacao/tabela.docx"
+        },
+        "guia_explicacao_causal": {
+          "id": "guia_ec",
+          "titulo": "Guia: Explicar Porque (Densidade)",
+          "tipo": "guia",
+          "download_url": "s3://em/flutuacao/causal.pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Previsão ANTES de Testar",
+        "Conclusão Estruturada: 'O que aconteceu? Porque? Qual a regra?'"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Tabela imagens; Verde/Vermelho; professor guia conclusão",
+        "nivel_2_padrao": "Tabela sem imagens; alunos escrevem hipótese e conclusão",
+        "nivel_3_desafio": "Variações complexas; exploração densidade com novos materiais"
+      }
+    },
+    {
+      "id": "em-3a-cientifico-causa-efeito",
+      "ano": [
+        2,
+        3
+      ],
+      "dominio": "Pensamento Científico",
+      "subdominio": "Raciocínio Causal",
+      "conteudo_dge": "Identificar relações de causa-efeito em fenómenos naturais.",
+      "tags_pesquisa": [
+        "causa",
+        "efeito",
+        "raciocínio",
+        "científico",
+        "porque",
+        "experiência",
+        "erosão"
+      ],
+      "dificuldade_iave": {
+        "percentagem_erro": 87,
+        "descricao": "Descrições lineares sem explicação causal. O aluno descreve o que vê, mas não explica o porquê de ter acontecido.",
+        "fonte": "IAVE Provas de Aferição 2024; TIMSS 2019 (Domínio Raciocinar: 12.3% sucesso)",
+        "armadilha_cognitiva": "Focar apenas no resultado final (ex: 'A rocha partiu-se') esquecendo a identificação do agente causador que provocou a ação (ex: 'A força da água partiu a rocha')."
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Descrever sem explicar ('a planta morreu' sem dizer 'porque não teve água').",
+          "distrator_gerado": "Opção que descreve o resultado sem usar linguagem causal ('porque', 'devido a')."
+        },
+        {
+          "erro_comum": "Confundir correlação com causa.",
+          "distrator_gerado": "Opção que apresenta dois eventos simultâneos como causa-efeito sem ligação real."
+        }
+      ],
+      "agente_ia_responsavel": "Laboratório 5E",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: O agente deve gerar modelos de resposta que obriguem o aluno a usar o vocabulário causal explícito ('porque', 'devido a', 'por isso', 'como consequência'). A IA deve gerar sempre 'Diagramas de Setas' [Causa] -> [Efeito] para o aluno preencher.",
+      "modelo_5e": {
+        "engage": {
+          "tipo": "Conflito Cognitivo",
+          "descricao": "Apresentar um mistério: mostrar duas pedras, uma afiada/pontiaguda e outra muito arredondada e lisa apanhada no fundo de um rio. Perguntar: 'Alguém andou a lixar esta pedra com uma lixa? Como ficou assim?'"
+        },
+        "explore": {
+          "atividade": "Simulação de Erosão Hídrica",
+          "instrucao": "Colocar pedaços de giz ou açúcar em cubos dentro de um frasco com água e algumas pedrinhas. Fechar e agitar vigorosamente. Observar como a fricção na água arredonda rapidamente as arestas do giz/açúcar."
+        },
+        "explain": {
+          "conceito": "Erosão Hídrica e Fricção",
+          "texto_apoio": "A água rápida dos rios arrasta as pedras que batem umas nas outras e no fundo (causa), o que faz com que, ao longo de muitos anos, fiquem lisas e arredondadas (efeito)."
+        },
+        "elaborate": {
+          "aplicacao": "Transpor o conceito: Como é que isto explica a formação da areia que pisamos na praia?"
+        },
+        "evaluate": {
+          "desafio": "Preencher o diagrama Causa-Efeito no quadro e escrever uma justificação científica completa sobre a pedra arredondada, utilizando obrigatoriamente a palavra 'porque'."
+        }
+      },
+      "estrutura_cra": {
+        "concreto": "Observar fenómeno real (pedras arredondadas do rio vs. pedras pontiagudas da serra)",
+        "representacao": "Diagrama setas: CAUSA → EFEITO",
+        "abstrato": "Vocabulário formal: 'porque', 'por isso', 'então', 'consequência'"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Diagramas pré-preenchidos; completar com imagens",
+        "nivel_2_padrao": "Diagramas vazios; escrever causa e efeito",
+        "nivel_3_desafio": "Cadeias causais múltiplas (A→B→C)"
+      }
+    },
+    {
+      "id": "em-3a-nat-astros",
+      "ano": [
+        3
+      ],
+      "dominio": "Natureza",
+      "subdominio": "Localização e Orientação",
+      "conteudo_dge": "Pontos cardeais, orientação pelo Sol, Sistema Solar.",
+      "tags_pesquisa": [
+        "pontos cardeais",
+        "norte sul",
+        "bússola",
+        "sistema solar",
+        "orientação",
+        "sol nascente poente"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Orientação Espacial (%) ou Conhecimento Astros",
+        "mapeamento_score": {
+          "0-40": "Crítico",
+          "40-60": "Risco",
+          "60-80": "OK",
+          "80-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Identifica pontos cardeais?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        },
+        {
+          "criterio": "Conhece Sistema Solar (ordem planetas)?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        }
+      ],
+      "estrutura_cra": {
+        "concreto": "Sair ao exterior e localizar Norte pelo Sol",
+        "representacao": "Rosa dos ventos com mnemónica NSEO",
+        "abstrato": "Conceito de órbita e posição relativa dos planetas"
+      },
+      "triggers_recomendacao": {
+        "trigger_risco": {
+          "nome": "astros_risco",
+          "threshold": "< 60%",
+          "recomendacao": "Orientação Real + Modelo Sistema Solar",
+          "urgencia": "alta",
+          "duracao_estimada": "2 semanas",
+          "recursos": [
+            "mnemonica_pceo",
+            "modelo_sistema_solar"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "mnemonica_pceo": {
+          "id": "mnem_pc",
+          "titulo": "Mnemónica N-E-S-O (sentido dos ponteiros do relógio): Nunca Esqueças o Sol a Oeste",
+          "tipo": "guia",
+          "download_url": "s3://em/astros/mnemonica.pdf"
+        },
+        "modelo_sistema_solar": {
+          "id": "modelo_ss",
+          "titulo": "Modelo: Sistema Solar com Bolas",
+          "tipo": "template",
+          "download_url": "s3://em/astros/modelo.pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Orientação prática no recreio",
+        "Construção modelo Sistema Solar com bolas"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Rosa dos ventos grande; movimento corporal",
+        "nivel_2_padrao": "Mapa com pontos cardeais; localizar lugares",
+        "nivel_3_desafio": "Navegação real com bússola; planetas com distâncias à escala"
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-3a-geo-orientacao-mapas",
+          "competencia": "Orientação espacial básica (pontos cardeais e referenciais no terreno)",
+          "sinal_falha": "Não associa o nascer do Sol a Este nem usa a rosa dos ventos corretamente.",
+          "atividade_recuperacao": "Atividade no recreio ao meio-dia/manhã para marcar N/S/E/O no chão com giz usando a sombra e a posição aparente do Sol."
+        }
+      ]
+    },
+    {
+      "id": "em-Xa-temporal-sequencia",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Perceção Temporal",
+      "subdominio": "Sequência Temporal",
+      "conteudo_dge": "Ordenar acontecimentos no tempo. Sequências e durações.",
+      "tags_pesquisa": [
+        "sequência",
+        "antes depois",
+        "tempo",
+        "ordem",
+        "cronologia",
+        "primeiro segundo"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Compreensão Temporal (%) ou Sequência",
+        "mapeamento_score": {
+          "0-30": "Crítico",
+          "30-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Ordena sequências de 4+ imagens?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        },
+        {
+          "criterio": "Usa vocabulário temporal correto?",
+          "escala": [
+            "Não",
+            "Sim"
+          ],
+          "peso": 0.5
+        }
+      ],
+      "estrutura_cra": {
+        "concreto": "Cartas físicas para reordenar (ciclo borboleta)",
+        "representacao": "Linha do tempo visual com setas",
+        "abstrato": "Vocabulário: 'antes', 'depois', 'durante', 'simultaneamente'"
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "ALTO",
+        "descricao": "Grandes fragilidades em localizar acontecimentos no tempo. Confundem simultaneidade com sequência.",
+        "fonte": "Provas de Aferição 2024"
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "temporal_critica",
+          "threshold": "< 50%",
+          "recomendacao": "Cronologias Visuais + Palavras Temporais Gestos",
+          "urgencia": "critica",
+          "duracao_estimada": "4 semanas",
+          "recursos": [
+            "cartas_sequencia",
+            "guia_palavras_temporais"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "cartas_sequencia": {
+          "id": "cartas_seq",
+          "titulo": "Cartas: Reordenar Sequências (Ciclo Borboleta)",
+          "tipo": "imagem",
+          "download_url": "s3://em/temporal/cartas.zip"
+        },
+        "guia_palavras_temporais": {
+          "id": "guia_pt",
+          "titulo": "Guia: Antes/Depois/Durante com Gestos",
+          "tipo": "guia",
+          "download_url": "s3://em/temporal/palavras.pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Cartas para reordenar fisicamente",
+        "Gestos corporais para vocabulário temporal"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "3-4 cartas grandes; apoio visual forte",
+        "nivel_2_padrao": "5-6 cartas; ordenar e explicar oralmente",
+        "nivel_3_desafio": "8+ cartas; criar próprias sequências; explicar por escrito"
+      }
+    },
+    {
+      "id": "em-4a-temporal-cronologias",
+      "ano": [
+        4
+      ],
+      "dominio": "Perceção Temporal",
+      "subdominio": "Cronologias e Linhas do Tempo",
+      "conteudo_dge": "Construir e interpretar linhas do tempo. Datas e períodos.",
+      "tags_pesquisa": [
+        "linha do tempo",
+        "friso cronológico",
+        "datas",
+        "séculos",
+        "cronologia",
+        "história"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Compreensão Cronologias (%) ou Localização Temporal",
+        "mapeamento_score": {
+          "0-30": "Crítico",
+          "30-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Localiza eventos na linha do tempo?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        },
+        {
+          "criterio": "Compreende escalas (dia, semana, ano, século)?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        }
+      ],
+      "estrutura_cra": {
+        "concreto": "Linha do tempo pessoal (nascimento até hoje)",
+        "representacao": "Friso cronológico na parede com eventos históricos",
+        "abstrato": "Conceito de escala temporal: 1 dia vs 1 semana vs 1 ano vs século"
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "52%",
+        "descricao": "Dificuldade em localizar eventos no tempo. Confundem séculos. Escalas temporais complexas.",
+        "fonte": "Provas de Aferição 2024"
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "cronologias_critica",
+          "threshold": "< 50%",
+          "recomendacao": "Linha do Tempo Pessoal + Escalas Temporais Comparadas",
+          "urgencia": "alta",
+          "duracao_estimada": "3 semanas",
+          "recursos": [
+            "template_linha_pessoal",
+            "escala_temporal_visual"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "template_linha_pessoal": {
+          "id": "template_lp",
+          "titulo": "Template: Linha do Tempo Pessoal",
+          "tipo": "template",
+          "download_url": "s3://em/cronologia/pessoal.docx"
+        },
+        "escala_temporal_visual": {
+          "id": "escala_tv",
+          "titulo": "Visual: 1 dia vs 1 semana vs 1 ano vs século",
+          "tipo": "imagem",
+          "download_url": "s3://em/cronologia/escala.pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Linha do tempo pessoal como ponto de partida",
+        "Comparação visual de escalas temporais"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Linha simples; 3-4 eventos pessoais",
+        "nivel_2_padrao": "Linha mista pessoal + histórica",
+        "nivel_3_desafio": "Múltiplas escalas; séculos; converter anos para séculos"
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-Xa-temporal-sequencia",
+          "competencia": "Ordenação de acontecimentos (\"antes / durante / depois\") e noção de duração e década",
+          "sinal_falha": "Coloca acontecimentos fora de ordem ou não consegue calcular quantos anos passaram entre duas datas.",
+          "atividade_recuperacao": "Construir primeiro uma linha do tempo pessoal/familiar em papel quadriculado (1 quadrícula = 10 anos ou 1 século) antes de passar à História de Portugal."
+        }
+      ]
+    },
+    {
+      "id": "em-4a-hist-portugal",
+      "ano": [
+        4
+      ],
+      "dominio": "Sociedade",
+      "subdominio": "História de Portugal",
+      "conteudo_dge": "Factos-chave da História de Portugal (Primeiros Povos, Romanização, 1143, 1383–1385, 1500, 1580–1640, 1755, 1910, 1974 e integração europeia).",
+      "tags_pesquisa": [
+        "história portugal",
+        "D. Afonso Henriques",
+        "descobrimentos",
+        "25 de abril",
+        "reis",
+        "datas",
+        "1.a dinastia",
+        "1143",
+        "1179",
+        "1249",
+        "1383-1385",
+        "carta de foral",
+        "descobrimentos sec xv",
+        "recoletoras vs agropastoris",
+        "evolucao territorial",
+        "primeiros povos",
+        "iberos celtas lusitanos",
+        "viriato",
+        "fenicios gregos cartagineses",
+        "romanizacao muculmanos",
+        "condado portucalense",
+        "batalha sao mamede 1128",
+        "tratado de zamora 1143",
+        "manifestis probatum 1179",
+        "conquista do algarve 1249",
+        "tratado de alcanizes 1297",
+        "restauracao independencia 1640",
+        "terramoto 1755 invasoes francesas",
+        "republica 1910 estado novo",
+        "25 de abril 1974",
+        "uniao europeia"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Conhecimento História Portugal (%) ou Factos Históricos",
+        "mapeamento_score": {
+          "0-30": "Crítico",
+          "30-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Memoriza datas principais?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        },
+        {
+          "criterio": "Explica porque cada data é importante?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        }
+      ],
+      "estrutura_cra": {
+        "concreto": "Dramatização de eventos históricos (role-play)",
+        "representacao": "Friso cronológico 6 datas-chave com imagens",
+        "abstrato": "Conexão causa-efeito: 'Antes de 1143 não havia país; depois de 1143 Portugal nasceu'"
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "Fragilidade recorrente em cronologia, fontes e anacronismo (AE 4.º Ano)",
+        "descricao": "Dificuldade frequente em ordenar factos da Crise de 1383–1385, relacionar marcos da Formação de Portugal (1143) com a conquista tardia do Algarve (1249), interpretar documentos históricos (Carta de Foral), situar os Descobrimentos no século XV e distinguir comunidades recoletoras de agropastoris.",
+        "fonte": "AE Estudo do Meio 4.º Ano & Referenciais ModA integrados (sem prova ModA autónoma de EM)"
+      },
+      "triggers_recomendacao": {
+        "trigger_turma_baixa": {
+          "nome": "historia_baixa",
+          "threshold": "< 50%",
+          "recomendacao": "Narrativa Histórica com Antes/Depois + Dramatização",
+          "urgencia": "alta",
+          "duracao_estimada": "4 semanas",
+          "recursos": [
+            "friso_cronologico",
+            "guia_antes_depois_historia"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "friso_cronologico": {
+          "id": "friso_chist",
+          "titulo": "Friso: 6 Datas-Chave Portugal (1143-1974)",
+          "tipo": "imagem",
+          "download_url": "s3://em/historia/friso.pdf"
+        },
+        "guia_antes_depois_historia": {
+          "id": "guia_adh",
+          "titulo": "Guia: Antes/Depois Cada Evento Histórico",
+          "tipo": "guia",
+          "download_url": "s3://em/historia/antes_depois.pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Narrativa histórica com 'antes/depois'",
+        "Dramatização de eventos-chave",
+        "Cruzar Duplo Suporte Articulado ModA (excerto de fonte histórica / Carta de Foral + Friso Cronológico Proporcional SVG + mapa histórico `mapa_peninsula_iberica` dos primeiros povos, romanização e evolução territorial 1128 → 1297)",
+        "Contrastes explícitos: comunidades recoletoras (nómadas) vs. agropastoris (sedentárias), legados dos povos do Mediterrâneo/Romanos/Muçulmanos, Formação de Portugal (1128–1297) e Crise de 1383–1385 (fim da 1.ª Dinastia → início da 2.ª Dinastia)"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "3 datas principais; imagens grandes; história oral",
+        "nivel_2_padrao": "6 datas; friso ilustrado; perguntas Antes/Depois",
+        "nivel_3_desafio": "Pesquisa adicional; conexões entre eventos"
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-Xa-temporal-sequencia",
+          "competencia": "Noção de passado próximo/distante e sequência cronológica básica",
+          "sinal_falha": "Baralha épocas muito distantes (ex.: Primeiros Povos vs Descobrimentos vs 25 de Abril) por decorar datas soltas sem linha visual.",
+          "atividade_recuperacao": "Ordenar 6 cartões ilustrados com marcos da História de Portugal num fio de cordel na sala antes de associar as datas exatas."
+        },
+        {
+          "id": "em-4a-temporal-cronologias",
+          "competencia": "Leitura de séculos (ex.: século XII = anos 1101–1200) e interpretação de linhas do tempo",
+          "sinal_falha": "Acha que o ano 1143 pertence ao século XI em vez do século XII.",
+          "atividade_recuperacao": "Regra visual \"primeiros algarismos + 1\": treinar em tabela rápida converter 5 datas famosas em séculos."
+        }
+      ],
+      "alertas_iave": "Foco AE/ModA (cruzar Duplo Suporte Articulado e mapa_peninsula_iberica): trabalhar Primeiros Povos (comunidades recoletoras vs. agropastoris, Iberos, Celtas, Lusitanos/Viriato, Fenícios/Gregos/Cartagineses), Romanização e Visigodos, presença muçulmana, Formação de Portugal na 1.ª Dinastia (Condado Portucalense, São Mamede 1128, Zamora 1143, Manifestis Probatum 1179, conquista do Algarve 1249 e Tratado de Alcanizes 1297), Crise de 1383–1385 e Descobrimentos, perda da independência em 1580 e Restauração em 1640 (D. João IV), Terramoto de 1755, Invasões Francesas, República (1910), Estado Novo, 25 de Abril (1974) e integração europeia — combatendo o anacronismo territorial (em 1143 Portugal ainda não incluía o Algarve).",
+      "distratores_iave": [
+        {
+          "erro_comum": "Anacronismo geográfico: achar que em 1143 Portugal já chegava ao Algarve.",
+          "distrator_gerado": "Afirmar que D. Afonso Henriques governou o Algarve logo após o Tratado de Zamora de 1143 (só conquistado em 1249 com D. Afonso III)."
+        },
+        {
+          "erro_comum": "Trocar a ordem da Crise de 1383–1385 (alegar Aljubarrota antes de 1383 ou atribuir à 1.ª Dinastia o que já inicia a 2.ª).",
+          "distrator_gerado": "Colocar a Batalha de Aljubarrota antes da morte de D. Fernando (1383)."
+        },
+        {
+          "erro_comum": "Confundir comunidades recoletoras nómadas com agropastoris sedentárias ou desconhecer a função jurídica da Carta de Foral.",
+          "distrator_gerado": "Descrever uma Carta de Foral como carta pessoal ou atribuir agricultura fixa a grupos recoletor-caçadores."
+        }
+      ]
+    },
+    {
+      "id": "em-4a-nat-sistemas",
+      "ano": [
+        4
+      ],
+      "dominio": "Natureza",
+      "subdominio": "Corpo Humano",
+      "conteudo_dge": "Os 5 Sistemas do Corpo Humano (Digestivo, Respiratório, Circulatório, Excretor e Reprodutor), integração fisiológica e hábitos de vida saudável.",
+      "tags_pesquisa": [
+        "digestão",
+        "respiração",
+        "coração",
+        "sistemas corpo",
+        "órgãos",
+        "pulmões",
+        "excretor",
+        "rins",
+        "urina",
+        "alvéolos",
+        "quimo",
+        "epiglote",
+        "sistema digestivo",
+        "sistema excretor",
+        "sistema respiratorio",
+        "sistema circulatorio",
+        "filtracao renal",
+        "absorcao nutrientes",
+        "trocas gasosas"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Compreensão Sistemas Corpo (%) ou Score",
+        "mapeamento_score": {
+          "0-30": "Crítico",
+          "30-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Distingue trajeto alimento vs ar?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        },
+        {
+          "criterio": "Conhece funções básicas de cada sistema?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        }
+      ],
+      "estrutura_cra": {
+        "concreto": "Maqueta de Circuito Integrado de Tubos (Transporte Sanguíneo entre Intestino Delgado, Alvéolos Pulmonares, Coração e Rins)",
+        "representacao": "Diagrama de Fluxos Sistémicos Integrados dos 5 sistemas (Digestivo, Respiratório, Circulatório, Excretor e Reprodutor) com setas de transporte sanguíneo (azul/vermelho/amarelo)",
+        "abstrato": "Integração fisiológica simplificada (AE 4.º ano): nutrientes passam do intestino para o sangue, o oxigénio entra nos pulmões para o sangue e os rins filtram o sangue para formar a urina (sem analogia de filtro de café/gaze; pormenor celular [Enriquecimento · 2.º Ciclo])."
+      },
+      "dificuldade_iave": {
+        "percentagem_alunos": "42%",
+        "descricao": "Visão compartimentada dos órgãos em 'gavetas estanques', modelo do 'tubo contínuo' sem absorção intestinal e crença de que a urina resulta diretamente da água bebida (em vez da filtração do sangue nos rins).",
+        "fonte": "Provas de Aferição IAVE / TIMSS & Guia 4.º Ano 1.º Ciclo"
+      },
+      "triggers_recomendacao": {
+        "trigger_critico": {
+          "nome": "sistemas_critica",
+          "threshold": "< 50%",
+          "recomendacao": "Diagrama de Fluxos Sistémicos Integrados (Circulatório-Digestivo-Excretor) + Guia dos 5 Sistemas",
+          "urgencia": "critica",
+          "duracao_estimada": "3 semanas",
+          "recursos": [
+            "silhueta_sistemas_cores",
+            "diagrama_trajetos_separados"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "silhueta_sistemas_cores": {
+          "id": "silhueta_sc",
+          "titulo": "Silhueta: Sistemas Corpo com Cores",
+          "tipo": "imagem",
+          "download_url": "s3://em/sistemas/silhueta.pdf"
+        },
+        "diagrama_trajetos_separados": {
+          "id": "diagrama_ts",
+          "titulo": "Diagrama: Trajeto Alimento vs Ar",
+          "tipo": "imagem",
+          "download_url": "s3://em/sistemas/trajetos.pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Diagrama de Fluxos Sistémicos (AE 4.º ano — descrição simplificada): nutrientes passam do intestino delgado para o sangue e restos não aproveitados seguem para o intestino grosso",
+        "Circuito Sanguíneo-Renal: os rins filtram continuamente o sangue para produzir urina (proibido usar analogia mecânica de filtro de café pós-digestão)",
+        "Distinção do caminho do alimento vs. caminho do ar até aos pulmões (com [Enriquecimento · 2.º Ciclo] opcional: alvéolos e trocas gasosas O2/CO2)"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Associar cada um dos sistemas principais à sua função essencial num Diagrama de Fluxos com cores",
+        "nivel_2_padrao": "Completar o trajeto simplificado dos nutrientes até ao sangue, do ar até aos pulmões e da filtração do sangue nos rins num Diagrama de Fluxos Sistémicos",
+        "nivel_3_desafio": "[Enriquecimento] Explicar porque a urina não vem diretamente da água bebida relacionando Sistema Digestivo, Circulatório e Excretor e explorar as trocas nos alvéolos"
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-1a-soc-corpo",
+          "competencia": "Reconhecimento dos principais órgãos externos/internos e distinção entre os caminhos do ar, do alimento e do sangue",
+          "sinal_falha": "Vê os sistemas como gavetas isoladas, confunde estômago com intestino delgado na absorção ou acha que a água bebida cai diretamente para a bexiga.",
+          "atividade_recuperacao": "Traçar com marcadores de 3 cores num Diagrama de Fluxos Sistémicos o caminho do ar (azul), do alimento/nutrientes até ao sangue (verde) e da filtração do sangue nos rins (amarelo)."
+        }
+      ]
+    },
+    {
+      "id": "em-4a-tec-eletricidade",
+      "ano": [
+        4
+      ],
+      "dominio": "Pensamento Científico",
+      "subdominio": "Circuitos e Energia",
+      "conteudo_dge": "Circuitos elétricos simples, condutores e isoladores.",
+      "tags_pesquisa": [
+        "eletricidade",
+        "pilha",
+        "lâmpada",
+        "circuito",
+        "condutor",
+        "isolador",
+        "circuito eletrico",
+        "circuito aberto fechado",
+        "pilha interruptor lampada"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Compreensão Eletricidade (%) ou Circuitos",
+        "mapeamento_score": {
+          "0-30": "Crítico",
+          "30-50": "Risco",
+          "50-75": "OK",
+          "75-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Constrói circuito simples que funciona?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        },
+        {
+          "criterio": "Distingue condutores de isoladores?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        }
+      ],
+      "estrutura_cra": {
+        "concreto": "Kit físico: pilha + fios + lâmpada para montar",
+        "representacao": "Diagrama circuito simples com símbolos",
+        "abstrato": "Regra: 'Circuito fechado = corrente passa = lâmpada acende'"
+      },
+      "triggers_recomendacao": {
+        "trigger_risco": {
+          "nome": "eletricidade_risco",
+          "threshold": "< 50%",
+          "recomendacao": "Circuito Básico Primeiro + Teste Materiais",
+          "urgencia": "alta",
+          "duracao_estimada": "2 semanas",
+          "recursos": [
+            "kit_circuito_basico",
+            "tabela_condutores_isoladores"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "kit_circuito_basico": {
+          "id": "kit_cb",
+          "titulo": "Kit: Circuito Básico (Pilha+Fios+Lâmpada)",
+          "tipo": "guia",
+          "download_url": "s3://em/eletricidade/circuito.pdf"
+        },
+        "tabela_condutores_isoladores": {
+          "id": "tabela_ci",
+          "titulo": "Tabela: Testar Materiais (Condutor vs Isolador)",
+          "tipo": "template",
+          "download_url": "s3://em/eletricidade/tabela.docx"
+        }
+      },
+      "estrategia_intervencao": [
+        "Montagem prática de circuito simples",
+        "Teste de materiais: condutor ou isolador?"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Circuito pré-montado; apenas ligar",
+        "nivel_2_padrao": "Montar circuito do zero; testar 5 materiais",
+        "nivel_3_desafio": "Circuitos em série vs paralelo; investigar"
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-3a-cientifico-causa-efeito",
+          "competencia": "Previsão e verificação experimental (hipótese → teste → conclusão)",
+          "sinal_falha": "Não identifica porque é que a lâmpada não acende num circuito aberto.",
+          "atividade_recuperacao": "Testar com pilha, fios e lâmpada 3 montagens (circuito fechado, aberto e com material isolador) registando na grelha 5E \"Previ / Observei / Concluo\"."
+        }
+      ]
+    },
+    {
+      "id": "em-3a-cientifico-ciclo-agua",
+      "ano": [
+        3
+      ],
+      "dominio": "Pensamento Científico",
+      "subdominio": "Ciclos Naturais",
+      "conteudo_dge": "Ciclo da água: evaporação, condensação, precipitação.",
+      "tags_pesquisa": [
+        "ciclo água",
+        "evaporação",
+        "chuva",
+        "nuvens",
+        "condensação",
+        "precipitação"
+      ],
+      "formato_entrada": {
+        "tipo": "ficheiro_externo",
+        "aceita": [
+          "excel",
+          "csv"
+        ],
+        "exemplo_coluna_excel": "Compreensão Ciclo Água (%) ou Score",
+        "mapeamento_score": {
+          "0-40": "Crítico",
+          "40-60": "Risco",
+          "60-80": "OK",
+          "80-100": "Excelente"
+        },
+        "validacao": {
+          "min": 0,
+          "max": 100
+        }
+      },
+      "criterios_para_analise": [
+        {
+          "criterio": "Compreende que água muda de forma?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        },
+        {
+          "criterio": "Ordena fases do ciclo corretamente?",
+          "escala": [
+            "Não",
+            "Parcial",
+            "Sim"
+          ],
+          "peso": 0.5
+        }
+      ],
+      "estrutura_cra": {
+        "concreto": "Experiência: saco plástico com água à janela (ver condensação)",
+        "representacao": "Diagrama ciclo da água com setas coloridas",
+        "abstrato": "Vocabulário: 'A água EVAPORA (sobe), CONDENSA (nuvem), PRECIPITA (cai)'"
+      },
+      "triggers_recomendacao": {
+        "trigger_risco": {
+          "nome": "ciclo_agua_risco",
+          "threshold": "< 60%",
+          "recomendacao": "Experiência Visual (Saco Plástico) + Ciclo Desenho",
+          "urgencia": "media",
+          "duracao_estimada": "2 semanas",
+          "recursos": [
+            "experiencia_saco_plastico",
+            "diagrama_ciclo_agua"
+          ]
+        }
+      },
+      "recursos_disponiveis": {
+        "experiencia_saco_plastico": {
+          "id": "exp_sp",
+          "titulo": "Experiência: Saco Plástico com Água à Janela",
+          "tipo": "guia",
+          "download_url": "s3://em/cicloagua/saco.pdf"
+        },
+        "diagrama_ciclo_agua": {
+          "id": "diagrama_ca",
+          "titulo": "Diagrama: Ciclo da Água com Setas",
+          "tipo": "imagem",
+          "download_url": "s3://em/cicloagua/ciclo.pdf"
+        }
+      },
+      "estrategia_intervencao": [
+        "Experiência visual com saco plástico",
+        "Diagrama interativo ciclo da água"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Experiência guiada; 3 fases com gestos",
+        "nivel_2_padrao": "Diagrama para completar; vocabulário escrito",
+        "nivel_3_desafio": "Investigar outros ciclos (rocha, carbono)"
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-3a-cie-mudancas-estado",
+          "competencia": "Mudanças de estado físico da água (evaporação, condensação, solidificação)",
+          "sinal_falha": "Confunde evaporação com condensação na formação das nuvens e da chuva.",
+          "atividade_recuperacao": "Experiência do saco/frasco fechado ao sol (água líquida → vapor invisível → gotículas na tampa) associando cada etapa ao ciclo natural."
+        }
+      ]
+    },
+    {
+      "id": "em-4a-cie-est-mudanca",
+      "ano": [
+        4
+      ],
+      "dominio": "Natureza / Ciências Físicas",
+      "subdominio": "Materiais e Transformações",
+      "conteudo_dge": "Reconhecer mudanças de estado físico (fusão, solidificação, evaporação, condensação).",
+      "tags_pesquisa": [
+        "estados da matéria",
+        "água",
+        "experiência",
+        "calor",
+        "frio"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "N/A",
+        "percentagem_erro": 87,
+        "descricao": "Falha na explicação causal de fenómenos (ex: condensação no exterior de um copo frio). Baixo desempenho em raciocínio científico.",
+        "fonte": "TIMSS 2019; PA 2024 (Domínio Raciocinar: 12.3% sucesso) "
+      },
+      "agente_ia_responsavel": "Laboratório 5E",
+      "modelo_5e": {
+        "engage": {
+          "tipo": "Evento Discrepante",
+          "descricao": "Mostrar lata de refrigerante gelada a 'suar'. Perguntar: 'A lata está a chorar? A água saiu de dentro através do metal?' (Conflito Cognitivo)."
+        },
+        "explore": {
+          "atividade": "Experiência controlo de variáveis.",
+          "materiais": [
+            "Lata vazia",
+            "Lata com gelo",
+            "Lata com água quente"
+          ],
+          "registo": "Tabela de observação de gotas no exterior."
+        },
+        "explain": {
+          "conceito": "Condensação",
+          "texto_apoio": "O vapor de água invisível no ar transforma-se em líquido quando toca numa superfície fria.",
+          "vocabulario_chave": [
+            "Condensação",
+            "Vapor",
+            "Superfície"
+          ]
+        },
+        "elaborate": {
+          "aplicacao": "Formação do orvalho, embaciamento de vidros no carro, espelho da casa de banho."
+        },
+        "evaluate": {
+          "desafio": "Desenhar o modelo de partículas (simplificado) ou explicar um novo cenário (transferência)."
+        }
+      },
+      "simulacao_digital": {
+        "recurso": "PhET - States of Matter: Basics",
+        "guiao_exploracao": "O que acontece às 'bolinhas' (partículas) quando aumentas o calor? Desenha o antes e depois."
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-3a-cie-mudancas-estado",
+          "competencia": "Identificação dos estados sólido, líquido e gasoso e efeito do calor/frio",
+          "sinal_falha": "Pensa que a água \"desaparece\" quando evapora ou confunde fusão com dissolução.",
+          "atividade_recuperacao": "Comparar gelo a derreter num copo (mudança de estado) vs sal na água (dissolução) com registo visual antes/depois."
+        }
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões ilustrados do ciclo da água (gelo, água líquida, vapor) com setas de aquecimento e arrefecimento para legendar fusão, solidificação, evaporação e condensação.",
+        "nivel_2_padrao": "Associação de fenómenos do quotidiano (orvalho, gelo a derreter, roupa a secar, gelo no congelador) à respetiva mudança de estado físico.",
+        "nivel_3_desafio": "Conceção autónoma de um teste justo para investigar um fator que acelera a evaporação (calor ou vento), explicando a conservação da água sem guião."
+      }
+    },
+    {
+      "id": "em-3a-cie-mudancas-estado",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Natureza / Ciências Físicas",
+      "subdominio": "Materiais e Transformações",
+      "conteudo_dge": "Identificar mudanças de estado físico da água (fusão, evaporação, condensação, solidificação).",
+      "tags_pesquisa": [
+        "água",
+        "experiência",
+        "condensação",
+        "ciclo da água",
+        "mudancas de estado",
+        "fusao solidificacao evaporacao condensacao"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "TIMSS 2023 Ciências: 511 pts (Conhecer = 506 pts)",
+        "percentagem_erro_nacional": "TIMSS 2023 Ciências 4.º ano: 511 pts (fragilidade qualitativa em itens de explicação causal e justificação)",
+        "descricao": "Alunos sabem os nomes (solidificação) mas não conseguem explicar o fenómeno (ex: condensação no copo gelado).",
+        "fonte": "IAVE / TIMSS 2023 Ciências (4.º Ano)"
+      },
+      "agente_ia_responsavel": "Laboratório 5E",
+      "modelo_5e": {
+        "engage": "Evento Discrepante: Mostrar uma lata gelada a 'suar' num dia quente. Perguntar: 'A lata tem um furo? De onde vem a água?'",
+        "explore": "Experiência prática: Colorir a água dentro da lata. A água de fora sai incolor. Conclusão: não vem de dentro.",
+        "explain": "Introdução do conceito de vapor de água invisível no ar que arrefece.",
+        "elaborate": "Conectar com o embaciamento dos vidros do carro ou espelho do banho.",
+        "evaluate": "Desenho esquemático do processo."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões de ordenação de sequências (Gelo -> Água -> Vapor).",
+        "nivel_2_padrao": "Relatório de experiência simples (Previsão vs. Observação).",
+        "nivel_3_desafio": "Investigar como a temperatura afeta a velocidade da evaporação."
+      }
+    },
+    {
+      "id": "em-3a-geo-orientacao-mapas",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Sociedade e Natureza",
+      "subdominio": "Localização no Espaço, Plantas e Mapas",
+      "conteudo_dge": "Ler e interpretar mapas e plantas, utilizando grelhas de coordenadas, escalas geométricas, legendas e a rosa dos ventos.",
+      "tags_pesquisa": [
+        "mapas",
+        "plantas",
+        "rosa dos ventos",
+        "escala",
+        "coordenadas",
+        "orientação",
+        "planta itinerario"
+      ],
+      "dificuldade_iave": {
+        "percentagem_erro": 70,
+        "descricao": "Dificuldade na transição 3D-2D (da realidade para o mapa), incapacidade de interpretar escalas e fraca orientação relativa.",
+        "fonte": "PA de Matemática e Estudo do Meio (IAVE); Relatórios Didática Geometria",
+        "armadilha_cognitiva": "Raciocínio Egocêntrico: o aluno orienta o mapa pela sua própria posição física (ex: acha que o Norte é sempre 'para a frente' ou 'para cima' da folha) em vez do referencial geográfico. Dificuldade severa em imaginar a 'visão de cima' (vista de topo)."
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Norte = 'para cima da folha'.",
+          "distrator_gerado": "Opção que assume que o Norte muda quando o aluno roda a folha de papel."
+        },
+        {
+          "erro_comum": "Ignorar a escala do mapa.",
+          "distrator_gerado": "Opção que mede diretamente em centímetros no mapa sem converter pela escala gráfica."
+        }
+      ],
+      "agente_ia_responsavel": "Cartógrafo Digital",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: A IA DEVE forçar o uso da metodologia de visualização espacial. Os guiões gerados têm de incluir uma atividade de 'mudança de perspetiva' (ex: olhar para um objeto de lado vs. de cima) antes de abordar a planta arquitetónica ou geográfica.",
+      "modelo_5e": {
+        "engage": {
+          "atividade": "O Ponto de Vista do Pássaro.",
+          "instrucao": "Lançar o desafio: 'Como é que um pássaro a voar sobre a nossa escola vê o recreio?'"
+        },
+        "explore": {
+          "atividade": "Construção de Plantas Físicas (CRA).",
+          "instrucao": "Colocar objetos na mesa e desenhar o seu contorno apenas vistos estritamente de cima, treinando a abstração da planta 2D."
+        },
+        "explain": {
+          "atividade": "Gramática Cartográfica.",
+          "instrucao": "Introduzir os símbolos de legenda e a Rosa dos Ventos, explicando que o 'Norte' não muda quando rodamos o papel."
+        },
+        "elaborate": {
+          "atividade": "Itinerários e Grelhas.",
+          "instrucao": "Fornecer uma grelha alfanumérica de um distrito de Portugal e desenhar rotas, cruzando direções cardeais com a contagem de quadrículas (Matemática)."
+        },
+        "evaluate": {
+          "atividade": "O Desafio da Escala.",
+          "instrucao": "Dado um mapa com a indicação '1 cm = 10 km', usar uma régua para calcular a distância real entre duas cidades locais."
+        }
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Oferecer uma Rosa dos Ventos transparente em acetato para o aluno sobrepor fisicamente em qualquer ponto do mapa e evitar o raciocínio egocêntrico.",
+        "nivel_2_padrao": "Uso autónomo da régua e conversão linear através da escala gráfica simples.",
+        "nivel_3_desafio": "Desenhar a planta da sala de aula mantendo as proporções reais dos móveis, criando a própria chave de escala (ex: 1 quadrado do caderno = 1 metro)."
+      }
+    },
+    {
+      "id": "em-3a-geo-relevo-v2",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Sociedade e Natureza",
+      "subdominio": "Geografia Física - Relevo",
+      "conteudo_dge": "Identificar formas de relevo (planície, planalto, montanha, serra, vale) e localizar as principais serras de Portugal (mais altas a norte do Tejo: Serra da Estrela 1993 m, Gerês, Marão, Caramulo; a sul: Sintra, Arrábida, Caldeirão) e ilhas (Montanha do Pico 2351 m nos Açores, Pico Ruivo 1862 m na Madeira).",
+      "tags_pesquisa": [
+        "relevo",
+        "montanha",
+        "vale",
+        "planície",
+        "altitude",
+        "erosão",
+        "curvas de nivel",
+        "mapa topografico simples",
+        "cota altimetrica",
+        "serra",
+        "serra da estrela",
+        "montanha do pico",
+        "pico ruivo",
+        "geres marao caramulo sintra arrabida caldeirao",
+        "planalto",
+        "eduqa"
+      ],
+      "dificuldade_iave": {
+        "percentagem_erro": 45,
+        "descricao": "Défice de raciocínio causal. Os alunos descrevem a paisagem mas não explicam como ela se formou ou muda. Dificuldade severa com a abstração da palavra 'altitude'.",
+        "fonte": "PA 2022/2024",
+        "armadilha_cognitiva": "Confundir Altitude (medida a partir do Nível Médio do Mar) com Altura (medida a partir da base física local). Abordar as formas de relevo como elementos isolados e não como um sistema interligado."
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Altitude = Altura a partir do chão.",
+          "distrator_gerado": "Medir a montanha a partir da base local em vez do nível médio das águas do mar."
+        },
+        {
+          "erro_comum": "Achar que um vale é apenas um 'buraco'.",
+          "distrator_gerado": "Descrever o vale de forma isolada, sem mencionar as elevações que obrigatoriamente o formam."
+        }
+      ],
+      "agente_ia_responsavel": "Laboratório 5E / Geógrafo",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA (Interdisciplinaridade Matemática): Obrigatório incluir um problema matemático de 2 passos calculando a diferença de altitude (em metros) entre o topo de uma serra e um vale para forçar a quantificação do espaço.",
+      "modelo_5e": {
+        "engage": {
+          "atividade": "Desafio Sensorial.",
+          "instrucao": "O que acontece se deitares um balde de água no topo do Monte Everest? Para onde vai a água correr?"
+        },
+        "explore": {
+          "atividade": "Modelagem Física (CRA).",
+          "instrucao": "Construir uma maquete do relevo de Portugal com papel amachucado e fita-cola, pintando os relevos (altimetria)."
+        },
+        "explain": {
+          "atividade": "Conceitualização.",
+          "instrucao": "Ligar o relevo construído fisicamente aos conceitos formais do livro (montanha, vale, planalto)."
+        },
+        "elaborate": {
+          "atividade": "Cálculo de Desníveis.",
+          "instrucao": "Aplicar a regra interdisciplinar da IA: calcular matematicamente a diferença de altitude entre duas cordilheiras do mapa."
+        },
+        "evaluate": {
+          "atividade": "Evolução do Tempo.",
+          "instrucao": "Explicar como o vento e a água dos rios transformam a montanha ao longo de milhões de anos (processo de erosão)."
+        }
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Fornecer etiquetas textuais e táteis para o aluno colar diretamente nas formas de relevo da maquete construída.",
+        "nivel_2_padrao": "Realizar o registo numérico das altitudes num caderno e efetuar a subtração para calcular o desnível.",
+        "nivel_3_desafio": "Pesquisar e ordenar as 3 montanhas mais altas de Portugal Continental, construindo um gráfico de barras com a sua altitude."
+      }
+    },
+    {
+      "id": "em-4a-geo-rios-v2",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Natureza / Ciências da Terra",
+      "subdominio": "Recursos Hídricos",
+      "conteudo_dge": "Conhecer os principais rios de Portugal (internacionais: Tejo, Douro, Guadiana; nacionais: Mondego, Sado; afluentes/regionais: Zêzere, Arade; ribeiras nos Açores e Madeira), as suas utilidades e o vocabulário hídrico (nascente, leito, foz, margens, afluentes, albufeira).",
+      "tags_pesquisa": [
+        "rios",
+        "nascente",
+        "foz",
+        "afluente",
+        "margens",
+        "água",
+        "leito",
+        "albufeira",
+        "barragem",
+        "lago natural",
+        "alqueva",
+        "castelo do bode",
+        "rio mondego",
+        "rios de portugal",
+        "tejo douro guadiana",
+        "mondego sado",
+        "zezere arade",
+        "ribeiras acores madeira",
+        "serras de portugal",
+        "energia eletrica rega abastecimento",
+        "eduqa"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "TIMSS 2023 Ciências da Terra: 516 pts (+5, domínio mais forte)",
+        "descricao": "Alunos memorizam termos hidrográficos para testes mas confundem processos físicos ligados ao relevo e gravidade, classificam albufeiras artificiais (Alqueva, Castelo do Bode) como lagos naturais, trocam rios internacionais (Tejo, Douro, Guadiana — nascem em Espanha) por rios nacionais (Mondego, Sado) e desconhecem o relevo acidentado com ribeiras curtas nos Açores e Madeira.",
+        "fonte": "TIMSS 2023 Ciências da Terra, AE Estudo do Meio & EduQA (eduqa.pt)"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Os rios sobem no mapa.",
+          "distrator_gerado": "Opção que diz que o rio corre de Sul para Norte apenas porque o Norte está na parte superior da folha."
+        },
+        {
+          "erro_comum": "Confusão na Lateralidade (Margens).",
+          "distrator_gerado": "Avaliar a margem direita/esquerda usando apenas as mãos do aluno, ignorando a orientação nascente-foz."
+        },
+        {
+          "erro_comum": "Confundir albufeira (reservatório artificial de barragem) com lago natural.",
+          "distrator_gerado": "Classificar a albufeira do Alqueva ou de Castelo do Bode como um lago natural."
+        },
+        {
+          "erro_comum": "Trocar rios internacionais (Tejo, Douro, Guadiana) por rios exclusivamente portugueses (Mondego, Sado).",
+          "distrator_gerado": "Indicar que o Tejo ou o Douro nascem na Serra da Estrela em vez do Rio Mondego (ou que o Sado nasce em Espanha)."
+        },
+        {
+          "erro_comum": "Confundir ponto mais alto de Portugal (Montanha do Pico, 2351 m, Açores) com a serra mais alta do Continente (Serra da Estrela, 1993 m).",
+          "distrator_gerado": "Afirmar que a Serra da Estrela é o ponto mais alto de todo o território português (esquecendo os Açores)."
+        }
+      ],
+      "agente_ia_responsavel": "Laboratório 5E",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: Aplicar OBRIGATORIAMENTE o 'Glossário Analógico'. Todo o vocabulário técnico hídrico deve ser mapeado em analogias (Ex: Afluente = Rua secundária; Rio Principal = Autoestrada).",
+      "modelo_5e": {
+        "engage": {
+          "atividade": "Física do Quotidiano.",
+          "instrucao": "Porque é que a água dos rios não fica parada como a água de um copo? Quem é que a 'empurra' (gravidade)?"
+        },
+        "explore": {
+          "atividade": "Bandeja Inclinada.",
+          "instrucao": "Fazer um monte de areia num tabuleiro de plástico. Verter água com um regador no topo e ver a formação de leitos e afluentes de forma natural."
+        },
+        "explain": {
+          "atividade": "Dicionário Analógico.",
+          "instrucao": "Introdução do Glossário Analógico para fixar a nomenclatura sem bloqueios de vocabulário denso."
+        },
+        "elaborate": {
+          "atividade": "Lateralidade Hídrica.",
+          "instrucao": "Analisar o mapa de Portugal e ensinar o truque do boneco imaginário: colocar o boneco de costas para a nascente para descobrir a Margem Direita/Esquerda."
+        },
+        "evaluate": {
+          "atividade": "Descodificação de Altimetria.",
+          "instrucao": "Traçar o percurso de um rio num mapa cego usando apenas as cores da altimetria topográfica (sabendo que o rio tem de ir da mancha castanha para a verde/azul)."
+        }
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Fornecer mapas com setas gravadas a mostrar a direção da corrente de água para facilitar o exercício das margens.",
+        "nivel_2_padrao": "Aplicação do 'truque do boneco' num mapa físico para identificar as margens de rios principais (Douro, Tejo).",
+        "nivel_3_desafio": "Mapear a bacia hidrográfica da região onde a escola se insere, identificando o rio principal local e os seus respetivos afluentes."
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-3a-geo-relevo-v2",
+          "competencia": "Formas de relevo (nascente em serra/montanha até à foz no mar)",
+          "sinal_falha": "Não compreende a direção do curso de água (sempre de zonas altas para zonas baixas).",
+          "atividade_recuperacao": "Modelar um vale em plasticina/areia e verter água do ponto mais alto para observar nascente, afluentes, leito e foz."
+        }
+      ],
+      "alertas_iave": "Hidrografia de Portugal (TIMSS 2023 Ciências da Terra = 516 pts; avaliação externa EduQA eduqa.pt): distinguir rios internacionais (Tejo — o mais extenso da Península Ibérica, Douro, Guadiana — nascem em Espanha) de rios nacionais (Mondego — o mais extenso totalmente português, Sado), afluentes/regionais (Zêzere — nasce na Serra da Estrela; Arade — Algarve) e ribeiras curtas/menor caudal nos Açores e Madeira; distinguir albufeira de barragem (Alqueva, Castelo do Bode) de lago natural; usar `mapa_portugal_completo` em modo `rios_serras`.",
+      "estrategia_intervencao": [
+        "Contraste hidrografia: Rios internacionais (Tejo, Douro, Guadiana) vs. Rios nacionais (Mondego, Sado) vs. Ribeiras das ilhas (Açores e Madeira) + Albufeira artificial (energia elétrica/rega/abastecimento) vs. Lago natural",
+        "Cruzar o mapa físico `mapa_portugal_completo` (`rios_serras` e `rios_serras | mudo`) com relevo de Portugal (serras mais altas a norte do Tejo: Serra da Estrela 1993 m; ponto mais alto de PT: Montanha do Pico 2351 m nos Açores; Pico Ruivo na Madeira)"
+      ]
+    },
+    {
+      "id": "em-4a-soc-historia-cronologia",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Sociedade",
+      "subdominio": "Tempo Histórico, Cronologia e Sociedade",
+      "conteudo_dge": "Ordenar factos históricos cronologicamente e relacionar marcos da história de Portugal com unidades de tempo convencionais (décadas, séculos).",
+      "tags_pesquisa": [
+        "história",
+        "cronologia",
+        "linha do tempo",
+        "séculos",
+        "décadas",
+        "sociedade",
+        "passado",
+        "prioridade_4ano",
+        "1200",
+        "1201",
+        "a.c.",
+        "d.c.",
+        "duplo suporte moda",
+        "1.a dinastia",
+        "1143",
+        "1383-1385",
+        "foral",
+        "seculos cronologia",
+        "numeracao romana seculos",
+        "regra dos seculos"
+      ],
+      "prioridade_iave_4ano": true,
+      "urgencia_iave": "moderada_a_elevada",
+      "dificuldade_iave": {
+        "percentagem_alunos": "Sem prova ModA autónoma de EM; referência TIMSS 2023 Ciências Conhecer: 506 pts (−5)",
+        "descricao": "Fragilidades recorrentes na abstração temporal (AE 4.º Ano): confusão entre ordem cronológica, fronteiras de séculos terminadas em 00 (1200 → Séc. XII), anterioridade/posterioridade e referenciais a.C./d.C.",
+        "fonte": "AE Estudo do Meio 4.º Ano & TIMSS 2023 (sem prova ModA autónoma)"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Confundir século com ano exato (ex: século XX = anos 2000).",
+          "distrator_gerado": "Assumir que o século XIX corresponde aos anos 1900 em vez do intervalo 1801-1900."
+        },
+        {
+          "erro_comum": "Ordenar acontecimentos históricos por intuição desligada de datas.",
+          "distrator_gerado": "Colocar o 25 de Abril de 1974 antes da Implantação da República de 1910."
+        },
+        {
+          "erro_comum": "Somar +1 em anos terminados em 00 (ex.: 1200 → Século XIII em vez de XII).",
+          "distrator_gerado": "Classificar 1200 no Século XIII ou 2000 no Século XXI."
+        },
+        {
+          "erro_comum": "Ordenar datas antes de Cristo (a.C.) de forma crescente como se fossem d.C.",
+          "distrator_gerado": "Colocar 218 a.C. antes de 500 a.C. no friso cronológico."
+        }
+      ],
+      "agente_ia_responsavel": "Historiador do Tempo Concreto",
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: A IA DEVE utilizar a técnica da 'Fita do Tempo Concreta' (1 cm = 1 ano ou escala proporcional). Exige a distinção clara entre tempo vivido pelo aluno/família e tempo histórico documental.",
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Nível 1 (Apoio Visual): Linha do tempo ilustrada com imagens dos marcos históricos e datas já posicionadas para associação direta.",
+        "nivel_2_padrao": "Nível 2 (Padrão com Guião): Ordenação autónoma de 4 marcos históricos na fita métrica com cálculo de décadas e séculos decorridos.",
+        "nivel_3_desafio": "Nível 3 (Desafio de Investigação): Pesquisa de uma figura histórica local e inserção fundamentada na linha cronológica nacional."
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-4a-temporal-cronologias",
+          "competencia": "Interpretação de frisos cronológicos com séculos e marcos históricos",
+          "sinal_falha": "Lê datas isoladas sem relacionar causa e sequência histórica.",
+          "atividade_recuperacao": "Completar um friso mudo de 4 épocas ligando povo/marco → vestígio/consequência atual."
+        }
+      ],
+      "alertas_iave": "Fronteira dos séculos em anos terminados em 00 (1200 → Séc. XII; 1201 → Séc. XIII); contagem decrescente a.C. até ao ano 1; exigir Duplo Suporte Articulado ModA e relações de anterioridade/posterioridade.",
+      "estrategia_intervencao": [
+        "Fita do Tempo Concreta com escala proporcional em centímetros (comparar tempo vivido vs. tempo histórico documental)",
+        "Regra visual dos séculos (primeiros algarismos + 1, exceto anos terminados em 00) e cruzamento de Duplo Suporte Articulado ModA"
+      ]
+    },
+    {
+      "id": "em-4a-nat-processos-causa-efeito",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Natureza",
+      "subdominio": "Processos Científicos e Relações de Causa-Efeito",
+      "conteudo_dge": "Explicar cientificamente relações de causa-efeito no ciclo da água, ecossistemas e proteção ambiental através de evidências e linguagem adequada.",
+      "tags_pesquisa": [
+        "ciência",
+        "causa-efeito",
+        "experiências",
+        "ciclo da água",
+        "natureza",
+        "investigação",
+        "prioridade_4ano"
+      ],
+      "prioridade_iave_4ano": true,
+      "urgencia_iave": "moderada_a_elevada",
+      "dificuldade_iave": {
+        "percentagem_alunos": "55%",
+        "percentagem_erro": 55,
+        "percentagem_erro_nacional": "Alunos identificam factos visuais mas colapsam na redação de explicações científicas de causa e efeito",
+        "descricao": "Identificação factual simples sem raciocínio de causalidade. Tendência para memorização mecânica de termos sem explicar 'como e porquê' ocorre o fenómeno.",
+        "fonte": "TIMSS / IAVE 4.º Ano"
+      },
+      "distratores_iave": [
+        {
+          "erro_comum": "Confundir evaporação com ebulição.",
+          "distrator_gerado": "Afirmar que a água do mar ferve a 100°C com o calor do Sol para formar nuvens."
+        }
+      ],
+      "agente_ia_responsavel": "Cientista Experimental 5E",
+      "metodologia_ativa": [
+        "IBSE (Inquiry-Based Science Education - Modelo 5E)"
+      ],
+      "system_prompt_constraint": "RESTRIÇÃO RÍGIDA: A IA DEVE conduzir o raciocínio segundo o Modelo 5E: Pergunta disparadora (Engage) -> Evidência observável (Explore) -> Explicação causal com vocabulário científico (Explain) -> Aplicação (Elaborate).",
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Nível 1 (Apoio): Esquema visual de causa-efeito com setas direcionadas e palavras de ligação fornecidas (Porque..., Logo...).",
+        "nivel_2_padrao": "Nível 2 (Padrão): Redação de parágrafo explicativo articulando evidência, causa e consequência.",
+        "nivel_3_desafio": "Nível 3 (Desafio Experimental): Formulação de uma pergunta de investigação e desenho de uma experiência com controlo de variáveis."
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-3a-cientifico-causa-efeito",
+          "competencia": "Distinção entre causa observável e efeito em fenómenos naturais",
+          "sinal_falha": "Descreve o fenómeno sem explicitar o \"porquê\" nem a evidência observada.",
+          "atividade_recuperacao": "Praticar mini-argumentação CER (Afirmação + Evidência observada + Razão científica) com frases-modelo."
+        }
+      ]
+    },
+    {
+      "id": "em-1c-atividade-pratica-psi",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Atividade Prática e Investigação",
+      "subdominio": "Controlo de Variáveis e Registo Científico",
+      "competencia_especifica": "Planificar experiências simples com controlo de variáveis (Mudar, Manter, Medir) e tirar conclusões com base em evidências.",
+      "conteudo_dge": "Formulação de questão-problema e previsão; planificação com matriz Mudar / Manter / Medir (teste justo); recolha de dados em tabela e comparação com a previsão inicial. [AE Março 2026 — Atividade Prática: ciclo completo de investigação — formular questões-problema, antecipar previsões fundamentadas, planear materiais e formas de registo, executar experiências com execução segura e confrontar os dados obtidos com as previsões iniciais.]",
+      "fonte_dge": "AE Estudo do Meio 1.º Ciclo (DGE/EduQA, Março 2026) — Atividade Prática",
+      "paseo": [
+        "Saber científico, técnico e tecnológico",
+        "Raciocínio e resolução de problemas",
+        "Pensamento crítico e pensamento criativo",
+        "Linguagens e textos"
+      ],
+      "tags_pesquisa": [
+        "atividade prática",
+        "experiência",
+        "variáveis",
+        "controlo de variáveis",
+        "teste justo",
+        "previsão",
+        "poe",
+        "pensamento crítico",
+        "simulação",
+        "física",
+        "oralidade",
+        "eduqa",
+        "ibse",
+        "questao cientifica",
+        "mudar manter medir",
+        "grelha poer",
+        "previsão fundamentada",
+        "execução segura",
+        "confronto de dados",
+        "atividade pratica",
+        "variaveis",
+        "experiencia",
+        "pensamento critico",
+        "simulacao",
+        "cientifico",
+        "poer",
+        "magnetismo",
+        "íman",
+        "iman",
+        "fermento",
+        "levedura",
+        "balancé",
+        "balance",
+        "plano inclinado",
+        "atrito",
+        "água salgada",
+        "agua salgada",
+        "impulsão",
+        "impulsao"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "TIMSS 2023 Ciências: 511 pts · Físicas 507 (−4) · Conhecer 506 (−5) · Avançado 5%",
+        "descricao": "Alunos alteram duas ou mais variáveis em simultâneo (teste injusto), confundem questão científica investigável com opinião pessoal e misturam o que observaram com o que inferiram.",
+        "fonte": "IAVE TIMSS 2023 Ciências & AE Atividade Prática"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Grelha visual com 3 caixas (O que mudo? | O que mantenho igual? | O que observo?) e pictogramas.",
+        "nivel_2_padrao": "Planear um teste justo (ex.: permeabilidade de solos ou germinação) preenchendo tabela e conclusão.",
+        "nivel_3_desafio": "Detetar falhas experimentais num protocolo proposto e redesenhá-lo garantindo controlo de variáveis."
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-3a-cientifico-causa-efeito",
+          "competencia": "Estabelecimento de relações de causa e efeito em fenómenos naturais",
+          "sinal_falha": "Não distingue a causa manipulada do efeito observado",
+          "atividade_recuperacao": "Explorar pares causa -> efeito em cartões ilustrados do quotidiano."
+        }
+      ],
+      "variacoes_exercicios": [
+        "POE Anti-Receita (Prevê-Observa-Explica): formular previsão oral e escrita antes da experiência sem revelar o resultado no enunciado.",
+        "Simulação Mental de Variáveis ('E se...?'): prever o que muda no fenómeno visível ao alterar apenas 1 variável (temperatura, luz, quantidade ou material).",
+        "Detetive do Teste Injusto (Pensamento Crítico): identificar dois erros num protocolo experimental mal desenhado e propor como tornar o teste justo."
+      ],
+      "alertas_iave": "Foco TIMSS 2023 Ciências (Conhecer 506 −5 significativo; Físicas 507; Avançado 5%): ensinar explicitamente o controlo de variáveis (Grelha Teste Justo POER de 3 colunas: Mudar [1 variável] | Manter Igual | Medir) e distinguir questões científicas investigáveis de preferências pessoais.",
+      "distratores_iave": [
+        {
+          "erro_comum": "Não distinguir questão científica testável de pergunta de gosto ou opinião pessoal.",
+          "distrator_gerado": "Escolher \"Qual é a flor mais bonita?\" como pergunta investigável por experiência."
+        }
+      ],
+      "palavras_gatilho": [
+        "atividade pratica",
+        "variaveis",
+        "teste justo",
+        "experiencia",
+        "poe",
+        "pensamento critico",
+        "simulacao",
+        "eduqa",
+        "cientifico"
+      ]
+    },
+    {
+      "id": "em-4a-soc-ue-migracoes-abril",
+      "ano": [
+        4
+      ],
+      "dominio": "Sociedade",
+      "subdominio": "25 de Abril, Direitos Humanos, União Europeia e Migrações",
+      "competencia_especifica": "Compreender o significado do 25 de Abril de 1974, a integração na União Europeia e os fluxos migratórios.",
+      "conteudo_dge": "25 de Abril de 1974 e Declaração Universal dos Direitos Humanos; adesão de Portugal à CEE/União Europeia (1986), símbolos, moeda e países; fluxos migratórios (emigração e imigração) e diversidade. [AE Março 2026 — Sociedade e Direitos: reconhecer a relevância da Declaração Universal dos Direitos Humanos e compreender a ligação entre acontecimentos históricos (como o 25 de Abril) e a conquista de direitos.]",
+      "fonte_dge": "AE Estudo do Meio 4.º Ano (DGE/EduQA, Março 2026) — Sociedade",
+      "paseo": [
+        "Conhecedor/sabedor",
+        "Respeitador da diferença/do outro",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "25 de abril",
+        "união europeia",
+        "ue",
+        "euro",
+        "migrações",
+        "emigração",
+        "imigração",
+        "direitos humanos",
+        "conquista de direitos",
+        "declaração universal dos direitos humanos",
+        "uniao europeia",
+        "migracoes",
+        "emigracao",
+        "imigracao"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "50% (PA Estudo do Meio)",
+        "descricao": "Confusão entre emigração (sair do país) e imigração (entrar no país) e desconhecimento dos direitos conquistados em 1974.",
+        "fonte": "Provas de Aferição / AE 4.º Ano"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Mapa visual da Europa com bandeira da UE e setas simples \"Sair (Emigrar)\" vs. \"Entrar (Imigrar)\".",
+        "nivel_2_padrao": "Comparar vida antes e depois do 25 de Abril em tabela e localizar países fundadores/Portugal no mapa da UE.",
+        "nivel_3_desafio": "Analisar testemunhos de migrantes e debater contributos da União Europeia e dos Direitos Humanos."
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-4a-hist-portugal",
+          "competencia": "Marcos cronológicos da História de Portugal até à República e Estado Novo",
+          "sinal_falha": "Não situa 1974 na linha do tempo do século XX",
+          "atividade_recuperacao": "Construir fita do tempo visual com 1910, 1974 e 1986."
+        }
+      ],
+      "palavras_gatilho": [
+        "uniao europeia",
+        "25 de abril",
+        "migracoes",
+        "emigracao",
+        "imigracao",
+        "direitos humanos"
+      ]
+    },
+    {
+      "id": "em-4a-nat-rochas-solos-sismos",
+      "ano": [
+        4
+      ],
+      "dominio": "Natureza",
+      "subdominio": "Rochas, Solos, Sismos e Vulcões",
+      "competencia_especifica": "Classificar rochas e solos pelas suas propriedades e compreender fenómenos como sismos e vulcões.",
+      "conteudo_dge": "Observação e classificação de rochas e solos (cor, textura, dureza, cheiro, permeabilidade); fenómenos da Terra (sismos e vulcões) e medidas de autoproteção. [AE Março 2026 — Geodiversidade: valorização, conservação e respeito pelo património geológico e pela geodiversidade local e nacional.]",
+      "fonte_dge": "AE Estudo do Meio 4.º Ano (DGE/EduQA, Março 2026) — Natureza",
+      "paseo": [
+        "Saber científico, técnico e tecnológico",
+        "Bem-estar, saúde e ambiente"
+      ],
+      "tags_pesquisa": [
+        "rochas",
+        "solos",
+        "permeabilidade",
+        "dureza",
+        "granito",
+        "calcário",
+        "argila",
+        "sismos",
+        "vulcões",
+        "tempo geologico",
+        "erosao eolica",
+        "erosao hidrica",
+        "dunas",
+        "estorno",
+        "fusao vs dissolucao",
+        "geodiversidade",
+        "vulcoes"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "47% (TIMSS 4.º Ano)",
+        "descricao": "Confusão entre permeabilidade (deixar passar água) e absorção/dureza; desconhecimento de que o solo resulta da alteração das rochas e matéria orgânica.",
+        "fonte": "TIMSS / AE Estudo do Meio 4.º Ano"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Kit tátil de amostras (areia, argila, calcário, granito) com lupa e fichas com pictogramas.",
+        "nivel_2_padrao": "Experiência de filtração controlada para comparar permeabilidade de solo arenoso, argiloso e franco.",
+        "nivel_3_desafio": "Relacionar tipo de rocha/solo da região (ex.: barrocal/litoral algarvio) com usos agrícolas e construção."
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-3a-geo-relevo-v2",
+          "competencia": "Formas de relevo e elementos básicos da paisagem natural",
+          "sinal_falha": "Não relaciona relevo com constituição rochosa e erosão",
+          "atividade_recuperacao": "Observar imagens de serras, planícies e falésias identificando rocha e solo."
+        }
+      ],
+      "alertas_iave": "TIMSS/IAVE: alunos veem a paisagem como estática sem noção de tempo geológico, atribuem toda a erosão à ação humana e confundem fusão térmica (derreter) com dissolução (sal/açúcar na água).",
+      "distratores_iave": [
+        {
+          "erro_comum": "Ignorar agentes naturais lentos em tempo geológico (erosão eólica vs. hídrica).",
+          "distrator_gerado": "Explicar a alteração de falésias ou dunas apenas por destruição humana imediata ou motivos estéticos."
+        },
+        {
+          "erro_comum": "Confundir dissolver com derreter (fusão).",
+          "distrator_gerado": "Afirmar que o sal na água fria derreteu pelo calor."
+        }
+      ],
+      "palavras_gatilho": [
+        "rochas",
+        "solos",
+        "permeabilidade",
+        "sismos",
+        "vulcoes"
+      ]
+    },
+    {
+      "id": "em-4a-nat-sustentabilidade-oceano",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Natureza",
+      "subdominio": "Usos do Solo, Espécies Ameaçadas e Oceano (Escola Azul)",
+      "competencia_especifica": "Relacionar os usos do solo e a interferência humana no oceano com a conservação de plantas e animais ameaçados.",
+      "conteudo_dge": "Usos do solo (agrícola, florestal, industrial, turístico); plantas e animais em vias de extinção em Portugal; interferência humana no oceano (microplásticos, sobrepesca, poluição) e proteção marinha (Escola Azul / Ria Formosa). [AE Março 2026 — Natureza, Clima e Oceano: reconhecer florestas e oceano como principais fornecedores de oxigénio e absorvedores de carbono na mitigação das alterações climáticas; relacionar poluição, sobrepesca, espécies invasoras e destruição de praias, recifes e sapais com ameaças à biodiversidade e geodiversidade, medidas de restauro e áreas protegidas; caracterizar estados de tempo típicos em Portugal e o impacto das alterações climáticas.]",
+      "fonte_dge": "AE Estudo do Meio 4.º Ano (DGE/EduQA, Março 2026) — Natureza + Escola Azul",
+      "paseo": [
+        "Bem-estar, saúde e ambiente",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "oceano",
+        "escola azul",
+        "ria formosa",
+        "extinção",
+        "usos do solo",
+        "biodiversidade",
+        "sustentabilidade",
+        "conservacao de dunas",
+        "erosao eolica",
+        "estorno",
+        "passadicos",
+        "oxigénio e carbono",
+        "alterações climáticas",
+        "espécies invasoras",
+        "sapais",
+        "geodiversidade",
+        "áreas protegidas",
+        "extincao"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "39%",
+        "descricao": "Visão fragmentada da cadeia alimentar marinha e dificuldade em propor medidas de mitigação concretas para além de \"não deitar lixo\".",
+        "fonte": "AE 4.º Ano / Educação Ambiental"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Cartões de causa -> consequência no oceano e associação de animais portugueses ameaçados (lince-ibérico, cavalo-marinho).",
+        "nivel_2_padrao": "Mapear usos do solo do concelho e analisar um caso de interferência humana na Ria Formosa/oceano.",
+        "nivel_3_desafio": "Conceber um plano de ação de turma Escola Azul com metas mensuráveis de redução de plástico."
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-3a-cientifico-ciclo-agua",
+          "competencia": "Ciclo da água e interdependência dos ecossistemas aquáticos",
+          "sinal_falha": "Não percebe como poluentes terrestres chegam aos rios e ao oceano",
+          "atividade_recuperacao": "Traçar diagrama de fluxo simples bacia hidrográfica -> estuário -> oceano."
+        }
+      ],
+      "alertas_iave": "Conservação costeira (AE 4.º Ano / Escola Azul): ligar causas e medidas concretas de proteção, explicitando a fixação da areia pelas raízes do estorno contra a erosão eólica do vento nas dunas.",
+      "estrategia_intervencao": [
+        "Justificação científica da conservação dunar (raízes do estorno fixam a areia e travam a erosão eólica + passadiços elevados)"
+      ],
+      "palavras_gatilho": [
+        "oceano",
+        "escola azul",
+        "extincao",
+        "usos do solo",
+        "ria formosa"
+      ]
+    },
+    {
+      "id": "em-4a-tec-objetos-reciclagem",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Tecnologia",
+      "subdominio": "Objetos Analógicos vs. Digitais e Soluções Recicladas",
+      "competencia_especifica": "Distinguir objetos tecnológicos analógicos de digitais e construir soluções simples com materiais reciclados.",
+      "conteudo_dge": "Comparação entre objetos tecnológicos analógicos (relógio de ponteiros, termómetro de álcool, balança de pratos) e digitais; conceção e construção de artefactos sustentáveis (catavento, forno solar) aplicando o ciclo de projeto. [AE Março 2026 — Tecnologia: distinção de recursos tecnológicos analógicos e digitais do passado e do presente; conceção de soluções por reutilização de materiais (catavento, forno solar, recifes artificiais); utilização segura e responsável das TIC, reconhecendo que o uso abusivo de ecrãs, jogos e redes sociais gera dependência.]",
+      "fonte_dge": "AE Estudo do Meio 4.º Ano (DGE/EduQA, Março 2026) — Tecnologia",
+      "paseo": [
+        "Saber científico, técnico e tecnológico",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "analógico",
+        "digital",
+        "tecnologia",
+        "reciclagem",
+        "forno solar",
+        "catavento",
+        "artefacto",
+        "analógicos e digitais",
+        "recifes artificiais",
+        "uso responsável das TIC",
+        "dependência digital",
+        "analogico",
+        "solucoes recicladas"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "41%",
+        "descricao": "Alunos assumem que apenas aparelhos com ecrã são \"tecnologia\", ignorando máquinas simples e instrumentos analógicos.",
+        "fonte": "AE Estudo do Meio 4.º Ano"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Classificar pares de imagens (relógio analógico vs. digital; bússola vs. GPS) com critério visual simples.",
+        "nivel_2_padrao": "Desenhar esquema de construção de um catavento ou forno solar com materiais reutilizáveis e testar.",
+        "nivel_3_desafio": "Comparar eficiência de dois protótipos reciclados registando medições de temperatura ou rotações."
+      },
+      "pre_requisitos": [
+        {
+          "id": "em-4a-tec-eletricidade",
+          "competencia": "Circuitos simples e fontes de energia",
+          "sinal_falha": "Não identifica a fonte de energia que faz funcionar um objeto",
+          "atividade_recuperacao": "Agrupar objetos do quotidiano por fonte de energia (mão/vento/sol/pilha)."
+        }
+      ],
+      "palavras_gatilho": [
+        "analogico",
+        "digital",
+        "forno solar",
+        "catavento",
+        "solucoes recicladas"
+      ]
+    },
+    {
+      "id": "em-4a-soc-povos-algarve-7castelos-aquifero",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Sociedade e Natureza",
+      "subdominio": "Povos do Algarve, 7 Castelos, Relevo (Fóia 902 m) e Aquífero Querença-Silves",
+      "competencia_especifica": "Reconhecer vestígios dos povos antigos no Algarve (Alcalar, Ossonoba/Faro, Milreu/Balsa, Via XXI, Visigodos, Xelb/Paderne, Reconquista de 1249 e Gil Eanes 1434), desmistificar a chaminé algarvia (1713) e relacionar Serra, Barrocal, Litoral e ciclo da água.",
+      "conteudo_dge": "Vestígios locais do passado (Alcalar há 5000 anos com Monumento n.º 7 de 27 m; Romanos em Ossonoba sob Faro, na villa de Milreu/Estoi e em Balsa com garum, mosaicos e Via XXI; Visigodos em Montinho das Laranjeiras; Muçulmanos em Xelb/Silves e Castelo de Paderne em taipa; Reconquista de 1249, os 7 Castelos da Bandeira e Gil Eanes em 1434; Chaminé Algarvia barroca de 1713); relevo regional (Serra de Monchique/Fóia 902 m, Caldeirão, Barrocal cársico e Litoral/Ria Formosa com 5 ilhas-barreira) e gestão da água (Aquífero Querença-Silves, 6 barragens, cisternas e noras de alcatruzes).",
+      "fonte_dge": "AE Estudo do Meio 3.º e 4.º Anos · Autonomia e Flexibilidade Curricular (DAC Algarve)",
+      "paseo": [
+        "Linguagens e textos",
+        "Informação e comunicação",
+        "Consciência e domínio do corpo",
+        "Relacionamento interpessoal"
+      ],
+      "tags_pesquisa": [
+        "algarve",
+        "alcalar",
+        "milreu",
+        "balsa",
+        "silves",
+        "xelb",
+        "paderne",
+        "7 castelos",
+        "foia",
+        "barrocal",
+        "ria formosa",
+        "querenca-silves",
+        "chamine algarvia",
+        "detetives do passado algarvio",
+        "povos do algarve",
+        "aquifero querenca-silves",
+        "foia 902",
+        "ossonoba",
+        "via xxi"
+      ],
+      "estrutura_cra": {
+        "concreto": "Exploração de maqueta tátil 3D de relevo (Serra de Monchique 902 m → Barrocal calcário → Litoral/Ria Formosa) com comparação física entre pedra calcária, xisto e taipa.",
+        "representacao": "Friso cronológico ilustrado (Alcalar 5000 anos → Milreu → Xelb → 1249 → 1434 → Chaminé 1713) e diagrama do Aquífero Querença-Silves + 6 barragens.",
+        "abstrato": "Síntese escrita de causa-efeito relacionando o relevo, a escassez hídrica e a engenharia tradicional (cisternas, noras de alcatruzes e açoteias)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Tabela de associação guiada Romanos (Ossonoba sob Faro / Milreu / Balsa / Via XXI / garum) vs. Muçulmanos (Xelb/Paderne/noras/al-) e esquema Serra-Barrocal-Litoral.",
+        "nivel_2_padrao": "Identificar os 7 Castelos, distinguir moinho de maré (Marim) de moinho de vento e traçar o caminho da água até à Ria Formosa.",
+        "nivel_3_desafio": "Desmistificar criticamente a origem barroca da chaminé algarvia (1713 em Porches) e propor soluções para a seca no Aquífero Querença-Silves."
+      },
+      "palavras_gatilho": [
+        "detetives do passado algarvio",
+        "povos do algarve",
+        "alcalar",
+        "milreu",
+        "xelb",
+        "7 castelos",
+        "aquifero querenca-silves",
+        "foia 902"
+      ],
+      "ambito": "regional_algarve"
+    },
+    {
+      "id": "em-1a4a-ctsa-grr-descoberta-guiada",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Pensamento Científico",
+      "subdominio": "Investigação Científica Híbrida (GRR: Instrução Explícita + Descoberta Guiada) e Cronologia",
+      "competencia_especifica": "Investigar fenómenos naturais, ambientais e históricos articulando a instrução explícita de conceitos com a descoberta experimental guiada e o controlo de variáveis.",
+      "conteudo_dge": "Aplicação da arquitetura híbrida GRR (Klahr 2009; Alfieri et al. 2011, d = 0,50) em Estudo do Meio (1.º ao 4.º ano): 1) Instrução Direta ('Eu Faço') do vocabulário científico e regras temporais (séculos: centena + 1, ex. 1143 → Séc. XII; a.C./d.C.); 2) Descoberta Guiada ('Nós Fazemos') em mini-circuitos experimentais e auditorias ambientais da água; 3) Síntese Causa-Efeito ('Tu Fazes') articulada com as 8 dimensões da ENEC 2025 (Despacho n.º 10637-A/2025).",
+      "fonte_dge": "AE Estudo do Meio 1.º ao 4.º Ano · Despacho n.º 10637-A/2025 (ENEC) · Evidência Científica NotebookLM",
+      "paseo": [
+        "Saber científico, técnico e tecnológico",
+        "Pensamento crítico e pensamento criativo",
+        "Bem-estar, saúde e ambiente"
+      ],
+      "alertas_iave": "Evitar tanto a memorização mecânica isolada como a descoberta pura não assistida (d = -0,38); garantir duplo suporte articulado (fonte/tabela + friso/esquema) e controlo de variáveis (Teste Justo).",
+      "articulacao_cidadania": {
+        "dimensao_2025": "Desenvolvimento Sustentável & Saúde (Despacho n.º 10637-A/2025)",
+        "projeto": "Auditoria ambiental das torneiras e recursos hídricos da escola com campanha científica comunitária."
+      },
+      "tags_pesquisa": [
+        "descoberta guiada",
+        "instrucao hibrida",
+        "grr",
+        "eu faco nos fazemos",
+        "auditoria ambiental",
+        "regra dos seculos",
+        "ciclo da agua",
+        "teste justo",
+        "grr estudo do meio",
+        "auditoria da agua",
+        "regra pratica seculos"
+      ],
+      "estrutura_cra": {
+        "concreto": "Mini-circuito fechado experimental (saco hermético à janela / recipiente com película e gelo) ou régua cronológica codificada por cores.",
+        "representacao": "Grelha de Teste Justo (O que Mudei | O que Mantive Igual | O que Medi) e regra visual dos séculos (1143 → 11 + 1 = Séc. XII).",
+        "abstrato": "Redação autónoma de causa-efeito (diário de bordo histórico ou campanha técnica de poupança hídrica) sem andaimes no Nível 3 (Fading)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Triagem visual com cartões ('Protege a Água' vs. 'Polui a Água') e regra prática dos séculos com tabela de numeração romana ao lado.",
+        "nivel_2_padrao": "Guião de descoberta guiada com perguntas socráticas ('De onde veio a água na película se o recipiente estava fechado?') e tabela cronológica sem tabela de conversão.",
+        "nivel_3_desafio": "Fading completo de andaimes (Expertise Reversal Effect): redigir diário histórico causa-efeito (ex.: Cabo Bojador 1434 → Calecute 1498) ou infografia técnica de poupança hídrica."
+      },
+      "palavras_gatilho": [
+        "instrucao hibrida",
+        "descoberta guiada",
+        "grr estudo do meio",
+        "auditoria da agua",
+        "regra pratica seculos"
+      ]
+    },
+    {
+      "id": "em-1a-nat-seres-vivos-estacoes",
+      "ano": [
+        1
+      ],
+      "dominio": "Natureza",
+      "subdominio": "Seres Vivos, Plantas, Animais e Estações do Ano",
+      "competencia_especifica": "Reconhecer semelhanças e diferenças entre seres vivos do meio próximo (animais e plantas), identificar cuidados básicos de proteção e relacionar as quatro estações do ano com estados de tempo e vestuário.",
+      "conteudo_dge": "Identificação de seres vivos e não vivos no meio envolvente; partes visíveis das plantas (raiz, caule, folha, flor) e cobertura/locomoção dos animais; alterações do tempo ao longo das quatro estações do ano e escolhas adequadas de vestuário.",
+      "fonte_dge": "AE Estudo do Meio 1.º Ano (DGE / Março 2026)",
+      "paseo": [
+        "Saber científico, técnico e tecnológico",
+        "Bem-estar, saúde e ambiente"
+      ],
+      "tags_pesquisa": [
+        "1 ano",
+        "seres vivos",
+        "plantas",
+        "animais",
+        "estacoes do ano",
+        "tempo",
+        "seres vivos 1 ano",
+        "plantas animais 1 ano"
+      ],
+      "estrutura_cra": {
+        "concreto": "Observar plantas e folhas reais no recreio da escola e registar o estado do tempo diário num cartaz da sala.",
+        "representacao": "Ciclo natural das 4 estações do ano e quadros visuais para ligar com pinos o animal/planta às suas características.",
+        "abstrato": "Classificar exemplos em «Ser vivo» vs. «Não vivo» e justificar oralmente ou em frase curta um cuidado para proteger animais ou plantas."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Ligar por pinos imagens simples de animais ou plantas às respetivas características e rodear a roupa certa para um dia de chuva.",
+        "nivel_2_padrao": "Completar o ciclo das 4 estações do ano com imagens/palavras-chave e distinguir seres vivos de elementos não vivos numa tabela.",
+        "nivel_3_desafio": "Comparar duas estações do ano opostas (verão e inverno) quanto à luz, temperatura e comportamento das plantas e animais locais."
+      },
+      "palavras_gatilho": [
+        "seres vivos 1 ano",
+        "estacoes do ano",
+        "plantas animais 1 ano"
+      ]
+    },
+    {
+      "id": "em-1a-soc-familia-escola-seguranca",
+      "ano": [
+        1
+      ],
+      "dominio": "Sociedade",
+      "subdominio": "A Escola, Itinerários e Segurança Rodoviária",
+      "competencia_especifica": "Conhecer os espaços e regras de convivência da escola, orientar-se em itinerários simples usando pontos de referência e aplicar regras essenciais de segurança como peão e passageiro.",
+      "conteudo_dge": "Dependências da escola e papéis dos adultos que nela trabalham; regras de respeito e cooperação na sala e no recreio; orientação espacial (à frente, atrás, esquerda, direita) em percursos simples; regras básicas de prevenção rodoviária (passadeira, semáforo de peões, cinto de segurança). Nota R-11: qualquer referência a rotinas ou família é sempre opcional e nunca obriga à exposição de dados pessoais.",
+      "fonte_dge": "AE Estudo do Meio 1.º Ano (DGE / Março 2026)",
+      "paseo": [
+        "Relacionamento interpessoal",
+        "Bem-estar, saúde e ambiente",
+        "Desenvolvimento pessoal e autonomia"
+      ],
+      "tags_pesquisa": [
+        "1 ano",
+        "escola",
+        "regras convivencia",
+        "itinerarios",
+        "seguranca rodoviaria",
+        "passadeira",
+        "escola 1 ano",
+        "itinerarios 1 ano"
+      ],
+      "estrutura_cra": {
+        "concreto": "Percorrer a escola identificando pontos de referência e simular o atravessamento seguro numa passadeira desenhada no recreio.",
+        "representacao": "Planta simples ou fila de elementos com pontos de referência (à esquerda/à direita) e cartões visuais de comportamentos seguros vs. inseguros.",
+        "abstrato": "Assinalar atitudes seguras no trajeto casa-escola e explicar por uma frase curta porque devemos olhar para ambos os lados na passadeira."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Rodeia a atitude segura em imagens de passadeira e recreio e assinala esquerda/direita numa fila ilustrada com ponto de partida.",
+        "nivel_2_padrao": "Associar os espaços da escola às respetivas funções e completar regras de segurança rodoviária com banco de palavras.",
+        "nivel_3_desafio": "Descrever um pequeno itinerário com 3 pontos de referência (frente, esquerda, direita) e corrigir um comportamento de risco numa cena."
+      },
+      "palavras_gatilho": [
+        "escola 1 ano",
+        "seguranca rodoviaria",
+        "passadeira",
+        "itinerarios 1 ano"
+      ]
+    },
+    {
+      "id": "em-3a-nat-primeiros-socorros",
+      "ano": [
+        3
+      ],
+      "dominio": "Natureza",
+      "subdominio": "Primeiros Socorros e Segurança",
+      "competencia_especifica": "Conhecer procedimentos básicos de primeiros socorros perante situações do dia a dia, identificar o material essencial da caixa de primeiros socorros e saber pedir ajuda em emergência (adulto e 112).",
+      "conteudo_dge": "Cuidados básicos de primeiros socorros em queimaduras ligeiras, hemorragias (pequenos cortes e sangue do nariz), distensões/entorses, fraturas, mordeduras ou picadas de animais e hematomas (nódoas negras); identificação e utilidade dos materiais da caixa de primeiros socorros (soro fisiológico, compressas esterilizadas, antissético, pensos rápidos, ligaduras, termómetro e tesoura de pontas rombas); regras de prevenção de acidentes e pedido de socorro ao 112 (o que aconteceu, local exato e estado da vítima).",
+      "fonte_dge": "AE Estudo do Meio 3.º Ano (DGE · Natureza / Segurança Individual e Coletiva)",
+      "paseo": [
+        "Bem-estar, saúde e ambiente",
+        "Desenvolvimento pessoal e autonomia",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "3 ano",
+        "primeiros socorros",
+        "queimaduras",
+        "hemorragias",
+        "sangue do nariz",
+        "fraturas",
+        "distensoes",
+        "mordeduras",
+        "hematomas",
+        "caixa de primeiros socorros",
+        "112",
+        "seguranca"
+      ],
+      "estrutura_cra": {
+        "concreto": "Explorar os objetos reais da caixa de primeiros socorros da escola (sem medicamentos) e simular em pares uma chamada ao 112 indicando local, ocorrência e estado da vítima.",
+        "representacao": "Fluxograma causa-efeito (situação de acidente → procedimento seguro) e cartões visuais de ligação entre material de primeiros socorros e respetiva utilidade.",
+        "abstrato": "Selecionar e justificar o procedimento adequado perante cenários do quotidiano, desmistificando práticas perigosas (gelo direto em queimaduras, inclinar a cabeça para trás no sangue do nariz ou mover suspeita de fratura)."
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Ligar cada objeto ilustrado da caixa de primeiros socorros (soro fisiológico, penso rápido, termómetro, ligadura) à sua função e identificar o número europeu de emergência (112).",
+        "nivel_2_padrao": "Assinalar o procedimento correto em situações comuns (queimadura ligeira com água fria corrente, sangue do nariz com cabeça ligeiramente inclinada para a frente, suspeita de fratura sem mover a vítima).",
+        "nivel_3_desafio": "Analisar um cenário real de acidente no parque ou na escola, redigir duas informações essenciais para a chamada ao 112 e corrigir uma prática incorreta justificando o porquê."
+      },
+      "alertas_iave": "Combater mitos perigosos frequentes no 3.º ano: nunca aplicar gelo direto, manteiga ou pasta de dentes em queimaduras (arrefecer com água fria corrente); em hemorragia nasal inclinar a cabeça ligeiramente para a frente e nunca para trás; perante suspeita de fratura não mover a vítima e chamar imediatamente um adulto ou ligar 112.",
+      "palavras_gatilho": [
+        "primeiros socorros",
+        "queimaduras",
+        "hemorragias",
+        "sangue do nariz",
+        "fraturas",
+        "caixa de primeiros socorros",
+        "112"
+      ]
+    }
+  ],
+  "metadata": {
+    "total_items": 27,
+    "dominios": [
+      "Natureza",
+      "Pensamento Científico",
+      "Perceção Temporal",
+      "Sociedade",
+      "Natureza / Ciências Físicas",
+      "Sociedade e Natureza",
+      "Natureza / Ciências da Terra",
+      "Atividade Prática e Investigação",
+      "Tecnologia"
+    ],
+    "anos": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "triggers_disponiveis": 12,
+    "recursos_totais": 24,
+    "nota": "Foco Prioridades IAVE 4.º Ano: Causalidade científica (Natureza) e Noções temporais/cronologia (Sociedade)."
+  },
+  "versao_curricular": "AE DGE 1.º Ciclo (em vigor 2026/27 · atualizável para revisão 2027/28)",
+  "avaliacao_marco_2026": {
+    "referencial": "Avaliação para a Aprendizagem — AE Estudo do Meio DGE/EduQA (Março 2026)",
+    "questoes_centrais": [
+      "Onde se encontram os alunos no seu percurso de aprendizagem?",
+      "Para onde devem progredir?",
+      "Que estratégias podem apoiar esse progresso?"
+    ],
+    "estrategias_chave": [
+      "Clarificar, compreender e partilhar os objetivos de aprendizagem e os critérios de sucesso (critérios de avaliação/verificação do sucesso).",
+      "Promover o diálogo, bem como realizar atividades e tarefas eficazes que permitam recolher informação sobre a aprendizagem.",
+      "Dar feedback que promova o desenvolvimento da aprendizagem.",
+      "Promover a aprendizagem entre pares.",
+      "Implicar os alunos como agentes da sua aprendizagem."
+    ],
+    "dominios_avaliacao": [
+      {
+        "dominio": "Sociedade",
+        "elevado": "Analisa criticamente acontecimentos históricos e sociais (como o 25 de Abril e a Declaração Universal dos Direitos Humanos), estabelecendo relações fundamentadas com direitos, cidadania democrática e diversidade cultural.",
+        "proficiente": "Identifica factos históricos, instituições e direitos humanos essenciais, relacionando-os com a vida em sociedade e o respeito democrático."
+      },
+      {
+        "dominio": "Natureza",
+        "elevado": "Explica com rigor científico o papel das florestas e do oceano na produção de oxigénio e absorção de carbono, relacionando ameaças à biodiversidade e geodiversidade com soluções fundamentadas de conservação e mitigação climática.",
+        "proficiente": "Reconhece fenómenos naturais, estados de tempo típicos em Portugal, ecossistemas terrestres e marinhos e comportamentos de proteção ambiental."
+      },
+      {
+        "dominio": "Tecnologia",
+        "elevado": "Compara recursos tecnológicos analógicos e digitais, concebe e otimiza soluções sustentáveis por reutilização de materiais e avalia riscos de uso excessivo das TIC para a saúde e bem-estar.",
+        "proficiente": "Distingue ferramentas analógicas de digitais, constrói artefactos simples com materiais reutilizados e utiliza tecnologias digitais com segurança."
+      },
+      {
+        "dominio": "Sociedade / Natureza / Tecnologia",
+        "elevado": "Integra saberes das três áreas para diagnosticar desafios territoriais e ambientais complexos, propondo medidas sustentáveis articuladas e justificadas com evidências.",
+        "proficiente": "Estabelece ligações entre atividade humana, ambiente natural e soluções tecnológicas em situações quotidianas conhecidas."
+      },
+      {
+        "dominio": "Atividade Prática",
+        "elevado": "Formula questões-problema investigáveis, antecipa previsões fundamentadas, planifica experiências justas com segurança e confronta criticamente os dados recolhidos com as previsões iniciais.",
+        "proficiente": "Participa em investigações guiadas seguindo previsões, planificação de materiais, registo organizado e comparação simples entre resultados obtidos e previstos."
+      }
+    ]
+  }
+}

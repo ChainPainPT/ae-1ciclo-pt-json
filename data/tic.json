@@ -1,0 +1,755 @@
+{
+  "disciplina": "TIC e Pensamento Computacional",
+  "ciclo": "1.º Ciclo do Ensino Básico",
+  "versao_documental": "Orientações Curriculares TIC 1.º Ciclo (DGE/EduQA, Março 2026) + DigComp 2.2 + ICILS + ENEC 2025",
+  "itens": [
+    {
+      "id": "tic-1a-pc-algoritmos-desligados",
+      "ano": [
+        1
+      ],
+      "dominio": "Pensamento Computacional",
+      "subdominio": "Sequenciação (Programação Desligada)",
+      "conteudo_dge": "Criar sequências de instruções simples para realizar uma tarefa sem usar computadores (Unplugged).",
+      "fonte_dge": "Iniciação à Programação no 1.º Ciclo / AE Matemática",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Saber científico, técnico e tecnológico"
+      ],
+      "tags_pesquisa": [
+        "algoritmo",
+        "programação",
+        "passos",
+        "instruções",
+        "robô",
+        "unplugged"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "70% (ICILS 2018)",
+        "descricao": "Alunos omitem passos 'óbvios' para humanos mas essenciais para máquinas.",
+        "fonte": "ICILS 2018 - Portugal"
+      },
+      "alertas_iave": "Lógica: Alunos tendem a omitir passos 'óbvios' para humanos mas essenciais para máquinas (ex: dizer 'vai para a porta' sem dizer 'levanta-te da cadeira').",
+      "estrategia_intervencao": [
+        "Programação Estruturada: Guião com caixas vazias para preencher cada passo",
+        "Debug Colaborativo: Seguir instrução à risca; falhar; identificar passo omitido",
+        "Visualização de Fluxo: Desenhar setas mostrando trajeto passo-a-passo",
+        "Feedback Imediato: Professor segue exatamente o que aluno diz (mostra erro)"
+      ],
+      "exercicio_pratico": [
+        "Algoritmo da Porta: Instruir professor com passos mínimos para chegar à porta; testar",
+        "Robô Humano: Colega de olhos vendados segue instruções exatas",
+        "Algoritmo da Rotina: Sequenciar rotina matinal; testar se faltam passos"
+      ],
+      "metodologia_ativa": [
+        "Aprendizagem por Erro",
+        "Colaboração (Partner Testing)",
+        "Debug"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Programar o Professor oralmente com passos simples",
+        "nivel_2_padrao": "Cartões de setas físicas no chão para guiar colega",
+        "nivel_3_desafio": "Criar algoritmo complexo ('Lavar os Dentes') e testar"
+      },
+      "variacoes_exercicios": [
+        "Programar o Professor: Dar instruções para chegar à porta.",
+        "Robô Humano: Guiar um colega de olhos vendados.",
+        "Algoritmo da Manhã: Sequenciar cartões de rotina."
+      ],
+      "recurso_visual": "Grelha de chão com setas direcionais para atividade de programação humana",
+      "criterios_evidencia": [
+        "O aluno cria sequências de instruções lógicas?",
+        "O aluno inclui todos os passos necessários (não omite passos 'óbvios')?",
+        "O aluno testa e corrige o algoritmo (debug)?"
+      ],
+      "conexao_iave": "ICILS 2018 - Pensamento Computacional",
+      "dominio_marco_2026": "Criar e Inovar"
+    },
+    {
+      "id": "tic-2a-seg-identidade",
+      "ano": [
+        2
+      ],
+      "dominio": "Segurança Digital",
+      "subdominio": "Identidade e Dados Pessoais",
+      "conteudo_dge": "Compreender o conceito de dado pessoal e a importância de não partilhar informações privadas online. [OC Março 2026 — Respeitar e Proteger: «Jogo do semáforo digital» e «Pode partilhar / Não pode partilhar», respeito por limites de idade, supervisão do adulto, bem-estar digital e prevenção do uso excessivo de ecrãs.]",
+      "fonte_dge": "OC TIC 1.º Ciclo (DGE/EduQA, Março 2026) — Respeitar e Proteger",
+      "paseo": [
+        "Bem-estar, saúde e ambiente",
+        "Informação e comunicação"
+      ],
+      "tags_pesquisa": [
+        "privacidade",
+        "dados pessoais",
+        "segurança",
+        "online",
+        "nickname",
+        "semáforo digital",
+        "pode partilhar",
+        "bem-estar digital"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "73% (ICILS 2018)",
+        "descricao": "Elevada percentagem de alunos portugueses partilharia nome da escola ou morada num jogo online.",
+        "fonte": "ICILS 2018"
+      },
+      "alertas_iave": "ICILS 2018: Elevada percentagem de alunos portugueses partilharia o nome da escola ou morada num jogo online para ganhar pontos.",
+      "estrategia_intervencao": [
+        "Classificação Visual: Cartaz 'Segredo' (morada, telefone) vs 'Público' (cor favorita)",
+        "Cenários de Risco: 'E se alguém desconhecido pedir...?' - simular",
+        "Perfis Seguros: Criar avatar e nickname que não revelam dados reais",
+        "Família como Recurso: Quando em dúvida, perguntar a adulto de confiança"
+      ],
+      "exercicio_pratico": [
+        "Classificação: Colar imagens no cartaz 'Segredo' vs 'Público'",
+        "Análise de Perfis: Identificar o que está errado num perfil fictício inseguro",
+        "Criar Avatar: Nickname criativo que não revele género nem idade"
+      ],
+      "metodologia_ativa": [
+        "Análise de Cenários",
+        "Criação de Perfis Seguros"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Classificação Visual com imagens",
+        "nivel_2_padrao": "Análise de perfis e criação de avatar",
+        "nivel_3_desafio": "Criar regras de segurança para partilhar com turma"
+      },
+      "criterios_evidencia": [
+        "O aluno identifica dados pessoais que não deve partilhar?",
+        "O aluno criou um avatar/nickname seguro?",
+        "O aluno reconhece perfis online inseguros?"
+      ],
+      "conexao_iave": "ICILS 2018 - Segurança Digital",
+      "dominio_marco_2026": "Respeitar e Proteger"
+    },
+    {
+      "id": "tic-3a-pesquisa-palavras-chave",
+      "ano": [
+        3
+      ],
+      "dominio": "Literacia da Informação",
+      "subdominio": "Pesquisa e Navegação",
+      "conteudo_dge": "Utilizar palavras-chave adequadas em motores de busca para localizar informação específica. [OC Março 2026 — Investigar e Pesquisar: identificação orientada de palavras-chave ou prompts adequados (incluindo pesquisa assistida por IA sob supervisão), ambientes fechados/supervisionados e registo em mural ou «parede de descobertas».]",
+      "fonte_dge": "OC TIC 1.º Ciclo (DGE/EduQA, Março 2026) — Investigar e Pesquisar",
+      "paseo": [
+        "Informação e comunicação",
+        "Pensamento crítico"
+      ],
+      "tags_pesquisa": [
+        "pesquisa",
+        "google",
+        "palavras-chave",
+        "internet",
+        "busca",
+        "prompts",
+        "parede de descobertas",
+        "ambientes supervisionados"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "65% (ICILS 2018)",
+        "descricao": "Alunos clicam invariavelmente no primeiro link sem ler descrição ou distinguir anúncios.",
+        "fonte": "ICILS 2018"
+      },
+      "alertas_iave": "ICILS: Os alunos clicam invariavelmente no primeiro link que aparece, muitas vezes sem ler a descrição ou distinguir de anúncios.",
+      "estrategia_intervencao": [
+        "Palavras-Chave Eficazes: Treinar escolha de palavras específicas vs genéricas",
+        "Ler Antes de Clicar: Regra 'Ler descrição antes de clicar'",
+        "Identificar Anúncios: Distinguir 'Anúncio' de resultados orgânicos",
+        "Comparar Resultados: Mesma pesquisa em motores diferentes"
+      ],
+      "exercicio_pratico": [
+        "Jogo das Palavras-Chave: Encontrar imagem específica com menor número de palavras",
+        "Caça ao Link Certo: 3 links - qual é o melhor? Justificar",
+        "Anúncio ou Resultado?: Identificar publicidade em página de resultados"
+      ],
+      "metodologia_ativa": [
+        "Gamificação (desafios de pesquisa)",
+        "Análise Crítica"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Pesquisa guiada em Kiddle ou lista pré-selecionada",
+        "nivel_2_padrao": "Jogo das Palavras-Chave em motor de busca real",
+        "nivel_3_desafio": "Comparar resultados em dois motores diferentes"
+      },
+      "criterios_evidencia": [
+        "O aluno usa palavras-chave adequadas?",
+        "O aluno lê a descrição antes de clicar?",
+        "O aluno distingue anúncios de resultados orgânicos?"
+      ],
+      "conexao_iave": "ICILS 2018 - Literacia da Informação",
+      "dominio_marco_2026": "Investigar e Pesquisar"
+    },
+    {
+      "id": "tic-3a-prod-texto-digital",
+      "ano": [
+        3
+      ],
+      "dominio": "Criação de Conteúdo",
+      "subdominio": "Processamento de Texto",
+      "conteudo_dge": "Redigir e editar pequenos textos em suporte digital, utilizando formatação básica (negrito, tamanho, cor).",
+      "fonte_dge": "AE Português (Escrita Digital)",
+      "paseo": [
+        "Linguagens e textos"
+      ],
+      "tags_pesquisa": [
+        "word",
+        "escrever",
+        "texto",
+        "formatação",
+        "teclado",
+        "digitar"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "45% (estimativa)",
+        "descricao": "Dificuldade na coordenação do uso da tecla Shift e na acentuação portuguesa.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Ergonomia/Motricidade: Dificuldade na coordenação do uso da tecla 'Shift' para maiúsculas e na acentuação (tecla morta + vogal).",
+      "estrategia_intervencao": [
+        "Teclado Adaptado: Cores para vogais/consoantes; adesivos nas teclas",
+        "Ditado por Voz: Speech-to-text para alunos com dificuldades motoras",
+        "Prática Gradual: Primeiro copiar texto; depois escrever livre",
+        "Atalhos Básicos: Ensinar Ctrl+C, Ctrl+V, Ctrl+B progressivamente"
+      ],
+      "exercicio_pratico": [
+        "Copiar poema e formatar: rimas com cor diferente, título em negrito",
+        "Corretor Ortográfico: Escrever com erros propositados e corrigir com ferramenta",
+        "Carta Digital: Escrever carta a familiar usando formatação"
+      ],
+      "metodologia_ativa": [
+        "Prática Guiada",
+        "Gamificação (desafios de formatação)"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Teclado com cores/adesivos; ditado por voz; texto curto",
+        "nivel_2_padrao": "Copiar e formatar texto; corretor ortográfico",
+        "nivel_3_desafio": "Texto livre; atalhos de teclado; formatação avançada"
+      },
+      "criterios_evidencia": [
+        "O aluno usa formatação básica (negrito, cor, tamanho)?",
+        "O aluno usa corretamente a tecla Shift para maiúsculas?",
+        "O aluno usa o corretor ortográfico?"
+      ],
+      "dominio_marco_2026": "Criar e Inovar"
+    },
+    {
+      "id": "tic-4a-pc-programacao-blocos",
+      "ano": [
+        4
+      ],
+      "dominio": "Pensamento Computacional",
+      "subdominio": "Programação Visual (Blocos)",
+      "conteudo_dge": "Criar pequenos projetos de animação ou jogos utilizando ambientes de programação por blocos (ex: Scratch). [OC Março 2026 — Criar e Inovar: experimentação iterativa em ambientes de programação visual e utilização de dispositivos físicos programáveis, como robôs ou placas eletrónicas, em contextos lúdicos e interdisciplinares.]",
+      "fonte_dge": "OC TIC 1.º Ciclo (DGE/EduQA, Março 2026) — Criar e Inovar",
+      "paseo": [
+        "Raciocínio e resolução de problemas",
+        "Pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "scratch",
+        "programação",
+        "código",
+        "jogos",
+        "animação",
+        "blocos"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "55% (ICILS 2018)",
+        "descricao": "Dificuldade em compreender conceitos de Ciclo (Loop) e Condicional (Se... Então).",
+        "fonte": "ICILS 2018"
+      },
+      "alertas_iave": "Abstração: Dificuldade em compreender o conceito de 'Ciclo' (Loop) e 'Condicional' (Se... Então) sem suporte visual.",
+      "estrategia_intervencao": [
+        "Analogias Reais: 'Ciclo = repetir como música no repeat'; 'Condicional = se chover, levo guarda-chuva'",
+        "Scratch Jr Primeiro: Tablet com ícones visuais antes de Scratch completo",
+        "Remix: Modificar projeto existente antes de criar do zero",
+        "Par Programming: Dois alunos no mesmo computador; um 'pilota', outro 'navega'"
+      ],
+      "exercicio_pratico": [
+        "Remix Scratch: Alterar velocidade/cor de personagem em projeto existente",
+        "Animação Simples: Personagem anda de um lado ao outro (ciclo)",
+        "História Interativa: Dois finais possíveis (condicional)"
+      ],
+      "metodologia_ativa": [
+        "Par Programming",
+        "Remix/Modificação",
+        "Projeto Criativo"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Scratch Jr em tablet; ícones visuais; causa-efeito simples",
+        "nivel_2_padrao": "Remix de projeto existente; ciclos simples",
+        "nivel_3_desafio": "Projeto original com condicionais; história interativa"
+      },
+      "criterios_evidencia": [
+        "O aluno cria projeto funcional no Scratch?",
+        "O aluno usa ciclos (loops)?",
+        "O aluno usa condicionais (Se... Então)?"
+      ],
+      "conexao_iave": "ICILS 2018 - Pensamento Computacional",
+      "dominio_marco_2026": "Criar e Inovar"
+    },
+    {
+      "id": "tic-4a-seg-passwords",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Segurança Digital",
+      "subdominio": "Proteção de Dispositivos",
+      "conteudo_dge": "Criar e gerir palavras-passe seguras (fortes) e compreender a importância de terminar sessão (logout).",
+      "fonte_dge": "Referencial de Segurança Digital",
+      "paseo": [
+        "Bem-estar, saúde e ambiente"
+      ],
+      "tags_pesquisa": [
+        "password",
+        "palavra-passe",
+        "segurança",
+        "logout",
+        "conta"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "68% (ICILS 2018)",
+        "descricao": "Partilha de passwords entre amigos é vista como prova de amizade. Passwords fracas.",
+        "fonte": "ICILS 2018"
+      },
+      "alertas_iave": "Prática Comum: Partilha de passwords entre amigos ('para ele jogar na minha conta') é vista como prova de amizade e não como risco.",
+      "estrategia_intervencao": [
+        "Análise de Força: Verde (forte) vs Vermelho (123456) - visual imediato",
+        "Mnemónicas: Password baseada em frase de música/livro favorito",
+        "Cenários de Risco: 'E se o teu amigo mudar a password?' - consequências",
+        "Regra de Ouro: Password é como escova de dentes - não se partilha"
+      ],
+      "exercicio_pratico": [
+        "Análise de Passwords: Classificar lista de passwords (forte/fraca)",
+        "Criar Password Mnemónica: Frase de música → iniciais + números",
+        "Simulação Hacker: Tentar adivinhar password fraca de personagem fictício"
+      ],
+      "metodologia_ativa": [
+        "Simulação",
+        "Análise de Risco",
+        "Gamificação"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Análise visual (cores); mnemónicas simples",
+        "nivel_2_padrao": "Criar password própria; compreender riscos",
+        "nivel_3_desafio": "Simulação de hacker; criar regras para turma"
+      },
+      "criterios_evidencia": [
+        "O aluno cria passwords fortes?",
+        "O aluno não partilha passwords?",
+        "O aluno faz logout após usar computador?"
+      ],
+      "conexao_iave": "ICILS 2018 - Segurança Digital",
+      "dominio_marco_2026": "Respeitar e Proteger"
+    },
+    {
+      "id": "tic-4a-lit-fontes",
+      "ano": [
+        4
+      ],
+      "dominio": "Literacia da Informação",
+      "subdominio": "Avaliação de Fontes (Fake News)",
+      "conteudo_dge": "Distinguir factos de opiniões e identificar a autoria e data da informação online.",
+      "fonte_dge": "AE Cidadania (Media) / Português",
+      "paseo": [
+        "Pensamento crítico"
+      ],
+      "tags_pesquisa": [
+        "fake news",
+        "notícias falsas",
+        "verificar",
+        "fonte",
+        "verdade"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "72% (ICILS 2018)",
+        "descricao": "Grande dificuldade em distinguir conteúdo patrocinado de resultados orgânicos.",
+        "fonte": "ICILS 2018"
+      },
+      "alertas_iave": "ModA / ICILS: Grande dificuldade em distinguir conteúdo patrocinado (anúncios) de resultados de pesquisa orgânicos.",
+      "estrategia_intervencao": [
+        "Checklist de Detetive: Quem escreveu? Quando? Onde? Há fontes?",
+        "Comparação de Fontes: Mesma notícia em 3 jornais - coincidem?",
+        "Anatomia de Fake News: Analisar exemplo óbvio de notícia falsa",
+        "Facto vs Opinião: Treinar distinção sistematicamente"
+      ],
+      "exercicio_pratico": [
+        "Comparação: Duas notícias sobre mesmo tema - qual parece mais fiável?",
+        "Detetive Digital: Checklist para verificar notícia suspeita",
+        "Criar Fake News: Para perceber mecanismos (depois desmascarar)"
+      ],
+      "metodologia_ativa": [
+        "Investigação",
+        "Análise Comparativa",
+        "Pensamento Crítico"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Comparação visual de notícia 'verdadeira' vs 'falsa' (erros óbvios)",
+        "nivel_2_padrao": "Checklist de Detetive Digital; verificação básica",
+        "nivel_3_desafio": "Encontrar mesma notícia em 3 fontes; análise fundamentada"
+      },
+      "criterios_evidencia": [
+        "O aluno distingue facto de opinião?",
+        "O aluno verifica autoria e data?",
+        "O aluno identifica conteúdo patrocinado?"
+      ],
+      "conexao_iave": "ICILS 2018 - Literacia da Informação",
+      "dominio_marco_2026": "Investigar e Pesquisar"
+    },
+    {
+      "id": "tic-transversal-direitos-autor",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Cidadania Digital",
+      "subdominio": "Direitos de Autor e Plágio",
+      "conteudo_dge": "Compreender que o conteúdo online tem proprietários e citar fontes ao realizar trabalhos.",
+      "fonte_dge": "PASEO (Responsabilidade e Integridade)",
+      "paseo": [
+        "Cidadania e participação"
+      ],
+      "tags_pesquisa": [
+        "direitos autor",
+        "copiar",
+        "plágio",
+        "fonte",
+        "copyright"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "78% (ICILS 2018)",
+        "descricao": "Hábito de copy-paste direto da Wikipédia sem citar fonte.",
+        "fonte": "ICILS 2018"
+      },
+      "alertas_iave": "Hábito 'Copy-Paste': Os alunos copiam textos inteiros da Wikipédia sem processar a informação ou citar a fonte.",
+      "estrategia_intervencao": [
+        "Regra das 3 Palavras: Nunca copiar mais de 3 palavras seguidas",
+        "Bancos de Imagens: Ensinar a usar Pixabay, Unsplash; reconhecer ©",
+        "Citação Simples: Template 'Fonte: [nome do site]'",
+        "Parafrasear: Ler, fechar, escrever por palavras próprias"
+      ],
+      "exercicio_pratico": [
+        "Usar Pixabay: Pesquisar imagem e verificar licença",
+        "Regra 3 Palavras: Reescrever parágrafo respeitando regra",
+        "Citação: Fazer trabalho simples com fonte citada no final"
+      ],
+      "metodologia_ativa": [
+        "Prática Guiada",
+        "Pesquisa Responsável"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Uso de bancos gratuitos com apoio; identificar símbolo ©",
+        "nivel_2_padrao": "Regra das 3 palavras; citação simples",
+        "nivel_3_desafio": "Creative Commons; pesquisa avançada de licenças"
+      },
+      "criterios_evidencia": [
+        "O aluno cita fontes nos trabalhos?",
+        "O aluno usa imagens com licença adequada?",
+        "O aluno evita copy-paste direto?"
+      ],
+      "conexao_iave": "ICILS 2018 - Cidadania Digital",
+      "dominio_marco_2026": "Respeitar e Proteger"
+    },
+    {
+      "id": "tic-2a-hard-perifericos",
+      "ano": [
+        2
+      ],
+      "dominio": "Equipamento",
+      "subdominio": "Interação com Hardware",
+      "conteudo_dge": "Utilizar corretamente o rato (clique, duplo clique, arrastar) e o teclado para interagir com o computador.",
+      "fonte_dge": "Competências Básicas TIC",
+      "paseo": [
+        "Saber científico, técnico e tecnológico"
+      ],
+      "tags_pesquisa": [
+        "rato",
+        "teclado",
+        "clicar",
+        "computador",
+        "hardware"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "40% (estimativa)",
+        "descricao": "Alunos habituados a tablets têm dificuldades motoras finas no uso do rato.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Transição Tátil-Rato: Alunos habituados a tablets/telemóveis têm dificuldades motoras finas no uso do rato (movimento vs. cursor).",
+      "estrategia_intervencao": [
+        "Jogos de Apontar: Alvos grandes e lentos no início; reduzir gradualmente",
+        "Drag and Drop: Puzzles digitais para treinar arrastar",
+        "Postura Correta: Ensinar posição da mão no rato e do pulso",
+        "Atalhos Gradativos: Ctrl+C/V depois de dominar rato"
+      ],
+      "exercicio_pratico": [
+        "Caça ao Clique: Clicar em alvos que aparecem no ecrã",
+        "Puzzle Digital: Arrastar peças para montar imagem",
+        "Atalhos Mágicos: Copiar e colar texto usando teclado"
+      ],
+      "metodologia_ativa": [
+        "Jogos Progressivos",
+        "Prática Motora"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Alvos grandes; movimentos lentos; foco no clique",
+        "nivel_2_padrao": "Drag and drop; duplo clique; sequências",
+        "nivel_3_desafio": "Atalhos de teclado; tarefas complexas"
+      },
+      "variacoes_exercicios": [
+        "Caça ao Clique: Clicar em alvos que aparecem no ecrã.",
+        "Puzzle Digital: Arrastar peças para o sítio certo.",
+        "Atalhos Mágicos: Copiar e colar com teclado."
+      ],
+      "recurso_visual": "Ilustração da postura correta da mão no rato e posição do pulso",
+      "criterios_evidencia": [
+        "O aluno usa o rato corretamente?",
+        "O aluno usa atalhos de teclado?",
+        "O aluno mantém postura correta?"
+      ],
+      "dominio_marco_2026": "Comunicar e Colaborar"
+    },
+    {
+      "id": "tic-transversal-netiqueta",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Comunicação e Colaboração",
+      "subdominio": "Netiqueta e Email",
+      "conteudo_dge": "Utilizar regras de cortesia na comunicação online (email, chat) e respeitar os interlocutores.",
+      "fonte_dge": "AE Cidadania",
+      "paseo": [
+        "Relacionamento interpessoal"
+      ],
+      "tags_pesquisa": [
+        "email",
+        "chat",
+        "netiqueta",
+        "comunicação",
+        "educação online"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "55% (estimativa)",
+        "descricao": "Uso excessivo de maiúsculas, emojis ambíguos e linguagem informal em contextos formais.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Comportamento: Uso excessivo de maiúsculas (gritar), emojis ambíguos e linguagem informal em contextos escolares.",
+      "estrategia_intervencao": [
+        "Email Template: Campos pré-estruturados (Assunto, Saudação, Corpo, Despedida)",
+        "MAIÚSCULAS = GRITAR: Demonstrar impacto visual de maiúsculas",
+        "Contextos Diferentes: Formal (professor) vs Informal (amigo)",
+        "Reescrever Mensagens: Transformar mensagem rude em assertiva"
+      ],
+      "exercicio_pratico": [
+        "Email ao Professor: Enviar trabalho usando template formal",
+        "Chat Educado: Reescrever mensagens agressivas de forma respeitosa",
+        "MAIÚSCULAS = GRITAR: Identificar erros de netiqueta em exemplos"
+      ],
+      "metodologia_ativa": [
+        "Prática Contextualizada",
+        "Análise de Exemplos"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Template pré-estruturado; copiar modelo",
+        "nivel_2_padrao": "Escrever email formal seguindo regras",
+        "nivel_3_desafio": "Simular conflito em chat e resolver assertivamente"
+      },
+      "variacoes_exercicios": [
+        "Email ao Professor: Enviar trabalho de forma formal.",
+        "Chat Educado: Reescrever mensagens rudes.",
+        "MAIÚSCULAS = GRITAR: Identificar erros de netiqueta."
+      ],
+      "recurso_visual": "Template de email formal com campos identificados",
+      "criterios_evidencia": [
+        "O aluno escreve emails formais corretamente?",
+        "O aluno evita maiúsculas excessivas?",
+        "O aluno respeita regras de netiqueta?"
+      ],
+      "dominio_marco_2026": "Comunicar e Colaborar"
+    },
+    {
+      "id": "tic-transversal-colaboracao",
+      "ano": [
+        3,
+        4
+      ],
+      "dominio": "Comunicação e Colaboração",
+      "subdominio": "Trabalho Colaborativo Online",
+      "conteudo_dge": "Colaborar em documentos partilhados. Usar ferramentas de comunicação e trabalho em equipa. [OC Março 2026 — Comunicar e Colaborar: comunicação síncrona e assíncrona em plataformas digitais fechadas e/ou supervisionadas, partilha responsável e respeito pelas diferenças.]",
+      "tags_pesquisa": [
+        "colaboração",
+        "trabalho grupo",
+        "google docs",
+        "partilhar",
+        "equipa"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "50% (estimativa)",
+        "descricao": "Dificuldade em trabalhar simultaneamente no mesmo documento. Conflitos de edição.",
+        "fonte": "Observação pedagógica"
+      },
+      "alertas_iave": "Colaboração: Alunos tendem a trabalhar isoladamente mesmo em documentos partilhados. Não comunicam nem dividem tarefas.",
+      "estrategia_intervencao": [
+        "Cores Diferentes: Cada membro da equipa escreve com cor diferente",
+        "Divisão Clara: Cada um responsável por secção específica",
+        "Comunicação: Usar comentários para comunicar no documento",
+        "Regras de Edição: Não apagar trabalho dos outros sem perguntar"
+      ],
+      "exercicio_pratico": [
+        "Documento Partilhado: Criar história colaborativa (cada um adiciona parágrafo)",
+        "Apresentação em Grupo: Cada slide feito por pessoa diferente",
+        "Comentários: Dar feedback no trabalho do colega via comentários"
+      ],
+      "metodologia_ativa": [
+        "Trabalho Colaborativo",
+        "Peer Feedback"
+      ],
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Secção pré-definida; cores para distinguir; apoio do professor",
+        "nivel_2_padrao": "Divisão de tarefas autónoma; comunicação via comentários",
+        "nivel_3_desafio": "Coordenar equipa; resolver conflitos; apresentar resultado"
+      },
+      "criterios_evidencia": [
+        "O aluno contribui para documentos partilhados?",
+        "O aluno comunica com colegas durante trabalho?",
+        "O aluno respeita contribuições dos outros?"
+      ],
+      "dominio_marco_2026": "Comunicar e Colaborar",
+      "fonte_dge": "OC TIC 1.º Ciclo (DGE/EduQA, Março 2026) — Comunicar e Colaborar"
+    },
+    {
+      "id": "tic-1c-pesquisa-validacao-fontes",
+      "ano": [
+        2,
+        3,
+        4
+      ],
+      "dominio": "Investigar e Pesquisar",
+      "subdominio": "Palavras-Chave, Validação de Fontes e Autoria",
+      "competencia_especifica": "Definir palavras-chave de pesquisa, validar informação online e respeitar direitos de autor.",
+      "conteudo_dge": "Formular questões de pesquisa, escolher palavras-chave eficazes, cruzar fontes para validar informação (real vs. ficcionado) e referenciar autoria/fontes sem copiar.",
+      "fonte_dge": "Orientações Curriculares TIC 1.º Ciclo - Investigar e Pesquisar / Cidadania Digital",
+      "paseo": [
+        "Informação e comunicação",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "pesquisa online",
+        "palavras-chave",
+        "fontes",
+        "direitos de autor",
+        "fake news",
+        "tic",
+        "validar fontes"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "58% (ICILS)",
+        "descricao": "Alunos digitam perguntas inteiras pouco específicas e aceitam o primeiro resultado sem verificar quem publicou.",
+        "fonte": "ICILS / OC TIC 1.º Ciclo"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Lista de verificação visual de 3 perguntas (\"Quem escreveu? Para quê? Bate certo com outro livro?\").",
+        "nivel_2_padrao": "Comparar dois sites (ex.: site oficial DGE/RTP Ensina vs. blogue anónimo) e registar a fonte.",
+        "nivel_3_desafio": "Realizar pequena pesquisa interdisciplinar com citação correta de 2 fontes diferentes."
+      },
+      "pre_requisitos": [],
+      "dominio_marco_2026": "Investigar e Pesquisar",
+      "palavras_gatilho": [
+        "pesquisa online",
+        "validar fontes",
+        "direitos de autor",
+        "palavras-chave"
+      ]
+    },
+    {
+      "id": "tic-1c-pensamento-computacional-dados",
+      "ano": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dominio": "Criar e Inovar",
+      "subdominio": "Artefactos Digitais, Robótica e Programação Visual",
+      "competencia_especifica": "Criar artefactos digitais e programas simples para modelar fenómenos do Estudo do Meio e Matemática.",
+      "conteudo_dge": "Produção de artefactos digitais (texto, áudio, vídeo, apresentações), programação de objetos tangíveis (robôs simples) e criação de programas visuais (ScratchJr/Scratch) articulados com geometria e natureza.",
+      "fonte_dge": "Orientações Curriculares TIC 1.º Ciclo - Criar e Inovar",
+      "paseo": [
+        "Saber científico, técnico e tecnológico",
+        "Pensamento crítico e pensamento criativo"
+      ],
+      "tags_pesquisa": [
+        "criar e inovar",
+        "artefacto digital",
+        "robótica",
+        "scratch",
+        "programação visual",
+        "tic",
+        "robotica",
+        "scratchjr"
+      ],
+      "dificuldade_iave": {
+        "percentagem_alunos": "47%",
+        "descricao": "Dificuldade em planear a narrativa ou o algoritmo antes de abrir a aplicação digital.",
+        "fonte": "OC TIC 1.º Ciclo"
+      },
+      "diferenciacao_dua": {
+        "nivel_1_apoio": "Guião em papel (storyboard de 3 quadros) antes de gravar áudio/vídeo ou programar em ScratchJr.",
+        "nivel_2_padrao": "Criar animação simples em Scratch representando o ciclo da água ou um polígono regular.",
+        "nivel_3_desafio": "Programar um mini-jogo interativo com pontuação e depuração de eventos."
+      },
+      "pre_requisitos": [
+        {
+          "id": "tic-1a-pc-algoritmos-desligados",
+          "competencia": "Sequenciação lógica de instruções em atividades desligadas",
+          "sinal_falha": "Não ordena eventos nem testa passos antes de executar",
+          "atividade_recuperacao": "Testar algoritmo com cartões físicos na mesa antes de usar o ecrã."
+        }
+      ],
+      "dominio_marco_2026": "Criar e Inovar",
+      "palavras_gatilho": [
+        "criar e inovar",
+        "artefacto digital",
+        "robotica",
+        "scratchjr",
+        "scratch"
+      ]
+    }
+  ],
+  "data_atualizacao": "2026-12-25",
+  "dominios_marco_2026": [
+    "Respeitar e Proteger",
+    "Investigar e Pesquisar",
+    "Comunicar e Colaborar",
+    "Criar e Inovar"
+  ],
+  "articulacao_cidadania": {
+    "referencial": "ENEC 2025 — 8 Dimensões da Educação para a Cidadania (OC TIC Março 2026)",
+    "dimensoes": [
+      "Direitos Humanos",
+      "Democracia e Instituições Políticas",
+      "Desenvolvimento Sustentável",
+      "Literacia Financeira e Empreendedorismo",
+      "Saúde",
+      "Risco e Segurança Rodoviária",
+      "Pluralismo e Diversidade Cultural",
+      "Media"
+    ]
+  },
+  "avaliacao_marco_2026": {
+    "referencial": "Avaliação para a Aprendizagem — AE DGE/EduQA (Março 2026)",
+    "questoes_centrais": [
+      "Onde se encontram os alunos no seu percurso de aprendizagem?",
+      "Para onde devem progredir?",
+      "Que estratégias podem apoiar esse progresso?"
+    ],
+    "estrategias_chave": [
+      "Clarificar, compreender e partilhar os objetivos de aprendizagem e os critérios de sucesso (critérios de avaliação/verificação do sucesso).",
+      "Promover o diálogo, bem como realizar atividades e tarefas eficazes que permitam recolher informação sobre a aprendizagem.",
+      "Dar feedback que promova o desenvolvimento da aprendizagem.",
+      "Promover a aprendizagem entre pares.",
+      "Implicar os alunos como agentes da sua aprendizagem."
+    ]
+  }
+}
